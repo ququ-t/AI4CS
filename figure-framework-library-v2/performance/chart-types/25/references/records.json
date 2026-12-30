@@ -1,0 +1,38 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"beeswarm plot\" scores performance AI model language model filetype:pdf -SHAP",
+      "\"beeswarm plot\" accuracy scores site:aclanthology.org -shap filetype:pdf",
+      "\"beeswarm plots\" \"test accuracy\" model performance -SHAP filetype:pdf site:proceedings.mlr.press OR site:papers.nips.cc OR site:proceedings.neurips.cc",
+      "\"swarm plot\" evaluation scores performance site:aclanthology.org/2025.acl-long OR site:aclanthology.org/2026.acl-long OR site:aclanthology.org/2025.emnlp-main filetype:pdf",
+      "\"beeswarm plots\" performance distributions -shap site:proceedings.mlr.press OR site:openaccess.thecvf.com OR site:usenix.org filetype:pdf"
+    ],
+    "notes": "首页检索中多为 SHAP 解释图，点代表特征贡献，不对应逐观测的性能分布。LREC-COLING 候选的蜂群定位在第 5 页。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"swarm plot\" model accuracy scores classifier dataset filetype:pdf -SHAP",
+      "\"beeswarm plot\" performance models benchmark -shap site:openreview.net filetype:pdf",
+      "\"swarm plots\" scores \"models\" accuracy filetype:pdf site:aclanthology.org OR site:openaccess.thecvf.com"
+    ],
+    "notes": "LREC-COLING 主文图注明确数据统计和群组。ALTA 另有可视化可访问性评分图，属年度 Workshop，未纳入。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Pre-Trained Language Models Represent Some Geographic Populations Better Than Others",
+        "venue": "LREC-COLING",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.lrec-main.1135/",
+        "pdf": "https://aclanthology.org/2024.lrec-main.1135.pdf",
+        "page": 5,
+        "figure": "Figure 3",
+        "image": "experiments/25_2024_Populations_F3.png",
+        "analysis": "experiments/25_2024_Populations_F3.md",
+        "recommended": true,
+        "recommendation_reason": "每个地方群体对应一个点，按区域分列。纵向读标准化指标，横向散开用于避让。零线给出全局参照，点间水平距离没有数值意义。",
+        "recommended_view": "experiments/25_2024_Populations_F3.png"
+      }
+    ]
+  }
+}

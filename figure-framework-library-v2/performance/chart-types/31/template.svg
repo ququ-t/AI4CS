@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="ecdf" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>ECDF</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 31. Illustrative data only. Original physical size 207 × 92 pt. 经验累积分布。横轴为时延阈值，纵轴为时延小于或等于该阈值的样本占比。每个样本产生阶跃，曲线向上。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-31-003">Within threshold (%)</text>
+<line x1="178" x2="190" y1="7.333333" y2="7.333333" stroke="#526879" stroke-width="1.666667" stroke-dasharray="3.333333 1.333333" id="fig-31-004"/>
+<line x1="224.666667" x2="236.666667" y1="7.333333" y2="7.333333" stroke="#713E50" stroke-width="1.666667" id="fig-31-005"/>
+<text x="194" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-31-006">Ref.</text>
+<text x="240.666667" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-31-007">New</text>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-31-008"/>
+<text x="23.333333" y="95.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-009">0</text>
+<line x1="28.666667" x2="264.666667" y1="56.333333" y2="56.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-31-010"/>
+<text x="23.333333" y="59" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-011">50</text>
+<line x1="28.666667" x2="264.666667" y1="20" y2="20" stroke="#C4CFD6" stroke-width="0.666667" id="fig-31-012"/>
+<text x="23.333333" y="22.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-013">100</text>
+<line x1="28.666667" x2="28.666667" y1="20" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-31-014"/>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-31-015"/>
+<text x="28.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-016">0</text>
+<text x="87.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-017">30</text>
+<text x="146.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-018">60</text>
+<text x="205.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-019">90</text>
+<text x="264.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-31-020">120</text>
+<text x="146.666667" y="117.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="550" id="fig-31-021">Latency threshold (ms)</text>
+<path d="M28.666667,92.666667 L56.2,92.666667 L56.2,89.033333 L60.133333,89.033333 L60.133333,85.4 L66.033333,85.4 L66.033333,81.766667 L69.966667,81.766667 L69.966667,78.133333 L71.933333,78.133333 L71.933333,74.5 L75.866667,74.5 L75.866667,70.866667 L81.766667,70.866667 L81.766667,67.233333 L85.7,67.233333 L85.7,63.6 L91.6,63.6 L91.6,59.966667 L95.533333,59.966667 L95.533333,56.333333 L97.5,56.333333 L97.5,52.7 L101.433333,52.7 L101.433333,49.066667 L113.233333,49.066667 L113.233333,45.433333 L119.133333,45.433333 L119.133333,41.8 L128.966667,41.8 L128.966667,38.166667 L152.566667,38.166667 L152.566667,34.533333 L164.366667,34.533333 L164.366667,30.9 L178.133333,30.9 L178.133333,27.266667 L219.433333,27.266667 L219.433333,23.633333 L248.933333,23.633333 L248.933333,20 L264.666667,20 L264.666667,20" stroke="#526879" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-dasharray="2.666667 1.333333" id="fig-31-022"/>
+<path d="M28.666667,92.666667 L40.466667,92.666667 L40.466667,89.033333 L46.366667,89.033333 L46.366667,85.4 L48.333333,85.4 L48.333333,81.766667 L50.3,81.766667 L50.3,78.133333 L54.233333,78.133333 L54.233333,74.5 L58.166667,74.5 L58.166667,70.866667 L60.133333,70.866667 L60.133333,67.233333 L64.066667,67.233333 L64.066667,63.6 L66.033333,63.6 L66.033333,59.966667 L68,59.966667 L68,56.333333 L69.966667,56.333333 L69.966667,52.7 L71.933333,52.7 L71.933333,49.066667 L73.9,49.066667 L73.9,45.433333 L75.866667,45.433333 L75.866667,41.8 L79.8,41.8 L79.8,38.166667 L85.7,38.166667 L85.7,34.533333 L91.6,34.533333 L91.6,30.9 L117.166667,30.9 L117.166667,27.266667 L144.7,27.266667 L144.7,23.633333 L168.3,23.633333 L168.3,20 L264.666667,20 L264.666667,20" stroke="#713E50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-31-023"/>
+</svg>

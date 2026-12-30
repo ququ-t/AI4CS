@@ -1,0 +1,49 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"roofline\" site:openaccess.thecvf.com 2025",
+      "\"roofline\" \"arithmetic intensity\" site:usenix.org/system/files after:2024-01-01",
+      "\"roofline model\" site:proceedings.mlsys.org after:2024-01-01",
+      "site:proceedings.neurips.cc \"roofline\" \"arithmetic intensity\" 2024 or 2025 TFLOPS",
+      "site:openreview.net \"roofline\" figure TFLOPs ICLR H100 after:2024-01-01",
+      "\"Figure\" \"Roofline plot\" after:2024-01-01 GPU \"A100\" memory",
+      "\"roofline analysis\" \"Figure\" site:proceedings.mlsys.org \"A100\" GPU roofline plot",
+      "\"roofline plot\" H100 arithmetic intensity GPU site:dl.acm.org 2025 figure",
+      "\"roofline analysis\" \"Figure\" site:openaccess.thecvf.com after:2024-01-01 A100 GPU"
+    ],
+    "notes": "首页检索屋顶线与算术强度。早期 CVPR/ICCV 结果超时段，ICS 论文 Figure 1 在第 8 页。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" \"roofline\" site:proceedings.mlr.press ICML 2025 arithmetic intensity",
+      "\"roofline\" \"arithmetic intensity\" site:usenix.org/system/files after:2024-01-01",
+      "\"roofline model\" site:proceedings.mlsys.org after:2024-01-01",
+      "site:proceedings.neurips.cc \"roofline\" \"arithmetic intensity\" 2024 or 2025 TFLOPS",
+      "site:openreview.net \"roofline\" figure TFLOPs ICLR H100 after:2024-01-01",
+      "\"Figure\" \"Roofline plot\" after:2024-01-01 GPU \"A100\" memory",
+      "\"roofline analysis\" \"Figure\" site:proceedings.mlsys.org \"A100\" GPU roofline plot",
+      "\"roofline plot\" H100 arithmetic intensity GPU site:dl.acm.org 2025 figure",
+      "\"roofline analysis\" \"Figure\" site:openaccess.thecvf.com after:2024-01-01 A100 GPU"
+    ],
+    "notes": "ICS 作者正式排版版本带 ACM DOI 及会议页眉。Centimani 只用 roofline 作为模型名称，NeurIPS 的邻域注意力论文给公式而无对应图，未采用。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Taking GPU Programming Models to Task for Performance Portability",
+        "venue": "ICS",
+        "year": 2025,
+        "url": "https://doi.org/10.1145/3721145.3730423",
+        "pdf": "https://www.cs.umd.edu/~bhatele/pubs/pdf/2025/ics2025.pdf",
+        "page": 8,
+        "figure": "Figure 1",
+        "image": "experiments/2025_ICS_GPUModels_F1.png",
+        "analysis": "experiments/2025_ICS_GPUModels_F1.md",
+        "metadata_url": "https://api.crossref.org/works/10.1145/3721145.3730423",
+        "recommended": true,
+        "recommendation_reason": "双对数轴上，带宽斜线与不同精度的计算上限水平线限定性能边界。点位由内核的算术强度与实测吞吐决定，硬件分别成图。",
+        "recommended_view": "experiments/2025_ICS_GPUModels_F1.png"
+      }
+    ]
+  }
+}

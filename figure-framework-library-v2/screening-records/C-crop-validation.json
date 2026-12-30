@@ -1,0 +1,122 @@
+[
+  {
+    "paper": "LiveInteractive",
+    "source_page": 1,
+    "bbox": [
+      317,
+      213,
+      554,
+      488
+    ],
+    "PNG_size": [
+      1317,
+      1529
+    ],
+    "PNG_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "original_page_contents_unchanged": true,
+    "final_png_visual_reviewed": true,
+    "crop_pdf_rendered": true,
+    "cropped_pdf_visual_reviewed": true,
+    "visual_review_result": "完整Figure1面板、图内文字、坐标轴、图例与连线保留；无标题、正文及caption混入；少量白边。",
+    "PNG_sha256": "04a69e4c2c0d703fad4726961c80588e7e3508b9fef43f46b78835fbb21e9b2c"
+  },
+  {
+    "paper": "TwigVLM",
+    "source_page": 1,
+    "bbox": [
+      317,
+      285,
+      555,
+      433
+    ],
+    "PNG_size": [
+      1323,
+      823
+    ],
+    "PNG_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "original_page_contents_unchanged": true,
+    "final_png_visual_reviewed": true,
+    "crop_pdf_rendered": true,
+    "cropped_pdf_visual_reviewed": true,
+    "visual_review_result": "完整Figure1面板、图内文字、坐标轴、图例与连线保留；无标题、正文及caption混入；少量白边。",
+    "PNG_sha256": "5a99278d81375f01419a5a5a2705dda284b51e948650c2b2e763adffafc2bbca"
+  },
+  {
+    "paper": "SpatialSplat",
+    "source_page": 1,
+    "bbox": [
+      68,
+      230,
+      544,
+      363
+    ],
+    "PNG_size": [
+      2646,
+      740
+    ],
+    "PNG_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "original_page_contents_unchanged": true,
+    "final_png_visual_reviewed": true,
+    "crop_pdf_rendered": true,
+    "cropped_pdf_visual_reviewed": true,
+    "visual_review_result": "完整Figure1面板、图内文字、坐标轴、图例与连线保留；无标题、正文及caption混入；少量白边。",
+    "PNG_sha256": "19ff62fddb1451c9e22a9624b736ea91144fcfb3d94b54c6caf16653b77c5034"
+  },
+  {
+    "paper": "MLPLearner",
+    "source_page": 1,
+    "bbox": [
+      49,
+      238,
+      545,
+      383
+    ],
+    "PNG_size": [
+      2756,
+      806
+    ],
+    "PNG_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "original_page_contents_unchanged": true,
+    "final_png_visual_reviewed": true,
+    "crop_pdf_rendered": true,
+    "cropped_pdf_visual_reviewed": true,
+    "visual_review_result": "完整Figure1面板、图内文字、坐标轴、图例与连线保留；无标题、正文及caption混入；少量白边。",
+    "PNG_sha256": "dbfcabfa9c6e8e1dfb98f6bd5768e1aa8bc799f754faa09e8f69a470c333d368"
+  },
+  {
+    "paper": "CD2VAE",
+    "source_page": 1,
+    "bbox": [
+      316,
+      234,
+      546,
+      417
+    ],
+    "PNG_size": [
+      1279,
+      1017
+    ],
+    "PNG_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "original_page_contents_unchanged": true,
+    "final_png_visual_reviewed": true,
+    "crop_pdf_rendered": true,
+    "cropped_pdf_visual_reviewed": true,
+    "visual_review_result": "完整Figure1面板、图内文字、坐标轴、图例与连线保留；无标题、正文及caption混入；少量白边。",
+    "PNG_sha256": "0befa560f15dae84ccd06391e8c1598c8a8cb30cded3ef9a380c0d37bf9b547d"
+  }
+]

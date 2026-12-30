@@ -1,0 +1,63 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" learning rate batch size validation accuracy heatmap two hyperparameters sensitivity training loss ICLR",
+      "\"Figure 1\" \"heatmaps\" \"learning rate\" \"batch size\" validation error landscape hyperparameters site:arxiv.org",
+      "\"Figure 1: Heatmap\" \"learning rates\" \"batch sizes\" training error heatmap grid validation model performance \"Figure 1:\"",
+      "\"Figure 1: Test accuracy\" \"learning rate\" \"batch size\" heatmap grid Batch Size models hyperparameter \"Figure 1\" site:proceedings.mlr.press",
+      "site:aclanthology.org \"Figure 1:\" \"depth\" \"needle\" heatmaps \"context length\" first page \"retrieval\"",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"loss\" \"heatmap\" varying \"parameters\" accuracy impact performance different combinations"
+    ],
+    "notes": "检查多语种、上下文位置、训练网格。语种×长度中语言为类别，未作为两个可控数值参数。采用可操控的输入长度和插入位置作为测试条件。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "SEAL: Scaling to Emphasize Attention for Long-Context Retrieval",
+        "venue": "ACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.acl-long.1405/",
+        "pdf": "https://aclanthology.org/2025.acl-long.1405.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 左侧上、下热图及共享上下文",
+        "image": "teaser/22_2025_SEAL_F1.png",
+        "analysis": "teaser/22_2025_SEAL_F1.md",
+        "bbox_pt": [
+          304,
+          215,
+          531,
+          404
+        ],
+        "original_pdf_crop": "teaser/22_2025_SEAL_F1.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:proceedings.mlr.press \"heatmap\" \"learning rate\" \"batch size\" test accuracy validation heatmap experiments",
+      "site:openaccess.thecvf.com \"sensitivity\" \"heatmap\" \"parameters\" hyper-parameter experiments Figure two coefficients 2025"
+    ],
+    "notes": "查超参数调优、学习率与批量的联合扫描。ACML 论文将实测与代理模型分开，按正文说明核定格值。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "NAS-HPO-Bench-II: A Benchmark Dataset on Joint Optimization of Convolutional Neural Network Architecture and Training Hyperparameters",
+        "venue": "ACML",
+        "year": 2021,
+        "url": "https://proceedings.mlr.press/v157/hirose21a.html",
+        "pdf": "https://proceedings.mlr.press/v157/hirose21a/hirose21a.pdf",
+        "page": 7,
+        "figure": "Figure 3 · 左图",
+        "image": "experiments/22_2021_NASHPObench_F3.png",
+        "analysis": "experiments/22_2021_NASHPObench_F3.md",
+        "bbox_pt": [
+          88,
+          91,
+          300,
+          269
+        ],
+        "original_pdf_crop": "experiments/22_2021_NASHPObench_F3.pdf",
+        "full_image": "experiments/22_2021_NASHPObench_F3_full.png"
+      }
+    ]
+  }
+}

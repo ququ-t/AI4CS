@@ -1,0 +1,53 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="D_02_bubble_rows" viewBox="0 0 502 148" width="502pt" height="148pt">
+  <rect id="canvas_background" width="502" height="148" fill="#FFFFFF"/>
+  <g id="panel_d">
+    <g id="d_group_header">
+      <text id="d_index" x="5" y="14.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(d)</text>
+      <text id="d_title" x="21" y="14.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Experimental evidence</text>
+    </g>
+    <g id="d_group_shared_key">
+      <text id="d_metric" x="149" y="14.3208" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8.2" font-weight="700" text-anchor="start">[Metric · unit · direction]</text>
+      <circle cx="309" cy="11.5" r="2.9" id="d_proposed_swatch" fill="#8FD3C0" stroke="#006F68" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="d_proposed_title" x="315" y="14.252" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="start">Proposed</text>
+      <circle cx="370" cy="11.5" r="2.9" id="d_baseline_a_swatch" fill="#AEC4D6" stroke="#445E70" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="d_baseline_a_title" x="376" y="14.252" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="start">Baseline A</text>
+      <circle cx="436" cy="11.5" r="2.9" id="d_baseline_b_swatch" fill="#D1DDE4" stroke="#445E70" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="d_baseline_b_title" x="442" y="14.252" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="start">Baseline B</text>
+    </g>
+    <g id="d_group_plot_0">
+      <text id="d_plot_0_facet" x="5" y="41.4928" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.7" font-weight="700" text-anchor="start">Setting A</text>
+      <text id="d_plot_0_delta" x="5" y="58.7864" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="8.1" font-weight="700" text-anchor="start">[Change]</text>
+      <path d="M85 31 L493 31" id="d_plot_0_grid_0" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M85 43.33331 L493 43.33331" id="d_plot_0_grid_1" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M85 55.66669 L493 55.66669" id="d_plot_0_grid_2" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M85 30 L85 68 L493 68" id="d_plot_0_axes" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <path d="M153 68 L153 70" id="d_plot_0_tick_0" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_0_category_0" x="153" y="79.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category A</text>
+      <path d="M289 68 L289 70" id="d_plot_0_tick_1" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_0_category_1" x="289" y="79.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category B</text>
+      <path d="M425 68 L425 70" id="d_plot_0_tick_2" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_0_category_2" x="425" y="79.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category C</text>
+    </g>
+    <g id="d_group_plot_1">
+      <text id="d_plot_1_facet" x="5" y="100.4928" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.7" font-weight="700" text-anchor="start">Setting B</text>
+      <text id="d_plot_1_delta" x="5" y="117.7864" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="8.1" font-weight="700" text-anchor="start">[Change]</text>
+      <path d="M85 90 L493 90" id="d_plot_1_grid_0" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M85 102.33331 L493 102.33331" id="d_plot_1_grid_1" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M85 114.66669 L493 114.66669" id="d_plot_1_grid_2" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M85 89 L85 127 L493 127" id="d_plot_1_axes" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <path d="M153 127 L153 129" id="d_plot_1_tick_0" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_1_category_0" x="153" y="138.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category A</text>
+      <path d="M289 127 L289 129" id="d_plot_1_tick_1" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_1_category_1" x="289" y="138.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category B</text>
+      <path d="M425 127 L425 129" id="d_plot_1_tick_2" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_1_category_2" x="425" y="138.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category C</text>
+    </g>
+    <g id="d_group_size_key">
+      <circle cx="81" cy="23" r="1.35" id="d_size_key_0" fill="#FFFFFF" stroke="#445E70" stroke-width="0.7" stroke-linejoin="round"/>
+      <circle cx="91" cy="23" r="2.5" id="d_size_key_1" fill="#FFFFFF" stroke="#445E70" stroke-width="0.7" stroke-linejoin="round"/>
+      <circle cx="101" cy="23" r="3.65" id="d_size_key_2" fill="#FFFFFF" stroke="#445E70" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_size_variable" x="109" y="25.6832" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.8" font-weight="400" text-anchor="start">Radius ∝ [secondary measure]</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,47 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"throughput-latency\" 2025 filetype:pdf",
+      "site:vldb.org/pvldb \"Figure 1\" \"latency\" \"throughput\" tradeoff after:2024-01-01",
+      "site:proceedings.mlsys.org \"Figure 1\" \"throughput-latency\" after:2024-01-01"
+    ],
+    "notes": "Oze 首页经 PDF 第 1 页核实。另有本地 DPara 预印本未见正式发表依据，FDBKeeper 首图按并发数分开画吞吐和时延，均未计入。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Oze: Decentralized Graph-based Concurrency Control for Long-running Update Transactions",
+        "venue": "PVLDB",
+        "year": 2025,
+        "url": "https://doi.org/10.14778/3742728.3742730",
+        "pdf": "https://vldb.org/pvldb/vol18/p2321-nemoto.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/2025_PVLDB_Oze_F1.png",
+        "analysis": "teaser/2025_PVLDB_Oze_F1.md",
+        "metadata_url": "https://api.crossref.org/works/10.14778/3742728.3742730"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:usenix.org/system/files 2025 \"latency vs throughput\" \"Figure\"",
+      "site:vldb.org/pvldb \"Figure 1\" \"latency\" \"throughput\" tradeoff after:2024-01-01",
+      "site:proceedings.mlsys.org \"Figure 1\" \"throughput-latency\" after:2024-01-01"
+    ],
+    "notes": "OrbitCache 正文明确说明调发包速率、横轴取实收吞吐，符合负载扫描要求。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Pushing the Limits of In-Network Caching for Key-Value Stores",
+        "venue": "NSDI",
+        "year": 2025,
+        "url": "https://www.usenix.org/conference/nsdi25/presentation/kim",
+        "pdf": "https://www.usenix.org/system/files/nsdi25-kim.pdf",
+        "page": 11,
+        "figure": "Figure 10",
+        "image": "experiments/2025_NSDI_OrbitCache_F10.png",
+        "analysis": "experiments/2025_NSDI_OrbitCache_F10.md"
+      }
+    ]
+  }
+}

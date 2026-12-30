@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="parity" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Parity plot</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 11. Illustrative data only. Original physical size 207 × 92 pt. 对角线对照散点图。一个点是一项可比实例，横轴为参照，纵轴为本文，两个轴采用相同范围和比例，画出 y = x。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-11-003">New score (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-11-004">One point per task</text>
+<line x1="92.666667" x2="172.666667" y1="94.666667" y2="94.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-11-005"/>
+<text x="87.333333" y="97.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-11-006">30</text>
+<line x1="92.666667" x2="172.666667" y1="54.666667" y2="54.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-11-007"/>
+<text x="87.333333" y="57.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-11-008">60</text>
+<line x1="92.666667" x2="172.666667" y1="14.666667" y2="14.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-11-009"/>
+<text x="87.333333" y="17.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-11-010">90</text>
+<line x1="92.666667" x2="92.666667" y1="14.666667" y2="94.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-11-011"/>
+<line x1="92.666667" x2="172.666667" y1="94.666667" y2="94.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-11-012"/>
+<text x="92.666667" y="105.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-11-013">30</text>
+<text x="132.666667" y="105.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-11-014">60</text>
+<text x="172.666667" y="105.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-11-015">90</text>
+<text x="132.666667" y="119.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="550" id="fig-11-016">Ref. score (%) ↑</text>
+<line x1="92.666667" x2="172.666667" y1="94.666667" y2="14.666667" stroke="#526879" stroke-width="0.866667" stroke-dasharray="2.666667 2" id="fig-11-017"/>
+<circle cx="99.333333" cy="81.333333" r="2.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-11-018"/>
+<circle cx="108.666667" cy="61.333333" r="2.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-11-019"/>
+<circle cx="114" cy="80" r="2.6" fill="#2E4352" stroke="none" stroke-width="0.666667" id="fig-11-020"/>
+<circle cx="124.666667" cy="50.666667" r="2.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-11-021"/>
+<circle cx="128.666667" cy="37.333333" r="2.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-11-022"/>
+<circle cx="134" cy="72" r="2.6" fill="#2E4352" stroke="none" stroke-width="0.666667" id="fig-11-023"/>
+<circle cx="136.666667" cy="54.666667" r="2.6" fill="#2E4352" stroke="none" stroke-width="0.666667" id="fig-11-024"/>
+<circle cx="143.333333" cy="29.333333" r="2.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-11-025"/>
+<circle cx="147.333333" cy="24" r="2.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-11-026"/>
+<circle cx="159.333333" cy="33.333333" r="2.6" fill="#2E4352" stroke="none" stroke-width="0.666667" id="fig-11-027"/>
+<circle cx="162" cy="17.333333" r="2.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-11-028"/>
+<circle cx="151.333333" cy="46.666667" r="2.6" fill="#2E4352" stroke="none" stroke-width="0.666667" id="fig-11-029"/>
+<text x="70" y="36.666667" text-anchor="end" fill="#713E50" font-size="8.0" font-weight="550" id="fig-11-030">New &gt; Ref.</text>
+<text x="182.666667" y="80" text-anchor="start" fill="#2E4352" font-size="8.0" font-weight="550" id="fig-11-031">New &lt; Ref.</text>
+</svg>

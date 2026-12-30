@@ -1,0 +1,81 @@
+{
+  "category": "A_system_overview",
+  "scope": "官方论文集和公开全文检索；下列条目区分实际PDF首页视觉检查和网页/文本预筛，未将预筛当作视觉验收。",
+  "selected": [
+    "EfficientSAM: Leveraged Masked Image Pretraining for Efficient Segment Anything",
+    "Terabyte-Scale Analytics in the Blink of an Eye",
+    "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+    "METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models",
+    "Efficient Multitask Dense Predictor via Binarization"
+  ],
+  "rejected": [
+    {
+      "paper": "Fast3R: Towards 3D Reconstruction of 1000+ Images in One Forward Pass",
+      "stage": "page1_and_crop_visual",
+      "source": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Fast3R_Towards_3D_Reconstruction_of_1000_Images_in_One_Forward_CVPR_2025_paper.pdf",
+      "reason": "首页虽含联合输入、输出和FPS，但方法主体主要是简称黑箱，不能充分展开内部组成与协作；保留裁图备查，不计入四类正式数量。"
+    },
+    {
+      "paper": "SAM 2: Segment Anything in Images and Videos",
+      "stage": "page1_visual",
+      "reason": "系统、任务和数据引擎组织清楚，但图内数据量不能替代能力实验证据。"
+    },
+    {
+      "paper": "OpenVLA: An Open-Source Vision-Language-Action Model",
+      "stage": "page1_visual",
+      "source": "https://raw.githubusercontent.com/mlresearch/v270/main/assets/kim25c/kim25c.pdf",
+      "reason": "首页方法与多机器人场景有组织，但只有970k数据量和7B参数量，缺少图内性能测量。"
+    },
+    {
+      "paper": "RoboMamba: Efficient Vision-Language-Action Model for Robotic Reasoning and Manipulation",
+      "stage": "page1_visual",
+      "source": "https://papers.neurips.cc/paper_files/paper/2024/file/46a126492ea6fb87410e55a58df2e189-Paper-Conference.pdf",
+      "reason": "正式PDF首页无图。"
+    },
+    {
+      "paper": "EfficientTAM",
+      "stage": "web_text_prescreen",
+      "reason": "首页候选为性能散点，缺少方法组织。"
+    },
+    {
+      "paper": "SGLang",
+      "stage": "web_text_prescreen",
+      "reason": "方法图位于后页，不符合首页要求。"
+    },
+    {
+      "paper": "FlashInfer",
+      "stage": "web_text_prescreen",
+      "reason": "图1在后页。"
+    },
+    {
+      "paper": "SANA",
+      "stage": "web_text_prescreen",
+      "reason": "图内图像样例与速度信息不足以解释方法组织。"
+    },
+    {
+      "paper": "SANA-Sprint",
+      "stage": "web_text_prescreen",
+      "reason": "图1不在首页。"
+    },
+    {
+      "paper": "LightGaussian",
+      "stage": "web_text_prescreen",
+      "reason": "首页视觉输出和性能，缺少可理解的方法机制。"
+    },
+    {
+      "paper": "SAM-CLIP",
+      "stage": "venue_prescreen",
+      "reason": "CVPR workshop，不符合主会条件。"
+    },
+    {
+      "paper": "X-Decoder",
+      "stage": "year_prescreen",
+      "reason": "2023，不在2024至2026范围。"
+    },
+    {
+      "paper": "SegLLM",
+      "stage": "web_text_prescreen",
+      "reason": "图1在后页。"
+    }
+  ]
+}

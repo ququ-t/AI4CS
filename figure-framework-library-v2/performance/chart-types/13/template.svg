@@ -1,0 +1,33 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="facets" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Small multiples</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 13. Illustrative data only. Original physical size 207 × 92 pt. 并列指标小图。每个指标用一幅独立坐标图，方法顺序、颜色一致，逐图标单位、方向、尺度。它是一种组合布局。</desc>
+<text x="74" y="12.666667" text-anchor="middle" fill="#2E4352" font-size="8.5333333" font-weight="600" id="fig-13-003">F1 (%) ↑</text>
+<text x="32" y="36" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-13-004">A</text>
+<line x1="42.666667" x2="105.333333" y1="33.333333" y2="33.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-005"/>
+<circle cx="74" cy="33.333333" r="3.666667" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-13-006"/>
+<text x="32" y="60" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-13-007">B</text>
+<line x1="42.666667" x2="105.333333" y1="57.333333" y2="57.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-008"/>
+<circle cx="63.033333" cy="57.333333" r="3.666667" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-13-009"/>
+<text x="32" y="84" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-13-010">New</text>
+<line x1="42.666667" x2="105.333333" y1="81.333333" y2="81.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-011"/>
+<circle cx="92.8" cy="81.333333" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-13-012"/>
+<text x="42.666667" y="100.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-13-013">50</text>
+<text x="105.333333" y="100.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-13-014">90</text>
+<text x="154.666667" y="12.666667" text-anchor="middle" fill="#2E4352" font-size="8.5333333" font-weight="600" id="fig-13-015">Time (ms) ↓</text>
+<line x1="123.333333" x2="186" y1="33.333333" y2="33.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-016"/>
+<circle cx="174.513333" cy="33.333333" r="3.666667" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-13-017"/>
+<line x1="123.333333" x2="186" y1="57.333333" y2="57.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-018"/>
+<circle cx="151.533333" cy="57.333333" r="3.666667" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-13-019"/>
+<line x1="123.333333" x2="186" y1="81.333333" y2="81.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-020"/>
+<circle cx="160.933333" cy="81.333333" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-13-021"/>
+<text x="123.333333" y="100.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-13-022">0</text>
+<text x="186" y="100.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-13-023">60</text>
+<text x="235.333333" y="12.666667" text-anchor="middle" fill="#2E4352" font-size="8.5333333" font-weight="600" id="fig-13-024">GB ↓</text>
+<line x1="204" x2="266.666667" y1="33.333333" y2="33.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-025"/>
+<circle cx="244.733333" cy="33.333333" r="3.666667" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-13-026"/>
+<line x1="204" x2="266.666667" y1="57.333333" y2="57.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-027"/>
+<circle cx="257.266667" cy="57.333333" r="3.666667" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-13-028"/>
+<line x1="204" x2="266.666667" y1="81.333333" y2="81.333333" stroke="#C4CFD6" stroke-width="1.6" id="fig-13-029"/>
+<circle cx="229.066667" cy="81.333333" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-13-030"/>
+<text x="204" y="100.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-13-031">0</text>
+<text x="266.666667" y="100.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-13-032">20</text>
+</svg>

@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="radar" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Radar chart</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 14. Illustrative data only. Original physical size 207 × 92 pt. 雷达图。每个轴为一个有依据的维度，各轴使用明确且方向一致的标准化规则。固定轴序，标出量程。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-14-003">Scale  0 – 1 ↑</text>
+<line x1="178" x2="190" y1="7.333333" y2="7.333333" stroke="#526879" stroke-width="1.666667" stroke-dasharray="3.333333 1.333333" id="fig-14-004"/>
+<line x1="224.666667" x2="236.666667" y1="7.333333" y2="7.333333" stroke="#713E50" stroke-width="1.666667" id="fig-14-005"/>
+<text x="194" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-14-006">Ref.</text>
+<text x="240.666667" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-14-007">New</text>
+<path d="M135.333333,50.833333 L144.426667,56.08 L144.426667,66.586667 L135.333333,71.833333 L126.24,66.586667 L126.24,56.08 Z" stroke="#C4CFD6" stroke-width="0.733333" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-14-008"/>
+<path d="M135.333333,40.333333 L153.52,50.833333 L153.52,71.833333 L135.333333,82.333333 L117.146667,71.833333 L117.146667,50.833333 Z" stroke="#C4CFD6" stroke-width="0.733333" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-14-009"/>
+<path d="M135.333333,29.833333 L162.613333,45.586667 L162.613333,77.08 L135.333333,92.833333 L108.053333,77.086667 L108.053333,45.586667 Z" stroke="#C4CFD6" stroke-width="0.733333" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-14-010"/>
+<path d="M135.333333,19.333333 L171.706667,40.333333 L171.706667,82.333333 L135.333333,103.333333 L98.96,82.333333 L98.96,40.333333 Z" stroke="#C4CFD6" stroke-width="0.733333" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-14-011"/>
+<line x1="135.333333" x2="135.333333" y1="61.333333" y2="19.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-14-012"/>
+<text x="135.333333" y="12.34" text-anchor="middle" fill="#3B1022" font-size="8.4" font-weight="450" id="fig-14-013">A</text>
+<line x1="135.333333" x2="171.706667" y1="61.333333" y2="40.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-14-014"/>
+<text x="180.073333" y="38.166667" text-anchor="middle" fill="#3B1022" font-size="8.4" font-weight="450" id="fig-14-015">B</text>
+<line x1="135.333333" x2="171.706667" y1="61.333333" y2="82.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-14-016"/>
+<text x="180.073333" y="89.826667" text-anchor="middle" fill="#3B1022" font-size="8.4" font-weight="450" id="fig-14-017">C</text>
+<line x1="135.333333" x2="135.333333" y1="61.333333" y2="103.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-14-018"/>
+<text x="135.333333" y="115.66" text-anchor="middle" fill="#3B1022" font-size="8.4" font-weight="450" id="fig-14-019">D</text>
+<line x1="135.333333" x2="98.96" y1="61.333333" y2="82.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-14-020"/>
+<text x="90.593333" y="89.833333" text-anchor="middle" fill="#3B1022" font-size="8.4" font-weight="450" id="fig-14-021">E</text>
+<line x1="135.333333" x2="98.96" y1="61.333333" y2="40.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-14-022"/>
+<text x="90.593333" y="38.166667" text-anchor="middle" fill="#3B1022" font-size="8.4" font-weight="450" id="fig-14-023">F</text>
+<path d="M135.333333,31.933333 L152.793333,51.253333 L164.793333,78.34 L135.333333,88.633333 L106.6,77.926667 L118.6,51.673333 Z" stroke="#526879" stroke-width="1.333333" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-dasharray="3.333333 1.333333" id="fig-14-024"/>
+<path d="M135.333333,31.933333 L152.793333,51.253333 L164.793333,78.34 L135.333333,88.633333 L106.6,77.926667 L118.6,51.673333 Z" stroke="#526879" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-14-025"/>
+<circle cx="135.333333" cy="31.933333" r="2" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-14-026"/>
+<circle cx="152.793333" cy="51.253333" r="2" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-14-027"/>
+<circle cx="164.793333" cy="78.34" r="2" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-14-028"/>
+<circle cx="135.333333" cy="88.633333" r="2" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-14-029"/>
+<circle cx="106.6" cy="77.926667" r="2" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-14-030"/>
+<circle cx="118.6" cy="51.673333" r="2" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-14-031"/>
+<path d="M135.333333,23.113333 L168.066667,42.433333 L155.34,72.88 L135.333333,98.293333 L105.146667,78.766667 L108.053333,45.586667 Z" stroke="#713E50" stroke-width="1.333333" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-14-032"/>
+<path d="M135.333333,23.113333 L168.066667,42.433333 L155.34,72.88 L135.333333,98.293333 L105.146667,78.766667 L108.053333,45.586667 Z" stroke="#713E50" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-14-033"/>
+<circle cx="135.333333" cy="23.113333" r="2" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-14-034"/>
+<circle cx="168.066667" cy="42.433333" r="2" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-14-035"/>
+<circle cx="155.34" cy="72.88" r="2" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-14-036"/>
+<circle cx="135.333333" cy="98.293333" r="2" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-14-037"/>
+<circle cx="105.146667" cy="78.766667" r="2" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-14-038"/>
+<circle cx="108.053333" cy="45.586667" r="2" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-14-039"/>
+</svg>

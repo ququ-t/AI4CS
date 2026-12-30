@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="connected_scatter" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Connected scatterplot</title><desc>Example 18. Illustrative data only. Original physical size 207 × 92 pt. 有序连线散点图。一组内按真实预算或迭代次序连接配置点，横纵轴分别编码成本与质量。标起点、终点和关键档位。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-18-003">Quality (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-18-004">Increasing budget  1 → 5</text>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-18-005"/>
+<text x="23.333333" y="95.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-006">40</text>
+<line x1="28.666667" x2="264.666667" y1="63.6" y2="63.6" stroke="#D9E3E8" stroke-width="0.666667" id="fig-18-007"/>
+<text x="23.333333" y="66.266667" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-008">60</text>
+<line x1="28.666667" x2="264.666667" y1="34.533333" y2="34.533333" stroke="#D9E3E8" stroke-width="0.666667" id="fig-18-009"/>
+<text x="23.333333" y="37.2" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-010">80</text>
+<line x1="28.666667" x2="28.666667" y1="20" y2="92.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-18-011"/>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-18-012"/>
+<text x="28.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-013">0</text>
+<text x="87.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-014">25</text>
+<text x="146.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-015">50</text>
+<text x="205.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-016">75</text>
+<text x="264.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-18-017">100</text>
+<text x="146.666667" y="117.333333" text-anchor="middle" fill="#476076" font-size="6.25pt" font-weight="550" id="fig-18-018">Latency (ms) ↓</text>
+<path d="M52.266667,78.133333 L85.306667,60.693333 L132.506667,41.8 L186.786667,46.16 L231.626667,31.626667" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-18-019"/>
+<circle cx="52.266667" cy="78.133333" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-18-020"/>
+<circle cx="85.306667" cy="60.693333" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-18-021"/>
+<circle cx="132.506667" cy="41.8" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-18-022"/>
+<circle cx="186.786667" cy="46.16" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-18-023"/>
+<circle cx="231.626667" cy="31.626667" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-18-024"/>
+<text x="52.266667" y="71.466667" text-anchor="middle" fill="#007B72" font-size="6.5pt" font-weight="650" id="fig-18-025">1</text>
+<text x="85.306667" y="54.026667" text-anchor="middle" fill="#007B72" font-size="6.5pt" font-weight="650" id="fig-18-026">2</text>
+<text x="132.506667" y="35.133333" text-anchor="middle" fill="#007B72" font-size="6.5pt" font-weight="650" id="fig-18-027">3</text>
+<text x="186.786667" y="58.16" text-anchor="middle" fill="#007B72" font-size="6.5pt" font-weight="650" id="fig-18-028">4</text>
+<text x="231.626667" y="24.96" text-anchor="middle" fill="#007B72" font-size="6.5pt" font-weight="650" id="fig-18-029">5</text>
+</svg>

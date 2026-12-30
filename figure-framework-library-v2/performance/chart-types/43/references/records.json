@@ -1,0 +1,59 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"latency breakdown\" site:openaccess.thecvf.com 2025",
+      "site:openaccess.thecvf.com/content/CVPR2025/papers \"Figure 1.\" \"breakdown\" \"Latency\" #page=1",
+      "site:aclanthology.org \"Figure 1\" \"breakdown\" percentages EMNLP after:2024-01-01"
+    ],
+    "notes": "CVPR 2026 两篇首页分别呈现阶段占比与绝对延迟，后者的增益标注须回查未舍入值。另查 CVPR 2025 深度估计论文，Figure 1 在第 2 页。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Accelerating Streaming Video Large Language Models via Hierarchical Token Compression",
+        "venue": "CVPR",
+        "year": 2026,
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Wang_Accelerating_Streaming_Video_Large_Language_Models_via_Hierarchical_Token_Compression_CVPR_2026_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_Accelerating_Streaming_Video_Large_Language_Models_via_Hierarchical_Token_Compression_CVPR_2026_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/2026_CVPR_STC_F1.png",
+        "analysis": "teaser/2026_CVPR_STC_F1.md"
+      },
+      {
+        "match": "strict",
+        "title": "Test-time Sparsity for Extreme Fast Action Diffusion",
+        "venue": "CVPR",
+        "year": 2026,
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Ji_Test-time_Sparsity_for_Extreme_Fast_Action_Diffusion_CVPR_2026_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_Test-time_Sparsity_for_Extreme_Fast_Action_Diffusion_CVPR_2026_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/2026_CVPR_TestTimeSparsity_F1.png",
+        "analysis": "teaser/2026_CVPR_TestTimeSparsity_F1.md"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:usenix.org/system/files \"latency breakdown\" NSDI 2024",
+      "site:openaccess.thecvf.com/content/CVPR2025/papers \"Figure 1.\" \"breakdown\" \"Latency\" #page=1",
+      "site:aclanthology.org \"Figure 1\" \"breakdown\" percentages EMNLP after:2024-01-01"
+    ],
+    "notes": "优先复用本地 TerabyteScale 原文第 9 页的按秒分项图，与首页按份额图互补。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Terabyte-Scale Analytics in the Blink of an Eye",
+        "venue": "VLDB",
+        "year": 2026,
+        "url": "https://doi.org/10.14778/3773749.3773754",
+        "pdf": "https://www.vldb.org/pvldb/vol19/p141-sen.pdf",
+        "page": 9,
+        "figure": "Figure 7",
+        "image": "experiments/2026_VLDB_TerabyteScale_F7.png",
+        "analysis": "experiments/2026_VLDB_TerabyteScale_F7.md",
+        "metadata_url": "https://api.crossref.org/works/10.14778/3773749.3773754"
+      }
+    ]
+  }
+}

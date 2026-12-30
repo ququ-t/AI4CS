@@ -1,0 +1,1 @@
+Figure 7. Each point above the diagonal represents a dataset where using our soft-DTW barycenter rather than that of DBA improves the accuracy of the nearest nearest centroid classiﬁer. This is the case for 75% of the datasets in the UCR archive.

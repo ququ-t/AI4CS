@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="B_01_core_flow" viewBox="0 0 266 187" width="266pt" height="187pt">
+  <rect id="canvas_background" width="266" height="187" fill="#FFFFFF"/>
+  <g id="panel_b">
+    <g id="b_group_header">
+      <text id="b_index" x="5" y="14.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(b)</text>
+      <text id="b_title" x="21" y="14.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Core method</text>
+    </g>
+    <g id="b_group_inputs">
+      <text id="b_input_label" x="30" y="45.9584" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8.6" font-weight="700" text-anchor="middle">Inputs</text>
+      <rect x="6" y="55" width="47" height="23" rx="2.3" id="b_input_slot_0" fill="#F1F5F7" stroke="#CBD9DF" stroke-width="0.65" stroke-linejoin="round"/>
+      <text id="b_input_text_0" x="29.5" y="69.3208" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.2" font-weight="400" text-anchor="middle">Task</text>
+      <rect x="6" y="89" width="47" height="23" rx="2.3" id="b_input_slot_1" fill="#F1F5F7" stroke="#CBD9DF" stroke-width="0.65" stroke-linejoin="round"/>
+      <text id="b_input_text_1" x="29.5" y="103.3208" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.2" font-weight="400" text-anchor="middle">Context</text>
+      <path d="M53 66.5 L61 66.5 L61 100.5 L53 100.5" id="b_input_bus" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M61 83.5 L72 83.5" id="b_entry" fill="none" stroke="#445E70" stroke-width="0.95" stroke-linejoin="round"/>
+      <path d="M69.76213 84.72252 L72 83.5 L69.76213 82.27748" id="b_entry_tip" fill="none" stroke="#445E70" stroke-width="0.95" stroke-linejoin="round"/>
+    </g>
+    <g id="b_group_mechanism">
+      <rect x="73" y="32" width="119" height="99" rx="3.88278" id="b_core_boundary" fill="#E5F5F0" stroke="#006F68" stroke-width="1.05" stroke-linejoin="round"/>
+      <text id="b_core_name" x="132.5" y="47.1992" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.3" font-weight="700" text-anchor="middle">[Key mechanism]</text>
+      <rect x="83" y="57" width="99" height="24" rx="2.4" id="b_step_frame_0" fill="#FFFFFF" stroke="#85B9AC" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="b_step_text_0" x="132.5" y="71.9584" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.6" font-weight="700" text-anchor="middle">Operation A</text>
+      <rect x="83" y="98" width="99" height="24" rx="2.4" id="b_step_frame_1" fill="#FFFFFF" stroke="#85B9AC" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="b_step_text_1" x="132.5" y="112.9584" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.6" font-weight="700" text-anchor="middle">Operation B</text>
+      <path d="M132.5 81 L132.5 97" id="b_internal_flow" fill="none" stroke="#006F68" stroke-width="1.12" stroke-linejoin="round"/>
+      <path d="M130.82205 93.92843 L132.5 97 L134.17803 93.92843" id="b_internal_flow_tip" fill="none" stroke="#006F68" stroke-width="1.12" stroke-linejoin="round"/>
+    </g>
+    <g id="b_group_output">
+      <text id="b_output_label" x="235" y="45.9584" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8.6" font-weight="700" text-anchor="middle">Output</text>
+      <rect x="211" y="55" width="49" height="57" rx="4.9" id="b_output_slot" fill="#F1F5F7" stroke="#CBD9DF" stroke-width="0.65" stroke-linejoin="round"/>
+      <text id="b_output_example" x="235.5" y="86.3896" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.4" font-weight="700" text-anchor="middle">[Result]</text>
+      <path d="M192 83.5 L210 83.5" id="b_output_flow" fill="none" stroke="#006F68" stroke-width="1.25" stroke-linejoin="round"/>
+      <path d="M206.92843 85.17803 L210 83.5 L206.92843 81.82205" id="b_output_flow_tip" fill="none" stroke="#006F68" stroke-width="1.25" stroke-linejoin="round"/>
+    </g>
+    <g id="b_group_optional_feedback">
+      <path d="M235.5 112 L235.5 151 L132.5 151 L132.5 132" id="b_feedback_route" fill="none" stroke="#006F68" stroke-width="0.9" stroke-linejoin="round" stroke-dasharray="3.6 2.7"/>
+      <path d="M133.72252 134.23787 L132.5 132 L131.27748 134.23787" id="b_feedback_route_tip" fill="none" stroke="#006F68" stroke-width="0.9" stroke-linejoin="round"/>
+      <text id="b_feedback_label" x="183.5" y="164.252" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="middle">Optional feedback</text>
+    </g>
+  </g>
+</svg>

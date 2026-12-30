@@ -1,0 +1,35 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"box plot\" performance LLM accuracy site:aclanthology.org filetype:pdf",
+      "\"Figure 1: Box\" performance accuracy distribution site:aclanthology.org 2025 filetype:pdf",
+      "\"Figure 1. Box\" errors distribution accuracy performance site:openaccess.thecvf.com -supplementary -supplemental filetype:pdf"
+    ],
+    "notes": "NAACL 2025 的真假故事识别箱图在第 3 页，PMLR 的算法遗憾箱图在第 8 页，虽为 Figure 1 均不属于首页。CVF 另有 box sizes 表示检测框几何的候选，相关定义不符。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure 3\" \"boxplots\" performance LLM spread site:aclanthology.org filetype:pdf",
+      "\"Figure 1: Boxplots\" performance evaluation site:proceedings.mlr.press filetype:pdf"
+    ],
+    "notes": "复用本地 PVLDB 实验全文。明确给出 P2/P98 须端，优先于只写 boxplot 的候选。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Enhancing Transaction Processing through Indirection Skipping",
+        "venue": "PVLDB 18(11)",
+        "year": 2025,
+        "url": "https://www.vldb.org/pvldb/volumes/18/",
+        "pdf": "https://www.vldb.org/pvldb/vol18/p4104-otaki.pdf",
+        "page": 12,
+        "figure": "Figure 6(b)",
+        "image": "experiments/26_2025_Otaki_F6b.png",
+        "analysis": "experiments/26_2025_Otaki_F6b.md",
+        "recommended": true,
+        "recommendation_reason": "看完整图顶端图例和中间的 (b)。五档操作配比各放三种配置，箱体和中线分别给出四分位范围和中位数。原图须端取第 2 和第 98 百分位，新图需写清自己的定义。",
+        "recommended_view": "experiments/26_2025_Otaki_F6b_full.png"
+      }
+    ]
+  }
+}

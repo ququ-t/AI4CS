@@ -1,0 +1,70 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" heatmap accuracy scores models datasets benchmark LLM evaluation filetype:pdf",
+      "site:aclanthology.org/2025 \"Figure 1: Heatmap\" performance models scores languages benchmark scores",
+      "site:aclanthology.org \"Figure 1: Heatmap\" F1 scores cross-lingual transfer models accuracy results heatmaps filetype:pdf",
+      "site:openaccess.thecvf.com \"Figure 1\" heatmap transfer performance model datasets scores performance drop",
+      "site:aclanthology.org \"Figure 1: Heatmap of\" accuracy scores results performance filetype:pdf",
+      "site:proceedings.mlr.press \"Figure 1\" accuracy heatmap tasks performance transfer filetype:pdf"
+    ],
+    "notes": "核验 ACL 安全分的原值网格，排除无数字的注意力地图和红蓝净变化。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "LASA: Language-Agnostic Semantic Alignment at the Semantic Bottleneck for LLM Safety",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://aclanthology.org/2026.acl-long.1913/",
+        "pdf": "https://aclanthology.org/2026.acl-long.1913.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/LASA-p1.png",
+        "analysis": "teaser/LASA-p1.md",
+        "crop_pt": [
+          300,
+          203,
+          530,
+          387
+        ],
+        "vector": "teaser/LASA-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/LASA-p1.caption.txt"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" heatmap accuracy scores models datasets benchmark LLM evaluation results filetype:pdf",
+      "site:aclanthology.org/2025 \"Figure 1: Heatmap\" performance models scores languages benchmark scores",
+      "site:aclanthology.org \"Figure 1: Heatmap\" F1 scores cross-lingual transfer models accuracy results heatmaps filetype:pdf",
+      "site:openaccess.thecvf.com \"Figure 1\" heatmap transfer performance model datasets scores performance drop",
+      "site:aclanthology.org \"Figure 1: Heatmap of\" accuracy scores results performance filetype:pdf",
+      "site:proceedings.mlr.press \"Figure 1\" accuracy heatmap tasks performance transfer filetype:pdf"
+    ],
+    "notes": "检查长文基准与跨来源分类器的数值热图。优先保留轴和数字可读的同构面板。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Detecting (Un)answerability in Large Language Models with Linear Directions",
+        "venue": "EACL",
+        "year": 2026,
+        "url": "https://aclanthology.org/2026.eacl-long.29/",
+        "pdf": "https://aclanthology.org/2026.eacl-long.29.pdf",
+        "page": 6,
+        "figure": "Figure 3",
+        "image": "experiments/Answerability-p6.png",
+        "analysis": "experiments/Answerability-p6.md",
+        "crop_pt": [
+          68,
+          69,
+          527,
+          344
+        ],
+        "vector": "experiments/Answerability-p6.pdf",
+        "dpi": 400,
+        "caption": "experiments/Answerability-p6.caption.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" performance profiles Dolan Moré solvers benchmark optimization algorithms filetype:pdf",
+      "site:arxiv.org \"performance profiles\" dolan more \"Figure 1\" solvers numerical comparisons 2025",
+      "site:optimization-online.org \"Figure 1\" profiles solvers ratio to best first page performance profiles benchmarking optimization abstract filetype:pdf"
+    ],
+    "notes": "数值优化论文通常先讲定义，检索到 Figure 1 在后页的案例。未证实第一页实际有相对最优成本覆盖。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" performance profiles Dolan Moré solvers benchmark optimization algorithms evaluation experimental filetype:pdf",
+      "site:arxiv.org \"performance profiles\" dolan more \"Figure 1\" solvers numerical comparisons 2025",
+      "site:optimization-online.org \"Figure 1\" profiles solvers ratio to best first page performance profiles benchmarking optimization abstract filetype:pdf"
+    ],
+    "notes": "按求解器计时与迭代次数检索 Mathematical Programming 等。采用期刊年份及作者版本 PDF 页序，排除阈值直接用分数的另一种 performance profile。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Benchmarking Optimization Software with Performance Profiles",
+        "venue": "Mathematical Programming",
+        "year": 2002,
+        "url": "https://doi.org/10.1007/s101070100263",
+        "pdf": "https://arxiv.org/pdf/cs/0102001",
+        "page": 7,
+        "figure": "Fig. 4.1",
+        "image": "experiments/Profiles-p7.png",
+        "analysis": "experiments/Profiles-p7.md",
+        "crop_pt": [
+          75,
+          235,
+          417,
+          514
+        ],
+        "vector": "experiments/Profiles-p7.pdf",
+        "dpi": 400,
+        "caption": "experiments/Profiles-p7.caption.txt",
+        "recommended": true,
+        "recommendation_reason": "各任务耗时除以该任务最快成功耗时，横轴从一倍开始。四条阶梯用相同尺度显示各方法在给定倍数内覆盖的任务比例。",
+        "recommended_view": "experiments/Profiles-p7.png"
+      },
+      {
+        "match": "strict",
+        "title": "Primal and dual active-set methods for convex quadratic programming",
+        "venue": "Mathematical Programming",
+        "year": 2016,
+        "url": "https://doi.org/10.1007/s10107-015-0966-2",
+        "pdf": "https://arxiv.org/pdf/1503.08349",
+        "page": 28,
+        "figure": "Figure 1",
+        "image": "experiments/ActiveSet-p28.png",
+        "analysis": "experiments/ActiveSet-p28.md",
+        "crop_pt": [
+          88,
+          88,
+          290,
+          231
+        ],
+        "vector": "experiments/ActiveSet-p28.pdf",
+        "dpi": 400,
+        "caption": "experiments/ActiveSet-p28.caption.txt",
+        "companion": "experiments/ActiveSet-p28-context.png"
+      }
+    ]
+  }
+}

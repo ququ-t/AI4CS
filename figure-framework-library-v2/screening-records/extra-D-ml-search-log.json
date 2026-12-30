@@ -1,0 +1,271 @@
+{
+  "objective": "补充D能力展开型；本轮新增限定2025–2026正式主会、PDF第一页完整复合Figure1、共享方法作用+不同任务/应用/条件+实验量化",
+  "previous_search_log_read": "screening-records/D-search-log.json",
+  "searched_on": "2026-12-08",
+  "candidate_count": 29,
+  "candidates": [
+    {
+      "paper_title": "Poseidon: Efficient Foundation Models for PDEs",
+      "conference": "NeurIPS",
+      "year": 2024,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/84e1b1ec17bb11c57234e96433022a9a-Paper-Conference.pdf",
+      "status": "excluded",
+      "reason": "检索时仍按2024–2026范围；Figure 1在第2页；用户后续限定2025–2026，本轮不纳入2024。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Unisolver: PDE-Conditional Transformers Towards Universal Neural PDE Solvers",
+      "conference": "ICML",
+      "year": 2025,
+      "source_url": "https://ise.thss.tsinghua.edu.cn/~mlong/doc/Unisolver-ICML25.pdf",
+      "status": "excluded",
+      "reason": "作者版本首页搜索文本没有Figure 1，方法示意位于后页；未通过首页条件。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "MaRS",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/c47e6286162ec5442e06fe2b7cb7145f-Paper-Conference.pdf",
+      "status": "excluded",
+      "reason": "正式PDF检索显示Figure 1在第2页，编码器/槽/分类器概念示意，未构成首页方法+多应用+量化。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Foundation Models for Scientific Discovery",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/50896572558e01d1c6ad28018210554c-Paper-Position_Paper_Track.pdf",
+      "status": "excluded",
+      "reason": "官方路径明确Position Paper Track，且概念图在后页，不符合本轮主会实证复合teaser条件。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "PromptHub: Enhancing Multi-Prompt Visual In-Context Learning with Locality-Aware Fusion, Concentration and Alignment",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/0196eebbc8ee15f4e2f9d919d48642b4-Abstract-Conference.html",
+      "status": "excluded",
+      "reason": "已下载正式PDF并实际查看首页；首页只有标题作者摘要引言，无图。",
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "Retrv-R1: A Reasoning-Driven MLLM Framework for Universal and Efficient Multimodal Retrieval",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://scifigure.org/gallery/neurips",
+      "status": "not_selected_unconfirmed",
+      "reason": "图库发现候选；图1检索显示信息压缩与训练管线，未确认首页和同图量化，未以图库当官方收录证据。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "FOUNDER: Grounding Foundation Models in World Models for Open-Ended Embodied Decision Making",
+      "conference": "ICML",
+      "year": 2025,
+      "source_url": "https://openreview.net/attachment?id=UTT5OTyIWm&name=pdf",
+      "status": "excluded",
+      "reason": "PDF检索显示Figure 1在第4页，违反第一页条件。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "BridgeVLA: Input-Output Alignment for Efficient 3D Manipulation Learning with Vision-Language Models",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5c1a8aa04c1a2cf5013f28831870dafa-Paper-Conference.pdf",
+      "status": "excluded",
+      "reason": "方法、多场景和性能均适合，但正式PDF Figure 1在第2页，不用后页代替首页。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "TD-MPC2: Scalable, Robust World Models for Continuous Control",
+      "conference": "ICLR",
+      "year": 2024,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2024/file/cf73d57b6dcda32b293df7c2d5341f49-Paper-Conference.pdf",
+      "status": "excluded",
+      "reason": "首页图为纯性能曲线/条形图；用户最新限定2025–2026。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "GenRL: Multimodal-foundation world models for generalization in embodied agents",
+      "conference": "NeurIPS",
+      "year": 2024,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/3076133f08b40607d00a8f48f6acd71c-Paper-Conference.pdf",
+      "status": "excluded",
+      "reason": "首页共享方法通向多行为，但无性能量化；用户最新限定2025–2026。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "BLIP3-o: A Family of Fully Open Unified Multimodal Models—Architecture, Training and Dataset",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://openreview.net/pdf?id=9aI6XUDYLX",
+      "status": "excluded",
+      "reason": "搜索到的为under-review版本且Figure 1在第2页，不能据此确认正式主会或首页入选。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Ming-Omni: A Unified Multimodal Model for Perception and Generation",
+      "conference": "unconfirmed",
+      "year": 2026,
+      "source_url": "https://www.researchgate.net/publication/392597293_Ming-Omni_A_Unified_Multimodal_Model_for_Perception_and_Generation",
+      "status": "not_selected_unconfirmed",
+      "reason": "非官方检索提示Figure 1在第2页；未确认正式会议，不纳入。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "VILA-U: a Unified Foundation Model Integrating Visual Understanding and Generation",
+      "conference": "ICLR",
+      "year": 2025,
+      "source_url": "https://github.com/mit-han-lab/vila-u",
+      "status": "not_selected_unconfirmed",
+      "reason": "作者仓库称ICLR2025；已检索的Figure 1说明为训练/推理示意，尚无首页量化的证据；未作为正式PDF视觉验收。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Show-o2: Improved Native Unified Multimodal Models",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/file/43e8fd8b9581faa71a6a61602bc28435-Paper-Conference.pdf",
+      "status": "excluded",
+      "reason": "正式PDF检索显示Figure 1位于第4页，虽多输入输出但不是首页。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Reconstruction Alignment Improves Unified Multimodal Models",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://openreview.net/pdf/cc0abfcf9729999230013924e724cdc55d686340.pdf",
+      "status": "excluded",
+      "reason": "正式首页检索为性能散点+生成/编辑案例，未显示共享重建方法；下载返回HTTP403，未进行本地视觉验收，未收录。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Time-MoE: Billion-Scale Time Series Foundation Models with Mixture of Experts",
+      "conference": "ICLR",
+      "year": 2025,
+      "source_url": "https://openreview.net/pdf/a01143050833825a6bf2b23c034e500857336d6f.pdf",
+      "status": "excluded",
+      "reason": "Figure 1在第2页，且是纯性能比较图。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "From Experts to a Generalist: Toward General Whole-Body Control for Humanoid Robots",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://openreview.net/pdf?id=ZBSkyMwdEB",
+      "status": "excluded",
+      "reason": "首页Figure1为两段机器人动作序列，135秒是演示时长，不是对比实验量化。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "4KAgent: Agentic Any Image to 4K Super-Resolution",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://openreview.net/pdf/a21eb04c7d32521204cb8314e7f00c8a95cfa6b7.pdf",
+      "status": "excluded",
+      "reason": "首页Figure1是多域超分辨率案例，没有实验量化；4K是目标分辨率。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "DATPRL-IR: Multi-Domain All-in-One Image Restoration",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://openreview.net/pdf?id=CzVlgDOF7L",
+      "status": "excluded",
+      "reason": "跨域恢复案例+雷达位于PDF第2页，违反第一页条件。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Embodied-R1",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/0f7ad318868d228b980b13cf827e85f4-Paper-Conference.pdf",
+      "status": "excluded",
+      "reason": "方法+指向任务+多机器人条件+量化均强，但Figure1位于第2页。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "Object-Centric Agentic Robot Policies",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://openreview.net/pdf?id=ze5SVsXsmq",
+      "status": "not_selected_unconfirmed",
+      "reason": "搜索版本仍标Submitted；首页三个操作示例无性能量化，不纳入。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "DLM: Unified Decision Language Model for Offline Multi-Agent Sequential Decision Making",
+      "conference": "ICML",
+      "year": 2026,
+      "source_url": "https://proceedings.mlr.press/v306/zhang26v.html",
+      "status": "excluded",
+      "reason": "正式PMLR PDF已下载并实际查看首页；首页无图。",
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "DICEPTION: A Generalist Diffusion Model for Visual Perceptual Tasks",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "source_url": "https://papers.nips.cc/paper_files/paper/2025/hash/395371f778ebd4854b88521100af30ad-Abstract-Conference.html",
+      "status": "excluded",
+      "reason": "正式PDF已下载并实际查看首页；首页无图。",
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "UniMedVL: Unifying Medical Multimodal Understanding and Generation through Observation-Knowledge-Analysis",
+      "conference": "ICML",
+      "year": 2026,
+      "source_url": "https://proceedings.mlr.press/v306/ning26d.html",
+      "status": "accepted",
+      "reason": "正式PMLR首页完整Figure1：共享模型角色、多种独立理解/生成/跨模态任务、四组量化雷达。root已独立验收。",
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "conference": "ICML",
+      "year": 2026,
+      "source_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+      "status": "accepted",
+      "reason": "Formal PMLR first-page full Figure 1: shared Spatio-Vision+LLM, spatial perception/understanding and manipulation applications with corresponding radar/bar evidence; independently viewed and accepted by parent, full PNG/native PDF crop verified.",
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "TimeOmni-VL: Unified Models for Time Series Understanding and Generation",
+      "conference": "ICML",
+      "year": 2026,
+      "source_url": "https://proceedings.mlr.press/v306/guan26e.html",
+      "status": "excluded",
+      "reason": "正式PMLR首页实际查看；Figure1仅理解/生成/统一模型概念对照，无量化。",
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "TimeOmni-1: Incentivizing Complex Reasoning with Time Series in Large Language Models",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/f7227d037ee7202106f511f78e9ecb80-Abstract-Conference.html",
+      "status": "excluded",
+      "reason": "正式来源检索首页没有Figure1，未进入下载候选。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "EditVerse: Unifying Image and Video Editing and Generation with In-Context Learning",
+      "conference": "ICLR",
+      "year": 2026,
+      "source_url": "https://openreview.net/pdf?id=blJXE07r7I",
+      "status": "excluded",
+      "reason": "首页Figure1为多种视频/图像编辑案例集合，没有实验量化。",
+      "first_page_visually_reviewed": false
+    },
+    {
+      "paper_title": "MM-EMBED: Universal Multimodal Retrieval with Multimodal LLMs",
+      "conference": "ICLR",
+      "year": 2025,
+      "source_url": "https://www.rivista.ai/wp-content/uploads/2024/11/2411.02571v1.pdf",
+      "status": "excluded",
+      "reason": "搜索到作者公开版本Figure1在第2页；True/False相关性分数是单例输出，不是性能量化。",
+      "first_page_visually_reviewed": false
+    }
+  ],
+  "accepted_count": 2,
+  "downloaded_first_pages_visually_reviewed": 6
+}

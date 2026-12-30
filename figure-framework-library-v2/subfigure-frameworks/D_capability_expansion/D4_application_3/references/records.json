@@ -1,0 +1,209 @@
+[
+  {
+    "ref_id": "D4_R01",
+    "partition": "D4",
+    "partition_directory": "D4_application_3",
+    "source_key": "SpatioLM",
+    "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+    "conference": "ICML",
+    "year": 2026,
+    "official_evidence_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+    "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+    "local_source_pdf": null,
+    "pdf_page": 1,
+    "figure": "1",
+    "region_key": "SpatioLM-F1-manipulation-application",
+    "crop_bbox_pt": [
+      54,
+      377,
+      543,
+      457
+    ],
+    "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+    "original_page_size_pt": [
+      612,
+      792
+    ],
+    "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R01_SpatioLM_F1_manipulation_application.png",
+    "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R01_SpatioLM_F1_manipulation_application.pdf",
+    "source_origin": "existing_teaser",
+    "scheme": "方案一：应用入口—方法作用与输出—局部比较；方案二：真实行为过程（过程实例部分）",
+    "scope": "full_partition",
+    "original_semantics": "共享视觉语言基础适配为离散及连续动作两种配置，语言和图像请求对应动作输出及行为帧列，右侧比较该操作任务的平均成功率。",
+    "borrowed_organization": "完整保留本应用的配置/作用说明、请求、两种输出语义、行为实例和就近量化证据；三者在一个应用父区内横向相邻。",
+    "limitations": [
+      "原图是宽横排列，用于目标应用时按实际材料重排内部关系，不改变主框位置，也不必须复制适配模块或行为帧数。",
+      "柱图纵轴未在图内写出百分比；已由源PDF第8页 Table4及相邻正文确认四柱为 LIBERO 成功率百分比，分别比较离散与连续动作设置。每任务套件500次试验（10任务×50回合），表格给出四套件结果及平均。两组 Baseline 是对应动作设置的不同基线配置，不是同一个固定系统。",
+      "图内没有误差线或区间；行为帧列未给时间戳，不能推断等间隔、动作耗时或统计轨迹。",
+      "上方问答算术与雷达疑点不在此裁区；本区数值与正文一致不等于核验整篇所有结论。"
+    ],
+    "status": "valid",
+    "visually_checked": true,
+    "title": "操作应用的结构、行为与局部比较",
+    "resolution_dpi": 400,
+    "image_size_px": [
+      2717,
+      445
+    ],
+    "sha256_png": "476d0fc4733f986b789e2ffd11bb8746c259ca13730c784df64a55564c581f65",
+    "source_pdf_kind": "full_pdf",
+    "original_visual_source": "raw-teaser-figure/D_capability_expansion/2026_ICML_SpatioLM_fig1.png",
+    "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+    "semantic_crosscheck": "已读取并视觉核对全文PDF第8页Table4及相邻正文：四柱对应两动作设置下的基线/本文跨四套件平均成功率百分比；每套件500次试验。",
+    "subpanel": "底部 Downstream - Manipulation 完整应用；未编号子面板",
+    "quantitative_encoding": "横轴 Discrete / Continuous 表示离散/连续动作设置；组内灰色 Baseline 与橙色 Ours 为方法系列。每柱表示该配置在 LIBERO 四个任务套件上的平均成功率（%，越高越好），柱高从零基线线性编码数值；纵轴刻度为0、20、40、60、80、100，图内未写百分号，单位由PDF第8页 Table 4及相邻正文确认。离散组为79.2和91.0，连续组为95.3和96.3；两组 Baseline 分别是 SenseNovaSI-VLA0 和 SenseNovaSI-OFT，Ours 分别是 SpatioLM-VLA0 和 SpatioLM-OFT。每套件500次试验（10任务×50回合），单柱不是单个行为实例。颜色只区分系列，柱宽不编码数据，无误差线或区间。"
+  },
+  {
+    "ref_id": "D4_R02",
+    "partition": "D4",
+    "partition_directory": "D4_application_3",
+    "source_key": "LiveInteractive",
+    "paper_title": "Live Interactive Training for Video Segmentation",
+    "conference": "CVPR",
+    "year": 2026,
+    "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.pdf",
+    "local_source_pdf": "raw-teaser-figure/C_problem_solution/2026_CVPR_LiveInteractive_fig1.pdf",
+    "pdf_page": 1,
+    "figure": "1",
+    "region_key": "LiveInteractive-F1-correction-process",
+    "crop_bbox_pt": [
+      317,
+      213,
+      554,
+      421
+    ],
+    "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+    "original_page_size_pt": [
+      612,
+      792
+    ],
+    "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R02_LiveInteractive_F1_correction_process.png",
+    "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R02_LiveInteractive_F1_correction_process.pdf",
+    "source_origin": "existing_teaser",
+    "scheme": "方案二：有真实顺序的行为过程与过程级验证（仅过程局部）",
+    "scope": "partial_element",
+    "original_semantics": "同一视频上的传统交互与学习反馈两种过程：共同序列随时间推进，人工纠正和局部学习作用于后续分割输出。",
+    "borrowed_organization": "共同对象/序列对齐两种过程，干预说明靠近作用点，后续输出紧接可追踪反馈路径；用于独立交互分割应用的过程部分。",
+    "limitations": [
+      "裁图区保留必要共同序列、箭头及上下两过程；上下方案不是先后阶段，也不能当成D2与D3两项能力。",
+      "图下量化的修正次数与caption不一致，已全部排除量化区；图内“高效/低效”仅为原图标签，不作为本记录已验证结论。",
+      "没有时间戳、过程曲线或统计区间；只能借鉴行为与干预组织，目标D4仍需本应用真实量化证据。"
+    ],
+    "status": "valid",
+    "visually_checked": true,
+    "title": "用户反馈影响后续帧的行为过程",
+    "resolution_dpi": 400,
+    "image_size_px": [
+      1317,
+      1156
+    ],
+    "sha256_png": "225aadb44b11f92e205c290cd2d7af1b6236bcdf0a2d9db6a8a9b84d2b69eea1",
+    "source_pdf_kind": "existing_teaser_crop_with_original_page_coordinates",
+    "original_visual_source": "raw-teaser-figure/C_problem_solution/2026_CVPR_LiveInteractive_fig1.png",
+    "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+    "subpanel": "Fig.1 上部 Current / Ours 交互过程；未编号子面板，排除底部量化区"
+  },
+  {
+    "ref_id": "D4_R03",
+    "partition": "D4",
+    "partition_directory": "D4_application_3",
+    "source_key": "SpatialSplat",
+    "paper_title": "SpatialSplat: Efficient Semantic 3D from Sparse Unposed Images",
+    "conference": "ICCV",
+    "year": 2025,
+    "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sheng_SpatialSplat_Efficient_Semantic_3D_from_Sparse_Unposed_Images_ICCV_2025_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sheng_SpatialSplat_Efficient_Semantic_3D_from_Sparse_Unposed_Images_ICCV_2025_paper.pdf",
+    "local_source_pdf": "raw-teaser-figure/C_problem_solution/2025_ICCV_SpatialSplat_fig1.pdf",
+    "pdf_page": 1,
+    "figure": "1",
+    "region_key": "SpatialSplat-F1b-input-method-output",
+    "crop_bbox_pt": [
+      252,
+      230,
+      445,
+      363
+    ],
+    "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+    "original_page_size_pt": [
+      612,
+      792
+    ],
+    "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R03_SpatialSplat_F1b_input_method_output.png",
+    "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R03_SpatialSplat_F1b_input_method_output.pdf",
+    "source_origin": "existing_teaser",
+    "scheme": "方案一：应用入口—方法作用与输出—局部比较（输入/方法/输出及局部表示部分）",
+    "scope": "partial_element",
+    "original_semantics": "成对图像输入形成冗余感知的空间高斯表示，输出的局部区域通过放大关系连接到细粒度实例场与粗粒度语义场。",
+    "borrowed_organization": "输入—方法—输出依赖与输出局部表示并置，保留定位框、放大连接和两层语义关系；可支持独立空间重建应用的输出解释。",
+    "limitations": [
+      "只裁Fig1(b)，排除左侧旧方案和右侧量化；源图的“No Redundancy”等文字保留为原始主张，不将单个示意作为已验证机制结论。",
+      "原Fig1(c)柱缺少完整数轴刻度，本记录不把其长度或大小关系作为定量编码参考；目标应用须另配真实量化证据。",
+      "源方法不是本库D1的实际共享模块；借鉴到D4时必须由目标稿件提供真实共享功能及调用关系，不能复制论文名称替代。"
+    ],
+    "status": "valid",
+    "visually_checked": true,
+    "title": "多视图输入、空间输出与局部表示说明",
+    "resolution_dpi": 400,
+    "image_size_px": [
+      1073,
+      739
+    ],
+    "sha256_png": "7910e30d701c9a06b44261d09244c16363eb8bfce06bff642fe5897af9a21418",
+    "source_pdf_kind": "existing_teaser_crop_with_original_page_coordinates",
+    "original_visual_source": "raw-teaser-figure/C_problem_solution/2025_ICCV_SpatialSplat_fig1.png",
+    "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+    "subpanel": "(b) Paired Images / SpatialSplat / Duel-field Architecture"
+  },
+  {
+    "ref_id": "D4_R04",
+    "partition": "D4",
+    "partition_directory": "D4_application_3",
+    "source_key": "PhysGaussian",
+    "paper_title": "PhysGaussian: Physics-Integrated 3D Gaussians for Generative Dynamics",
+    "conference": "CVPR",
+    "year": 2024,
+    "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xie_PhysGaussian_Physics-Integrated_3D_Gaussians_for_Generative_Dynamics_CVPR_2024_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xie_PhysGaussian_Physics-Integrated_3D_Gaussians_for_Generative_Dynamics_CVPR_2024_paper.pdf",
+    "local_source_pdf": null,
+    "pdf_page": 1,
+    "figure": "1",
+    "region_key": "PhysGaussian-F1-temporal-outputs",
+    "crop_bbox_pt": [
+      49,
+      213,
+      543,
+      349
+    ],
+    "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+    "original_page_size_pt": [
+      612,
+      792
+    ],
+    "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R04_PhysGaussian_F1_temporal_outputs.png",
+    "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R04_PhysGaussian_F1_temporal_outputs.pdf",
+    "source_origin": "new_external",
+    "scheme": "方案二：有真实顺序的行为过程与过程级验证（仅行为输出部分）",
+    "scope": "partial_element",
+    "original_semantics": "两个物体场景的动态渲染/模拟状态沿时间展开，右侧斜分对照可见外观与用于模拟的高斯表示。",
+    "borrowed_organization": "同一对象连续状态沿明确t箭头排列，多对象分别成行；侧边同画面表示对照解释可见外观与模拟结构的对应。",
+    "limitations": [
+      "时间箭头给顺序但没有刻度或采样间隔，不能推断等时间间隔、仿真速度或物理精度。",
+      "图内没有输入条件、机制细节或量化性能，是应用行为输出的局部参考；不能单独当作完整D4。",
+      "两种对象是动态生成应用中的示例，不自动构成独立能力；斜分对照是表示差异而非方法改动前后实验。"
+    ],
+    "status": "valid",
+    "visually_checked": true,
+    "title": "动态输出序列与可视/模拟表示对应",
+    "resolution_dpi": 400,
+    "image_size_px": [
+      2745,
+      756
+    ],
+    "sha256_png": "13d908dd3acb932ae6c7e7af9747e50b00571e0acb16d782e01f993ca0828ba6",
+    "source_pdf_kind": "full_pdf",
+    "original_visual_source": null,
+    "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+    "subpanel": "Fig.1 完整动态输出区；无编号子面板"
+  }
+]

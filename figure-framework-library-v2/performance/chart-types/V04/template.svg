@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="weighted_network" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Weighted network</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Illustrative data only. 加权网络图。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-V04-002">Traffic (MB/s)</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-V04-003">Width = traffic</text>
+<line x1="49.68" x2="162.473333" y1="62.66" y2="35.266667" stroke="#713E50" stroke-width="3.2" id="fig-V04-004"/>
+<path d="M167.653333,34.006667 L159.74,32.5 L161.313333,38.98 Z" stroke="#713E50" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" fill="#713E50" opacity="1" id="fig-V04-005"/>
+<text x="99.333333" y="40" text-anchor="middle" fill="#713E50" font-size="8.8" font-weight="650" id="fig-V04-006">80</text>
+<line x1="49.84" x2="217.573333" y1="67.24" y2="95.86" stroke="#526879" stroke-width="0.8" id="fig-V04-007"/>
+<path d="M222.826667,96.76 L216.16,92.24 L215.04,98.813333 Z" stroke="#526879" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" fill="#526879" opacity="1" id="fig-V04-008"/>
+<text x="131.333333" y="96.666667" text-anchor="middle" fill="#526879" font-size="8.8" font-weight="650" id="fig-V04-009">20</text>
+<line x1="185.86" x2="223.42" y1="40.086667" y2="85.793333" stroke="#526879" stroke-width="1.6" id="fig-V04-010"/>
+<path d="M226.806667,89.913333 L224.726667,82.126667 L219.573333,86.36 Z" stroke="#526879" stroke-width="0.2" stroke-linecap="round" stroke-linejoin="round" fill="#526879" opacity="1" id="fig-V04-011"/>
+<text x="220.666667" y="62.666667" text-anchor="middle" fill="#526879" font-size="8.8" font-weight="650" id="fig-V04-012">40</text>
+<circle cx="38.666667" cy="65.333333" r="10.666667" fill="#3B1022" stroke="none" stroke-width="0.666667" id="fig-V04-013"/>
+<text x="38.666667" y="68" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="650" id="fig-V04-014">A</text>
+<circle cx="178.666667" cy="31.333333" r="10.666667" fill="#3B1022" stroke="none" stroke-width="0.666667" id="fig-V04-015"/>
+<text x="178.666667" y="34" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="650" id="fig-V04-016">B</text>
+<circle cx="234" cy="98.666667" r="10.666667" fill="#3B1022" stroke="none" stroke-width="0.666667" id="fig-V04-017"/>
+<text x="234" y="101.333333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="650" id="fig-V04-018">C</text>
+</svg>

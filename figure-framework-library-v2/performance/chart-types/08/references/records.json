@@ -1,0 +1,66 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" heatmap difference performance gains losses percentage points accuracy ACL filetype:pdf",
+      "site:aclanthology.org/2025 \"Figure 1\" \"heatmap\" differences red blue performance relative baseline",
+      "site:aclanthology.org \"Figure 1\" heatmap \"gains\" losses language performance \"red\" green filetype:pdf",
+      "site:aclanthology.org \"Figure 1: Relative\" gains performance heatmap performance red green baseline filetype:pdf"
+    ],
+    "notes": "在双参数和跨语言检索中核到训练前后变化，图例有正负。只报指标绝对值的不纳入。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Freeze then Train: Towards Provable Representation Learning under Spurious Correlations and Feature Noise",
+        "venue": "AISTATS",
+        "year": 2023,
+        "url": "https://proceedings.mlr.press/v206/ye23a.html",
+        "pdf": "https://proceedings.mlr.press/v206/ye23a/ye23a.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/FreezeTrain-p1.png",
+        "analysis": "teaser/FreezeTrain-p1.md",
+        "crop_pt": [
+          311,
+          229,
+          554,
+          349
+        ],
+        "vector": "teaser/FreezeTrain-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/FreezeTrain-p1.caption.txt"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" heatmap difference performance gains losses percentage points accuracy ACL evaluation experimental filetype:pdf",
+      "site:aclanthology.org/2025 \"Figure 1\" \"heatmap\" differences red blue performance relative baseline",
+      "site:aclanthology.org \"Figure 1\" heatmap \"gains\" losses language performance \"red\" green filetype:pdf",
+      "site:aclanthology.org \"Figure 1: Relative\" gains performance heatmap performance red green baseline filetype:pdf"
+    ],
+    "notes": "按逐行参照核对非对称相对差，另排除取值只有原始准确率的网格。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Can Graph Descriptive Order Affect Solving Graph Problems with LLMs?",
+        "venue": "ACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.acl-long.321/",
+        "pdf": "https://aclanthology.org/2025.acl-long.321.pdf",
+        "page": 7,
+        "figure": "Figure 5",
+        "image": "experiments/GraphOrder-p7.png",
+        "analysis": "experiments/GraphOrder-p7.md",
+        "crop_pt": [
+          61,
+          52,
+          535,
+          200
+        ],
+        "vector": "experiments/GraphOrder-p7.pdf",
+        "dpi": 400,
+        "caption": "experiments/GraphOrder-p7.caption.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3129 @@
+{
+  "updated_date": "2026-12-09",
+  "path_base": "figure-framework-library-v2/",
+  "counting_rules": {
+    "reference": "同一分区的一个有效原始区域；PNG/PDF和分辨率版本不另计",
+    "exact_region": "按规范region_key去除跨分区副本",
+    "independent_family": "同一原图的完整/局部上下文合并；两处明确合并见family_aliases",
+    "full_partition": "支持该分区已注明的一种完整表达组织，不保证包含所有候选材料",
+    "partial_element": "仅覆盖索引注明的内部要素，不作为完整分区布局"
+  },
+  "family_aliases": {
+    "BitDGDM_fig2_right": "BitDGDM_fig2",
+    "REPA-E_fig2b": "REPA-E_fig2"
+  },
+  "summary": {
+    "valid_partition_references": 52,
+    "exact_crop_regions": 33,
+    "independent_reference_families": 31,
+    "papers": 22,
+    "source_figures": 25,
+    "scope_counts": {
+      "full_partition": 32,
+      "partial_element": 20
+    },
+    "reference_provenance_counts": {
+      "existing_teaser": 34,
+      "new_paper_to_partition_library": 14,
+      "new_figure_from_existing_paper": 4
+    },
+    "family_provenance_counts": {
+      "existing_teaser": 21,
+      "new_paper_to_partition_library": 7,
+      "new_figure_from_existing_paper": 3
+    },
+    "distinct_png_hashes": 35,
+    "per_partition": {
+      "A1": 4,
+      "A2": 4,
+      "A3": 5,
+      "A4": 3,
+      "B1": 3,
+      "B2": 3,
+      "B3": 4,
+      "C1": 3,
+      "C2": 3,
+      "C3": 4,
+      "D1": 4,
+      "D2": 4,
+      "D3": 4,
+      "D4": 4
+    }
+  },
+  "families": [
+    {
+      "reference_family": "BiMTPD_fig1_architecture",
+      "region_keys": [
+        "BiMTPD_fig1_architecture"
+      ],
+      "references": [
+        "A2-02"
+      ],
+      "partitions": [
+        "A2"
+      ],
+      "paper_title": "Efficient Multitask Dense Predictor via Binarization",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Shang_Efficient_Multitask_Dense_Predictor_via_Binarization_CVPR_2024_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "BitDGDM_fig2",
+      "region_keys": [
+        "BitDGDM_fig2",
+        "BitDGDM_fig2_right"
+      ],
+      "references": [
+        "B3-R03",
+        "C1-R03",
+        "C3-R03"
+      ],
+      "partitions": [
+        "B3",
+        "C1",
+        "C3"
+      ],
+      "paper_title": "Outlier-Aware Post-Training Quantization for Discrete Graph Diffusion Models",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gong25e/gong25e.pdf",
+      "provenance_group": "new_paper_to_partition_library",
+      "counting_note": "全图与其局部/上下文版本合并计一组"
+    },
+    {
+      "reference_family": "CD2VAE_fig1_design_context",
+      "region_keys": [
+        "CD2VAE_fig1_design_context"
+      ],
+      "references": [
+        "C2-03"
+      ],
+      "partitions": [
+        "C2"
+      ],
+      "paper_title": "Decouple to Reconstruct: High Quality UHD Restoration via Active Feature Disentanglement and Reversible Fusion",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_Decouple_to_Reconstruct_High_Quality_UHD_Restoration_via_Active_Feature_ICCV_2025_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "DART_fig4",
+      "region_keys": [
+        "DART_fig4"
+      ],
+      "references": [
+        "A4-R03"
+      ],
+      "partitions": [
+        "A4"
+      ],
+      "paper_title": "Stop Looking for “Important Tokens” in Multimodal Language Models: Duplication Matters More",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.505.pdf",
+      "provenance_group": "new_paper_to_partition_library",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "EfficientSAM_fig1_pipeline",
+      "region_keys": [
+        "EfficientSAM_fig1_pipeline"
+      ],
+      "references": [
+        "A2-01",
+        "A3_R04"
+      ],
+      "partitions": [
+        "A2",
+        "A3"
+      ],
+      "paper_title": "EfficientSAM: Leveraged Masked Image Pretraining for Efficient Segment Anything",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining_for_Efficient_Segment_Anything_CVPR_2024_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "HeadKV_fig3",
+      "region_keys": [
+        "HeadKV_fig3"
+      ],
+      "references": [
+        "A4-R02",
+        "B3-R02",
+        "C3-R02"
+      ],
+      "partitions": [
+        "A4",
+        "B3",
+        "C3"
+      ],
+      "paper_title": "Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f649556471416b35e60ae0de7c1e3619-Paper-Conference.pdf",
+      "provenance_group": "new_paper_to_partition_library",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "HeadKV_fig4",
+      "region_keys": [
+        "HeadKV_fig4"
+      ],
+      "references": [
+        "C1-R02"
+      ],
+      "partitions": [
+        "C1"
+      ],
+      "paper_title": "Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f649556471416b35e60ae0de7c1e3619-Paper-Conference.pdf",
+      "provenance_group": "new_paper_to_partition_library",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "LamRA-F1-query-service-results",
+      "region_keys": [
+        "LamRA-F1-query-service-results"
+      ],
+      "references": [
+        "A1_R01",
+        "A3_R01",
+        "D1-02",
+        "D2_R02",
+        "D3_R02"
+      ],
+      "partitions": [
+        "A1",
+        "A3",
+        "D1",
+        "D2",
+        "D3"
+      ],
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "LamRA_fig2_framework",
+      "region_keys": [
+        "LamRA_fig2_framework"
+      ],
+      "references": [
+        "D1-03"
+      ],
+      "partitions": [
+        "D1"
+      ],
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "provenance_group": "new_figure_from_existing_paper",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "LiveInteractive-F1-correction-process",
+      "region_keys": [
+        "LiveInteractive-F1-correction-process"
+      ],
+      "references": [
+        "D4_R02"
+      ],
+      "partitions": [
+        "D4"
+      ],
+      "paper_title": "Live Interactive Training for Video Segmentation",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "MLPLearner_fig1_design",
+      "region_keys": [
+        "MLPLearner_fig1_design"
+      ],
+      "references": [
+        "C2-01"
+      ],
+      "partitions": [
+        "C2"
+      ],
+      "paper_title": "MLP Can Be A Good Transformer Learner",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Lin_MLP_Can_Be_A_Good_Transformer_Learner_CVPR_2024_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "MLPLearner_fig1a",
+      "region_keys": [
+        "MLPLearner_fig1a"
+      ],
+      "references": [
+        "C1-R01"
+      ],
+      "partitions": [
+        "C1"
+      ],
+      "paper_title": "MLP Can Be A Good Transformer Learner",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Lin_MLP_Can_Be_A_Good_Transformer_Learner_CVPR_2024_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "MambaOut_fig1_methods",
+      "region_keys": [
+        "MambaOut_fig1_methods"
+      ],
+      "references": [
+        "B1-03",
+        "B2-03"
+      ],
+      "partitions": [
+        "B1",
+        "B2"
+      ],
+      "paper_title": "MambaOut: Do We Really Need Mamba for Vision?",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "PhysGaussian-F1-temporal-outputs",
+      "region_keys": [
+        "PhysGaussian-F1-temporal-outputs"
+      ],
+      "references": [
+        "A3_R03",
+        "D4_R04"
+      ],
+      "partitions": [
+        "A3",
+        "D4"
+      ],
+      "paper_title": "PhysGaussian: Physics-Integrated 3D Gaussians for Generative Dynamics",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xie_PhysGaussian_Physics-Integrated_3D_Gaussians_for_Generative_Dynamics_CVPR_2024_paper.pdf",
+      "provenance_group": "new_paper_to_partition_library",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "REPA-E_fig2",
+      "region_keys": [
+        "REPA-E_fig2",
+        "REPA-E_fig2b"
+      ],
+      "references": [
+        "B3-R01",
+        "C3-R01"
+      ],
+      "partitions": [
+        "B3",
+        "C3"
+      ],
+      "paper_title": "REPA-E: Unlocking VAE for End-to-End Tuning with Latent Diffusion Transformers",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Leng_REPA-E_Unlocking_VAE_for_End-to-End_Tuning_of_Latent_Diffusion_Transformers_ICCV_2025_paper.pdf",
+      "provenance_group": "new_figure_from_existing_paper",
+      "counting_note": "全图与其局部/上下文版本合并计一组"
+    },
+    {
+      "reference_family": "REPA_fig1_training",
+      "region_keys": [
+        "REPA_fig1_training"
+      ],
+      "references": [
+        "A2-03"
+      ],
+      "partitions": [
+        "A2"
+      ],
+      "paper_title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d9e42b4d7163931f3689d6d6fbaa11d0-Paper-Conference.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "RSD_fig1_methods",
+      "region_keys": [
+        "RSD_fig1_methods"
+      ],
+      "references": [
+        "B1-01",
+        "B2-01"
+      ],
+      "partitions": [
+        "B1",
+        "B2"
+      ],
+      "paper_title": "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "SketchyNet_fig1_methods",
+      "region_keys": [
+        "SketchyNet_fig1_methods"
+      ],
+      "references": [
+        "B1-02",
+        "B2-02"
+      ],
+      "partitions": [
+        "B1",
+        "B2"
+      ],
+      "paper_title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "SpatialSplat-F1b-input-method-output",
+      "region_keys": [
+        "SpatialSplat-F1b-input-method-output"
+      ],
+      "references": [
+        "D4_R03"
+      ],
+      "partitions": [
+        "D4"
+      ],
+      "paper_title": "SpatialSplat: Efficient Semantic 3D from Sparse Unposed Images",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sheng_SpatialSplat_Efficient_Semantic_3D_from_Sparse_Unposed_Images_ICCV_2025_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "SpatioLM-F1-manipulation-application",
+      "region_keys": [
+        "SpatioLM-F1-manipulation-application"
+      ],
+      "references": [
+        "D2_R04",
+        "D3_R04",
+        "D4_R01"
+      ],
+      "partitions": [
+        "D2",
+        "D3",
+        "D4"
+      ],
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "SpatioLM-F1-perception-single-query",
+      "region_keys": [
+        "SpatioLM-F1-perception-single-query"
+      ],
+      "references": [
+        "D2_R01"
+      ],
+      "partitions": [
+        "D2"
+      ],
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "SpatioLM-F1-understanding-queries",
+      "region_keys": [
+        "SpatioLM-F1-understanding-queries"
+      ],
+      "references": [
+        "D3_R01"
+      ],
+      "partitions": [
+        "D3"
+      ],
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "SpatioLM_fig1_shared",
+      "region_keys": [
+        "SpatioLM_fig1_shared"
+      ],
+      "references": [
+        "D1-01"
+      ],
+      "partitions": [
+        "D1"
+      ],
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "Spider2-F1-workflow-context",
+      "region_keys": [
+        "Spider2-F1-workflow-context"
+      ],
+      "references": [
+        "A1_R03",
+        "A3_R05"
+      ],
+      "partitions": [
+        "A1",
+        "A3"
+      ],
+      "paper_title": "Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/46c10f6c8ea5aa6f267bcdabcb123f97-Paper-Conference.pdf",
+      "provenance_group": "new_paper_to_partition_library",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "StarNet_fig1_block",
+      "region_keys": [
+        "StarNet_fig1_block"
+      ],
+      "references": [
+        "C2-02"
+      ],
+      "partitions": [
+        "C2"
+      ],
+      "paper_title": "Rewrite the Stars",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_Rewrite_the_Stars_CVPR_2024_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "StarNet_fig1_right",
+      "region_keys": [
+        "StarNet_fig1_right"
+      ],
+      "references": [
+        "B3-R04",
+        "C3-R04"
+      ],
+      "partitions": [
+        "B3",
+        "C3"
+      ],
+      "paper_title": "Rewrite the Stars",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_Rewrite_the_Stars_CVPR_2024_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "TerabyteScale_fig1_architecture",
+      "region_keys": [
+        "TerabyteScale_fig1_architecture"
+      ],
+      "references": [
+        "A2-04"
+      ],
+      "partitions": [
+        "A2"
+      ],
+      "paper_title": "Terabyte-Scale Analytics in the Blink of an Eye",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p141-sen.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "TerabyteScale_fig1b",
+      "region_keys": [
+        "TerabyteScale_fig1b"
+      ],
+      "references": [
+        "A4-R01"
+      ],
+      "partitions": [
+        "A4"
+      ],
+      "paper_title": "Terabyte-Scale Analytics in the Blink of an Eye",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p141-sen.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "UniDD-F1-task-input-output",
+      "region_keys": [
+        "UniDD-F1-task-input-output"
+      ],
+      "references": [
+        "A1_R04",
+        "D2_R03",
+        "D3_R03"
+      ],
+      "partitions": [
+        "A1",
+        "D2",
+        "D3"
+      ],
+      "paper_title": "Towards Universal Dataset Distillation via Task-Driven Diffusion",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.pdf",
+      "provenance_group": "existing_teaser",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "UniDD_fig3_framework",
+      "region_keys": [
+        "UniDD_fig3_framework"
+      ],
+      "references": [
+        "D1-04"
+      ],
+      "partitions": [
+        "D1"
+      ],
+      "paper_title": "Towards Universal Dataset Distillation via Task-Driven Diffusion",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.pdf",
+      "provenance_group": "new_figure_from_existing_paper",
+      "counting_note": "跨分区副本合并计一组"
+    },
+    {
+      "reference_family": "VGGT-F1-multiview-outputs",
+      "region_keys": [
+        "VGGT-F1-multiview-outputs"
+      ],
+      "references": [
+        "A1_R02",
+        "A3_R02"
+      ],
+      "partitions": [
+        "A1",
+        "A3"
+      ],
+      "paper_title": "VGGT: Visual Geometry Grounded Transformer",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.pdf",
+      "provenance_group": "new_paper_to_partition_library",
+      "counting_note": "跨分区副本合并计一组"
+    }
+  ],
+  "records": [
+    {
+      "ref_id": "A1_R01",
+      "partition": "A1",
+      "source_key": "LamRA",
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.html",
+      "official_verification": "复用主库已核实归属记录",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "subfigure": "(b)",
+      "region_key": "LamRA-F1-query-service-results",
+      "crop_bbox_pt": [
+        59,
+        298,
+        353,
+        436
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留原 Fig1(b) 左下整个请求—共同服务—返回区域及(b)标签，排除顶部形成过程和右侧雷达。",
+      "png_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R01_LamRA_fig1b.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R01_LamRA_fig1b.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "候选方案一：单个代表性输入与最小任务说明；候选方案二：共同输入束与条件说明",
+      "scope": "full_partition",
+      "original_semantics": "三行请求分别把图像及指令、带修改条件的图像请求、文字问题送入同一候选池与检索/重排服务，右侧保留逐行对应的图像或文字返回；箭头颜色区分请求路线，不编码得分。",
+      "borrowed_organization": "任务指令与输入对象同组；组合请求保留条件身份；通过保留服务与返回上下文让输入角色可追踪。",
+      "limitations": "这里只借鉴请求条件、接口和返回的对应。区域没有局部量化证据，中央服务的内部机制也未展开；不将它计作完整 D 类应用证据或方法内部实现。右侧雷达未纳入。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        1634,
+        767
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "LamRA-F1-query-service-results",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/index.md",
+      "sha256_actual_png": "2c466d773e6bcdc73685fe0d3cf6b4e4bd3318b818ac266fba7ae89dc809ffa1"
+    },
+    {
+      "ref_id": "A1_R02",
+      "partition": "A1",
+      "source_key": "VGGT",
+      "paper_title": "VGGT: Visual Geometry Grounded Transformer",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.html",
+      "official_verification": "本轮打开官方会议页/保存HTML核对main proceedings及年份",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "subfigure": "完整图",
+      "region_key": "VGGT-F1-multiview-outputs",
+      "crop_bbox_pt": [
+        57,
+        233,
+        554,
+        416
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留完整 Fig1 的输入列、箭头、三维主体、相机和右侧对应结果；去除外部图注及正文。",
+      "png_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R02_VGGT_fig1.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R02_VGGT_fig1.pdf",
+      "source_origin": "new_external",
+      "scheme": "候选方案二：共同输入束与条件说明",
+      "scope": "partial_element",
+      "original_semantics": "左侧多张同场景视图共同指向中间三维结果；中间点云与相机位置构成主要输出，右侧按对应视图展示轨迹和深度结果，虚线保留视图/相机对应。图注确认输入为多视图、输出含相机、点图、深度与点轨迹。",
+      "borrowed_organization": "将同次处理的多个视图作为一个输入集合，保留共同去向与对应产物；不是孤立的一张主题照片。",
+      "limitations": "这是空间对应与多输出组织参考，不是统计散点图或定量深度热图。右侧深度颜色没有带单位色标，不据此读数或确认色值转换；左侧视图排列不自动表示等时间采样。裁图内缺显式输入/输出文字，含义依赖已读图注。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        2762,
+        1017
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "VGGT-F1-multiview-outputs",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/index.md",
+      "sha256_actual_png": "eac82613855f0ab440a900f79f7123f05570ee31e30dd065e9f7d6ac2c1cf729"
+    },
+    {
+      "ref_id": "A1_R03",
+      "partition": "A1",
+      "source_key": "Spider2",
+      "paper_title": "Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows",
+      "conference": "ICLR",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/46c10f6c8ea5aa6f267bcdabcb123f97-Abstract-Conference.html",
+      "official_verification": "本轮打开官方会议页/保存HTML核对main proceedings及年份",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/46c10f6c8ea5aa6f267bcdabcb123f97-Paper-Conference.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 2,
+      "figure": "1",
+      "subfigure": "完整图",
+      "region_key": "Spider2-F1-workflow-context",
+      "crop_bbox_pt": [
+        106,
+        81,
+        506,
+        220
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留 PDF 第2页 Fig1 完整任务、工作环境、模型、SQL片段及两向关系；排除页眉、外部图注和正文。",
+      "png_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R03_Spider2_fig1.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R03_Spider2_fig1.pdf",
+      "source_origin": "new_external",
+      "scheme": "候选方案三：结构化输入片段与任务边界；候选方案二：共同输入束与条件说明",
+      "scope": "full_partition",
+      "original_semantics": "上方自然语言任务与下方环境共同作为条件；环境内将数据库及表结构、文档、代码库分组。右侧模型输出 SQL 片段并与环境交换执行信息，箭头明确调用与反馈。表行列是结构示例，代码颜色是语法强调，不是统计编码。",
+      "borrowed_organization": "用任务请求统领数据库结构、文档和代码环境，按角色分组必要条件；保留表与文件片段而非装饰图标集合。",
+      "limitations": "主要参考输入条件分层及结构化产物的可读摘录。原图是任务定义与工作流说明，不是输出正确性证据；系统图未提供模型内部机制，片段中的数量/省略标记不能移作目标论文事实。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        2223,
+        773
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "Spider2-F1-workflow-context",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/index.md",
+      "sha256_actual_png": "3d18d434f0bbf36a9e1e03e6eed1b95c2bf8fc8250a6ef7f2060ae3a3948e8a9"
+    },
+    {
+      "ref_id": "A1_R04",
+      "partition": "A1",
+      "source_key": "UniDD",
+      "paper_title": "Towards Universal Dataset Distillation via Task-Driven Diffusion",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.html",
+      "official_verification": "复用主库已核实归属记录",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "subfigure": "(a)",
+      "region_key": "UniDD-F1-task-input-output",
+      "crop_bbox_pt": [
+        75,
+        214,
+        367,
+        380
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留 Fig1(a) 左侧输入/任务标签—共用处理—分组输出及(a)标题，完整保留上下箭头；排除右侧量化雷达。",
+      "png_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R04_UniDD_fig1a.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/A1_R04_UniDD_fig1a.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "候选方案二：共同输入束与条件说明",
+      "scope": "full_partition",
+      "original_semantics": "上方将真实图像集合与不同任务标签分开成组，噪声初始化从旁进入共同处理；下方按对应任务分组展示产物。颜色沿条件与产物的对应关系延续，箭头表示条件进入和生成输出，位置不是统计坐标。",
+      "borrowed_organization": "区分内容输入、任务条件和初始化，多个条件沿颜色/箭头对应到产物；适用时解释这些是否为离线/训练输入。",
+      "limitations": "此处输入包含数据集构建/训练条件，不应误当所有系统运行时的用户输入。共享主体只是概括名称，不是内部机制参考；右侧雷达不纳入，不确认其尺度或效果。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        1623,
+        923
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "UniDD-F1-task-input-output",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A1_input_and_task/references/index.md",
+      "sha256_actual_png": "1c7162363da8b06a91561be88ed98c7ccc05269d7973d91afd7255ca8d7becee"
+    },
+    {
+      "paper_title": "EfficientSAM: Leveraged Masked Image Pretraining for Efficient Segment Anything",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining_for_Efficient_Segment_Anything_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining_for_Efficient_Segment_Anything_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "A2-01",
+      "partition": "A2",
+      "source_key": "EfficientSAM",
+      "pdf_page": 1,
+      "figure": "Figure 1 upper pipeline",
+      "region_key": "EfficientSAM_fig1_pipeline",
+      "crop_bbox_pt": [
+        306,
+        243,
+        548,
+        304
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_01_EfficientSAM_fig1_pipeline.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_01_EfficientSAM_fig1_pipeline.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "候选方案一：串行功能链",
+      "scope": "full_partition",
+      "original_semantics": "输入场景经SAMI预训练编码器及Masked Decoder得到同场景区域输出，方法名及参数标注位于主链附近。",
+      "borrowed_organization": "保留输入—关键转换—对应输出的短链，多个内部功能共属一个系统区。",
+      "limitations": "仅展示执行概览，预训练过程未展开；参数标签是原论文事实，不能作为目标配置。保留两端实例用于接口上下文。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        1345,
+        339
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；输入、两模块、输出、参数标签及方法名完整。",
+      "applicable_when": "核心只需少数连续关键转换，并有明确输入与输出对应时。",
+      "guide_path": "subfigure-frameworks/A_system_overview/A2_core_system/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "EfficientSAM_fig1_pipeline",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/index.md",
+      "sha256_actual_png": "c42183b38086848b9109bb712d79971ef09d97786c6952c85ae30a0a89d09300"
+    },
+    {
+      "paper_title": "Efficient Multitask Dense Predictor via Binarization",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Shang_Efficient_Multitask_Dense_Predictor_via_Binarization_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Shang_Efficient_Multitask_Dense_Predictor_via_Binarization_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "A2-02",
+      "partition": "A2",
+      "source_key": "BiMTPD",
+      "pdf_page": 1,
+      "figure": "Figure 1 left architecture and legend",
+      "region_key": "BiMTPD_fig1_architecture",
+      "crop_bbox_pt": [
+        306,
+        213,
+        435,
+        316
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_02_BiMTPD_fig1_architecture.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_02_BiMTPD_fig1_architecture.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "候选方案二：并行功能与交互",
+      "scope": "full_partition",
+      "original_semantics": "两条层级分支分别通向深度估计与语义分割，跨任务模块在对应层交互，右旁图例说明三类二值组件。",
+      "borrowed_organization": "在同一层级对齐分支并明确跨支连接；将组件图例留在方法区内。",
+      "limitations": "没有显式输入实例；跨支双向箭头是协作，不是旧新方案对照，也不自动给出每个方向实现细节。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        717,
+        573
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；并行分支、横向交互、末端任务标签及三项图例完整。",
+      "applicable_when": "多个功能分支在可对齐层级交换信息时。",
+      "guide_path": "subfigure-frameworks/A_system_overview/A2_core_system/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "BiMTPD_fig1_architecture",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/index.md",
+      "sha256_actual_png": "e2e4cb7ffa7465ffe527e6c4b94fa98ec360b0de1375b39cd1ec9b3b3adcb357"
+    },
+    {
+      "paper_title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+      "conference": "ICLR",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d9e42b4d7163931f3689d6d6fbaa11d0-Abstract-Conference.html",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d9e42b4d7163931f3689d6d6fbaa11d0-Paper-Conference.pdf",
+      "local_source_pdf": null,
+      "ref_id": "A2-03",
+      "partition": "A2",
+      "source_key": "REPA",
+      "pdf_page": 1,
+      "figure": "Figure 1 left training mechanism",
+      "region_key": "REPA_fig1_training",
+      "crop_bbox_pt": [
+        142,
+        445,
+        293,
+        569
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_03_REPA_fig1_training.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_03_REPA_fig1_training.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "候选方案三：主体与外部监督协作",
+      "scope": "full_partition",
+      "original_semantics": "预训练视觉编码器输出与扩散主干经MLP的表示在对齐目标处相遇，主体另有去噪目标，底部两种输入分别进入相应分支。",
+      "borrowed_organization": "以主体与外部监督并置，保留监督作用位置和独立训练目标，避免把资源串成执行流水线。",
+      "limitations": "图中未完整标出固定/更新状态；输入和目标属于训练，不能当成推理系统的实际产物。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        840,
+        690
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；两类输入、主干、外部编码器、MLP及两类目标完整。",
+      "applicable_when": "主体依赖外部表示或监督，且监督作用点需要显示时。",
+      "guide_path": "subfigure-frameworks/A_system_overview/A2_core_system/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "REPA_fig1_training",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/index.md",
+      "sha256_actual_png": "e8b75f5e4bd44fa5843955e46272ec02cf3bc631f6cad15e282de6bcd2504496"
+    },
+    {
+      "paper_title": "Terabyte-Scale Analytics in the Blink of an Eye",
+      "conference": "VLDB",
+      "year": 2026,
+      "official_evidence_url": "https://vldb.org/2026/program.html",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p141-sen.pdf",
+      "local_source_pdf": null,
+      "ref_id": "A2-04",
+      "partition": "A2",
+      "source_key": "TerabyteScale",
+      "pdf_page": 1,
+      "figure": "Figure 1(a)",
+      "region_key": "TerabyteScale_fig1_architecture",
+      "crop_bbox_pt": [
+        335,
+        198.5,
+        479,
+        299.5
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_04_TerabyteScale_fig1_architecture.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/A2_04_TerabyteScale_fig1_architecture.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "候选方案四：容纳边界与资源互联",
+      "scope": "full_partition",
+      "original_semantics": "多GPU位于同一机器边界，图中区分高速节点内互联、高带宽网络和外侧Ethernet NIC。",
+      "borrowed_organization": "用容纳边界表达归属，用不同互联关系表达协作，静态拓扑不强改为时间流程。",
+      "limitations": "设备数量与互联名称属于源配置；原图并未给出查询执行完整步骤。保留(a)标签但不包含旁侧时间柱图。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        801,
+        562
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；机器边界、设备、互联、NIC及子图标签完整。",
+      "applicable_when": "系统的关键贡献是部署归属、资源边界或不同互联关系时。",
+      "guide_path": "subfigure-frameworks/A_system_overview/A2_core_system/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "year_note": "按 VLDB 2026 会议归属记录；PVLDB 卷期出版时间与会议年份不同。",
+      "reference_family": "TerabyteScale_fig1_architecture",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A2_core_system/references/index.md",
+      "sha256_actual_png": "8c4a5dd7bced1846a0ce62a6d495b0230a363aab3cd42ba4049a12e865243fe5"
+    },
+    {
+      "ref_id": "A3_R01",
+      "partition": "A3",
+      "source_key": "LamRA",
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.html",
+      "official_verification": "复用主库已核实归属记录",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "subfigure": "(b)",
+      "region_key": "LamRA-F1-query-service-results",
+      "crop_bbox_pt": [
+        59,
+        298,
+        353,
+        436
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留原 Fig1(b) 左下整个请求—共同服务—返回区域及(b)标签，排除顶部形成过程和右侧雷达。",
+      "png_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R01_LamRA_fig1b.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R01_LamRA_fig1b.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "候选方案四：结构化或语言输出摘要；候选方案一：与输入对应的单个输出",
+      "scope": "full_partition",
+      "original_semantics": "三行请求分别把图像及指令、带修改条件的图像请求、文字问题送入同一候选池与检索/重排服务，右侧保留逐行对应的图像或文字返回；箭头颜色区分请求路线，不编码得分。",
+      "borrowed_organization": "请求与图像/语言返回沿同一行对应，摘录保留任务条件、共享处理和输出身份。",
+      "limitations": "这里只借鉴请求条件、接口和返回的对应。区域没有局部量化证据，中央服务的内部机制也未展开；不将它计作完整 D 类应用证据或方法内部实现。右侧雷达未纳入。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        1634,
+        767
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "LamRA-F1-query-service-results",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/index.md",
+      "sha256_actual_png": "2c466d773e6bcdc73685fe0d3cf6b4e4bd3318b818ac266fba7ae89dc809ffa1"
+    },
+    {
+      "ref_id": "A3_R02",
+      "partition": "A3",
+      "source_key": "VGGT",
+      "paper_title": "VGGT: Visual Geometry Grounded Transformer",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.html",
+      "official_verification": "本轮打开官方会议页/保存HTML核对main proceedings及年份",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_VGGT_Visual_Geometry_Grounded_Transformer_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "subfigure": "完整图",
+      "region_key": "VGGT-F1-multiview-outputs",
+      "crop_bbox_pt": [
+        57,
+        233,
+        554,
+        416
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留完整 Fig1 的输入列、箭头、三维主体、相机和右侧对应结果；去除外部图注及正文。",
+      "png_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R02_VGGT_fig1.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R02_VGGT_fig1.pdf",
+      "source_origin": "new_external",
+      "scheme": "候选方案二：同一对象的互补结果或局部细节",
+      "scope": "full_partition",
+      "original_semantics": "左侧多张同场景视图共同指向中间三维结果；中间点云与相机位置构成主要输出，右侧按对应视图展示轨迹和深度结果，虚线保留视图/相机对应。图注确认输入为多视图、输出含相机、点图、深度与点轨迹。",
+      "borrowed_organization": "以主体结果统领多个互补输出，通过相同视图与引线维持局部对应；保留必要输入上下文。",
+      "limitations": "这是空间对应与多输出组织参考，不是统计散点图或定量深度热图。右侧深度颜色没有带单位色标，不据此读数或确认色值转换；左侧视图排列不自动表示等时间采样。裁图内缺显式输入/输出文字，含义依赖已读图注。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        2762,
+        1017
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "VGGT-F1-multiview-outputs",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/index.md",
+      "sha256_actual_png": "eac82613855f0ab440a900f79f7123f05570ee31e30dd065e9f7d6ac2c1cf729"
+    },
+    {
+      "ref_id": "A3_R03",
+      "partition": "A3",
+      "source_key": "PhysGaussian",
+      "paper_title": "PhysGaussian: Physics-Integrated 3D Gaussians for Generative Dynamics",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xie_PhysGaussian_Physics-Integrated_3D_Gaussians_for_Generative_Dynamics_CVPR_2024_paper.html",
+      "official_verification": "本轮打开官方会议页/保存HTML核对main proceedings及年份",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xie_PhysGaussian_Physics-Integrated_3D_Gaussians_for_Generative_Dynamics_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "subfigure": "完整图",
+      "region_key": "PhysGaussian-F1-temporal-outputs",
+      "crop_bbox_pt": [
+        49,
+        213,
+        543,
+        349
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留完整 Fig1 两行状态序列、时间箭头和右侧表征对照，排除外部图注及正文。",
+      "png_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R03_PhysGaussian_fig1.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R03_PhysGaussian_fig1.pdf",
+      "source_origin": "new_external",
+      "scheme": "候选方案三：行为或状态的短序列；候选方案二：同一对象的互补结果或局部细节",
+      "scope": "full_partition",
+      "original_semantics": "左侧两行按时间展示不同对象的连续生成状态，下方 t 箭头明确时间方向；右侧同对象用对角分割对齐可见外观与用于模拟的表示。颜色主要为物体外观，画面位置表示时间或表征对应，不是统计量。",
+      "borrowed_organization": "时间序列与同对象两种表示并置，明确动态输出与表征对应两种关系；不以画面间距推断数值时间。",
+      "limitations": "序列是定性行为/状态展示，t 没有刻度，不可推断帧间等时长、真实速度或成功率。右侧粒子/外观对照不是误差热图；没有量化证据，不能单独证明完整应用能力。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        2745,
+        756
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "PhysGaussian-F1-temporal-outputs",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/index.md",
+      "sha256_actual_png": "13d908dd3acb932ae6c7e7af9747e50b00571e0acb16d782e01f993ca0828ba6"
+    },
+    {
+      "ref_id": "A3_R04",
+      "partition": "A3",
+      "source_key": "EfficientSAM",
+      "paper_title": "EfficientSAM: Leveraged Masked Image Pretraining for Efficient Segment Anything",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining_for_Efficient_Segment_Anything_CVPR_2024_paper.html",
+      "official_verification": "复用主库已核实归属记录",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xiong_EfficientSAM_Leveraged_Masked_Image_Pretraining_for_Efficient_Segment_Anything_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "subfigure": "上方输入—处理—输出",
+      "region_key": "EfficientSAM_fig1_pipeline",
+      "crop_bbox_pt": [
+        306,
+        243,
+        548,
+        304
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留 Fig1 上排完整输入—处理—输出及方法名，在与下方实验区域之间的分隔线之前裁止。",
+      "png_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R04_EfficientSAM_fig1top.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R04_EfficientSAM_fig1top.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "候选方案一：与输入对应的单个输出",
+      "scope": "full_partition",
+      "original_semantics": "左输入图经中间编码器和解码器指向右侧同场景掩码叠加输出；共同底色把两模块归为主体，方法名和参数说明保留。输出色块区分区域/掩码，不是置信度色阶。",
+      "borrowed_organization": "保留同场景输入与叠加输出的可辨认对应，中间处理仅作来源上下文；输出本身保持一个清晰主体。",
+      "limitations": "本条用于同输入对应输出及实例组织，不推断每种掩码颜色的类别，也不把参数标注当精度证据。下方含未明确大小映射的气泡性能区已排除。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        1345,
+        339
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "EfficientSAM_fig1_pipeline",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/index.md",
+      "sha256_actual_png": "3f8a1177c943ca5390d9903e83bd3f71f61fd684bafc900f8b6dc6313e49d4fe"
+    },
+    {
+      "ref_id": "A3_R05",
+      "partition": "A3",
+      "source_key": "Spider2",
+      "paper_title": "Spider 2.0: Evaluating Language Models on Real-World Enterprise Text-to-SQL Workflows",
+      "conference": "ICLR",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/46c10f6c8ea5aa6f267bcdabcb123f97-Abstract-Conference.html",
+      "official_verification": "本轮打开官方会议页/保存HTML核对main proceedings及年份",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/46c10f6c8ea5aa6f267bcdabcb123f97-Paper-Conference.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 2,
+      "figure": "1",
+      "subfigure": "完整图",
+      "region_key": "Spider2-F1-workflow-context",
+      "crop_bbox_pt": [
+        106,
+        81,
+        506,
+        220
+      ],
+      "crop_coordinate_system": "完整PDF页左上原点，单位pt；bbox=[left,top,right,bottom]",
+      "crop_description": "保留 PDF 第2页 Fig1 完整任务、工作环境、模型、SQL片段及两向关系；排除页眉、外部图注和正文。",
+      "png_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R05_Spider2_fig1.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/A3_R05_Spider2_fig1.pdf",
+      "source_origin": "new_external",
+      "scheme": "候选方案四：结构化或语言输出摘要",
+      "scope": "full_partition",
+      "original_semantics": "上方自然语言任务与下方环境共同作为条件；环境内将数据库及表结构、文档、代码库分组。右侧模型输出 SQL 片段并与环境交换执行信息，箭头明确调用与反馈。表行列是结构示例，代码颜色是语法强调，不是统计编码。",
+      "borrowed_organization": "在任务上下文旁呈现带省略说明的结构化输出片段，保持字段、语法和执行接口可追踪；不将其当实验表。",
+      "limitations": "主要参考输入条件分层及结构化产物的可读摘录。原图是任务定义与工作流说明，不是输出正确性证据；系统图未提供模型内部机制，片段中的数量/省略标记不能移作目标论文事实。",
+      "status": "valid",
+      "visually_checked": true,
+      "render_dpi": 400,
+      "pixel_size": [
+        2223,
+        773
+      ],
+      "encoding_type": "non_statistical",
+      "visual_check": "已查看完整原图/相关页及400dpi裁图，边界、文字、箭头和对应关系完整；归档副本与核验裁图SHA256一致",
+      "reference_family": "Spider2-F1-workflow-context",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/A_system_overview/A3_outputs/references/index.md",
+      "sha256_actual_png": "3d18d434f0bbf36a9e1e03e6eed1b95c2bf8fc8250a6ef7f2060ae3a3948e8a9"
+    },
+    {
+      "paper_title": "Terabyte-Scale Analytics in the Blink of an Eye",
+      "conference": "VLDB",
+      "year": 2026,
+      "official_evidence_url": "https://vldb.org/2026/program.html",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p141-sen.pdf",
+      "local_source_pdf": null,
+      "ref_id": "A4-R01",
+      "partition": "A4",
+      "source_key": "TerabyteScale",
+      "pdf_page": 1,
+      "figure": "Figure 1(b)",
+      "region_key": "TerabyteScale_fig1b",
+      "crop_bbox_pt": [
+        486,
+        200,
+        541,
+        299
+      ],
+      "png_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/A4-R01_TerabyteScale_fig1b.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/A4-R01_TerabyteScale_fig1b.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案三：离散配置柱/点",
+      "scope": "full_partition",
+      "original_semantics": "在固定 5 台机器/40 GPU 设置下，比较两个 TPC-H 数据规模运行全部 22 条查询的最佳总用时。柱上数字是原论文秒数，并非后续 draft 的要求。",
+      "borrowed_organization": "条件标签在下、共同基线柱高承载一个真实成本、柱顶直接读数；适合 A4 用一个简洁量化面板承接系统效率主张。",
+      "limitations": [
+        "只有一个系统的最佳用时，不支持相对另一系统的加速倍数或稳定性结论。",
+        "原图纵轴没有刻度；借鉴到 draft 时需明确基线与数值尺度。TB 是数据规模，seconds 是运行时间。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "统计对象：固定集群下一个数据规模的 22 条查询最佳总运行时间；不是单条查询或重复试验均值。",
+        "横轴：1 TB 与 3 TB 数据规模类别，不因两柱相邻就解释为线性变化轨迹。纵轴：Time (seconds)，越小越好；原图无数值刻度，柱顶直接给值。",
+        "颜色：同一青色表示同一系统，未额外编码。柱宽固定；面积不是第三变量。",
+        "归一化/区间/缺失：原始秒数，未画误差或置信区间；没有标示的缺失点，不能把未测规模填成零。"
+      ],
+      "semantic_verification": "PDF p1 Figure 1 caption 明确 best total run time、all 22 queries、5 machines (40 GPUs)；已看完整页及400dpi裁图。",
+      "reference_family": "TerabyteScale_fig1b",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/index.md",
+      "sha256_actual_png": "2643545e2dbb376ddb56694f51478d2bd55eb4be4aad46384aff8434c1117ef5"
+    },
+    {
+      "paper_title": "Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning",
+      "conference": "ICLR",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f649556471416b35e60ae0de7c1e3619-Abstract-Conference.html",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f649556471416b35e60ae0de7c1e3619-Paper-Conference.pdf",
+      "local_source_pdf": null,
+      "ref_id": "A4-R02",
+      "partition": "A4",
+      "source_key": "HeadKV",
+      "pdf_page": 7,
+      "figure": "Figure 3",
+      "region_key": "HeadKV_fig3",
+      "crop_bbox_pt": [
+        107,
+        431,
+        505,
+        587
+      ],
+      "png_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/A4-R02_HeadKV_fig3.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/A4-R02_HeadKV_fig3.pdf",
+      "source_origin": "existing_cache_external",
+      "scheme": "方案二：有序预算多系列曲线",
+      "scope": "full_partition",
+      "original_semantics": "两个固定模型分别比较 KV 缓存预算改变时，多种缓存方案在 LongBench 六个数据集上的平均分；FullKV 水平虚线为完整缓存参考。",
+      "borrowed_organization": "相同有序预算轴上对齐各方法实测点，模型作为两个内部小面板，共用方法颜色和一套图例。适合预算敏感性、稳定差距和成本约束下的效果比较。",
+      "limitations": [
+        "纵轴未从零起但采用点线；不可把点的高度比解释为效果倍数。",
+        "两个面板的纵轴下界/刻度并非完全一致，跨面板比较需读数。",
+        "图中的整体得分差异本身不能证明任何局部机制的因果；只有目标 draft 的问题确为预算约束下质量退化时才与 C1 对应。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "统计对象：一个模型×一个方法×一个 KV 预算配置在六个 LongBench 数据集上的汇总分；每个点不是一个独立受试样本。",
+        "横轴：KV size 64、128、256、512、1024（保留缓存 token 预算），线性真实间距。纵轴：Avg. Score，较高较好，保留原评分口径；不能把混合任务分数泛称单一准确率百分比。",
+        "五种点线颜色分别映射方法，圆点大小固定，黑色水平虚线为 FullKV 参考，连线仅连接同系列相邻预算。",
+        "条件：左右面板固定模型；caption 说明平均输入长度 8,683 tokens。横轴不是实际运行时间、显存字节或每个 head 最终相同配额。",
+        "归一化/区间/缺失：图中未画误差，未显示额外 min-max 归一；无数据处不补线或补零，不将 FullKV 虚线外推为所有预算的实测点。"
+      ],
+      "semantic_verification": "PDF p7 Figure 3 caption、p5 §3.2 KV allocation、p7 Table 1 与预算结果段；已看完整页及400dpi裁图。",
+      "reference_family": "HeadKV_fig3",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/index.md",
+      "sha256_actual_png": "740d1690c6384d2716fa68068e75372600cf7500ae567874f75ed4dfe804ec02"
+    },
+    {
+      "paper_title": "Stop Looking for “Important Tokens” in Multimodal Language Models: Duplication Matters More",
+      "conference": "EMNLP",
+      "year": 2025,
+      "official_evidence_url": "https://aclanthology.org/2025.emnlp-main.505/",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.505.pdf",
+      "local_source_pdf": null,
+      "ref_id": "A4-R03",
+      "partition": "A4",
+      "source_key": "DART",
+      "pdf_page": 5,
+      "figure": "Figure 4",
+      "region_key": "DART_fig4",
+      "crop_bbox_pt": [
+        70,
+        71,
+        525,
+        182
+      ],
+      "png_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/A4-R03_DART_fig4.png",
+      "cropped_pdf_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/A4-R03_DART_fig4.pdf",
+      "source_origin": "existing_cache_external",
+      "scheme": "方案一：质量—代价关系；方案二有序配置轨迹",
+      "scope": "full_partition",
+      "original_semantics": "同一 LLaVA-Next-7B 上，在四个评测数据集分别比较不同 token 压缩配置的性能与时延。灰色横线及文字给原始模型性能/时延参照。",
+      "borrowed_organization": "每任务独立坐标，方法保持统一颜色和点形，实测成本与质量组成权衡轨迹；让不可同量纲的多个任务指标留在各自面板。",
+      "limitations": [
+        "来源图横轴反向，借用时必须明确更快方向；不能默认为越往右耗时越大。",
+        "图内仅写 latency seconds，具体计时协议需沿全文/实现核实；本索引不把它重命名为端到端单请求时延。",
+        "采样点的保留 token 数未逐点写出，不能从连线臆造压缩比例。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "每点：某方法在一个压缩配置下，对指定数据集评测得到的一组成本与性能。不是每张图像的单次延迟。",
+        "横轴 Latency (seconds) 为秒，原图从左到右递减；纵轴 Performance 越高越好，四面板指标不可混用。POPE 是 F1 类分数，MME 是其任务评分，MMBench/VizWiz 为各自评价得分。",
+        "颜色及形状冗余区分方法：菱形、方形、圆、倒三角、星形；大小固定，不编码参数量或样本数。各系列点以虚线相连。",
+        "面板划分条件为数据集；灰虚线为 Vanilla 参照性能，文字为其时延。不同面板 x/y 范围不同；不得直接比较曲线面积。",
+        "归一化/误差/缺失：纵轴为本任务原分数，未合为归一百分数；未显示不确定性。未出现的配置不能视为零性能或失败。"
+      ],
+      "semantic_verification": "PDF p5 Figure 4 caption；p6 Table 2 明确 Total Time/Prefilling Time 与 POPE F1，p6实验段说明跨多基准；已看完整页及400dpi裁图。",
+      "reference_family": "DART_fig4",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/A_system_overview/A4_evidence/references/index.md",
+      "sha256_actual_png": "b3a7ec18943d93dedf2e6f18fa610c0551f2f859e187dbfed6ece4951f78cf50"
+    },
+    {
+      "paper_title": "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+      "conference": "ICCV",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B1-01",
+      "partition": "B1",
+      "source_key": "RSD",
+      "pdf_page": 1,
+      "figure": "Figure 1 upper method pair",
+      "region_key": "RSD_fig1_methods",
+      "crop_bbox_pt": [
+        316,
+        211,
+        556,
+        287
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_01_RSD_fig1_methods.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_01_RSD_fig1_methods.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案一：双主体协作与约束",
+      "scope": "full_partition",
+      "original_semantics": "左侧OFA参照保留教师/学生、重复投影接口及约束；右侧RSD保留对应主体而更换接口。",
+      "borrowed_organization": "B1目标为左侧路线；保留右侧作为角色对应上下文，供B2配对使用。",
+      "limitations": "原图局部符号需在目标draft中重新定义；重复接口数量不能机械照搬。两方案不是串联执行。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        1334,
+        423
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": {
+        "other_partition": "B2",
+        "same_region_key": "RSD_fig1_methods",
+        "other_ref_id": "B2-01"
+      },
+      "visual_review_note": "原始整页与最终裁图均已查看；两方案主体、输入、投影/AAD、约束和方案标签完整。",
+      "applicable_when": "参照方法包含两类协作主体及多个显式接口/约束时。",
+      "guide_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "RSD_fig1_methods",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/index.md",
+      "sha256_actual_png": "dc61b59a64c249c472246383d384b119eb2b608cab18164b80baaa699ae51352"
+    },
+    {
+      "paper_title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B1-02",
+      "partition": "B1",
+      "source_key": "SketchyNet",
+      "pdf_page": 1,
+      "figure": "Figure 1 right method pair",
+      "region_key": "SketchyNet_fig1_methods",
+      "crop_bbox_pt": [
+        452,
+        229,
+        555,
+        335
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_02_SketchyNet_fig1_methods.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_02_SketchyNet_fig1_methods.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案二：输入—关键处理—输出链",
+      "scope": "full_partition",
+      "original_semantics": "上排参照使用高分辨率素描进入大模型完成检索，下排方法从矢量素描经画布选择和低分辨率表示进入小模型。",
+      "borrowed_organization": "B1取上排输入—处理—检索输出链；下排保留作为B2的对应上下文。",
+      "limitations": "输入表示和分辨率并不完全相同；不得写成全部输入条件保持不变。保留模型和末端Retrieval标签。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        573,
+        590
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": {
+        "other_partition": "B2",
+        "same_region_key": "SketchyNet_fig1_methods",
+        "other_ref_id": "B2-02"
+      },
+      "visual_review_note": "原始整页与最终裁图均已查看；下缘已扩展到335 pt，完整保留Canvas-size selector及两路线出口。",
+      "applicable_when": "参照可用输入—处理—任务出口的短链解释时。",
+      "guide_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "SketchyNet_fig1_methods",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/index.md",
+      "sha256_actual_png": "defb1a7d378a214f7ba538f92264395d01c0b3174207f1ae8766316c56d2b1bf"
+    },
+    {
+      "paper_title": "MambaOut: Do We Really Need Mamba for Vision?",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B1-03",
+      "partition": "B1",
+      "source_key": "MambaOut",
+      "pdf_page": 1,
+      "figure": "Figure 1(a)",
+      "region_key": "MambaOut_fig1_methods",
+      "crop_bbox_pt": [
+        57,
+        227,
+        318,
+        432
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_03_MambaOut_fig1_methods.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_03_MambaOut_fig1_methods.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案三：分支—汇合与共享路径",
+      "scope": "full_partition",
+      "original_semantics": "右侧Mamba block在门控分支中包含SSM，左侧Gated CNN block保留可对应的分叉、卷积、激活和合流关系。",
+      "borrowed_organization": "B1目标为右侧参照；按入口、支路职责、合流与出口和B2建立对应。",
+      "limitations": "原图左右顺序是本文在左参照在右，与B主框默认顺序相反；仅借角色关系。图注说明省略Normalization和shortcut，不得认为这些结构不存在。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        1451,
+        1139
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": {
+        "other_partition": "B2",
+        "same_region_key": "MambaOut_fig1_methods",
+        "other_ref_id": "B2-03"
+      },
+      "visual_review_note": "原始整页与最终裁图均已查看；两结构分叉、支路、合流、出口和名称完整。",
+      "applicable_when": "参照的分支、门控、汇合需与本文逐点对应时。",
+      "guide_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "MambaOut_fig1_methods",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/index.md",
+      "sha256_actual_png": "c65dfda92baea05837b300f6ac85a5634fcf5ddf888e47b679fe8745ea6ebf83"
+    },
+    {
+      "paper_title": "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+      "conference": "ICCV",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B2-01",
+      "partition": "B2",
+      "source_key": "RSD",
+      "pdf_page": 1,
+      "figure": "Figure 1 upper method pair",
+      "region_key": "RSD_fig1_methods",
+      "crop_bbox_pt": [
+        316,
+        211,
+        556,
+        287
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/B2_01_RSD_fig1_methods.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/B2_01_RSD_fig1_methods.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案一：保留主体职责，改变接口或约束",
+      "scope": "full_partition",
+      "original_semantics": "右侧RSD在教师与学生之间呈现AAD及目标，左侧OFA提供多接口参照。",
+      "borrowed_organization": "B2目标为右侧路线；共同输入和主体职责与B1对应，变化紧邻真实作用点。",
+      "limitations": "两套方案的图不能独立证明单个接口的因果效果；此裁片不含性能实验。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        1334,
+        423
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": {
+        "other_partition": "B1",
+        "same_region_key": "RSD_fig1_methods",
+        "other_ref_id": "B1-01"
+      },
+      "visual_review_note": "原始整页与最终裁图均已查看；两方案主体、输入、投影/AAD、约束和方案标签完整。",
+      "applicable_when": "共同主体职责保持，但接口或约束发生具体变化时。",
+      "guide_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "RSD_fig1_methods",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/index.md",
+      "sha256_actual_png": "dc61b59a64c249c472246383d384b119eb2b608cab18164b80baaa699ae51352"
+    },
+    {
+      "paper_title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B2-02",
+      "partition": "B2",
+      "source_key": "SketchyNet",
+      "pdf_page": 1,
+      "figure": "Figure 1 right method pair",
+      "region_key": "SketchyNet_fig1_methods",
+      "crop_bbox_pt": [
+        452,
+        229,
+        555,
+        335
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/B2_02_SketchyNet_fig1_methods.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/B2_02_SketchyNet_fig1_methods.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案二：在同一任务链中呈现处理路线变化",
+      "scope": "full_partition",
+      "original_semantics": "下排在与上排相同检索目标下加入Canvas-size selector，改变表示和处理模型。",
+      "borrowed_organization": "B2取下排；使新增选择步骤、中间对象与末端任务在一条可追踪路线内组织。",
+      "limitations": "原图示意不能说明选择策略的全部实现；具体候选数和尺度来自论文，不是模板要求。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        573,
+        590
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": {
+        "other_partition": "B1",
+        "same_region_key": "SketchyNet_fig1_methods",
+        "other_ref_id": "B1-02"
+      },
+      "visual_review_note": "原始整页与最终裁图均已查看；下缘已扩展到335 pt，完整保留Canvas-size selector及两路线出口。",
+      "applicable_when": "同一任务目标下改变表示、选择步骤和处理资源时。",
+      "guide_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "SketchyNet_fig1_methods",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/index.md",
+      "sha256_actual_png": "defb1a7d378a214f7ba538f92264395d01c0b3174207f1ae8766316c56d2b1bf"
+    },
+    {
+      "paper_title": "MambaOut: Do We Really Need Mamba for Vision?",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B2-03",
+      "partition": "B2",
+      "source_key": "MambaOut",
+      "pdf_page": 1,
+      "figure": "Figure 1(a)",
+      "region_key": "MambaOut_fig1_methods",
+      "crop_bbox_pt": [
+        57,
+        227,
+        318,
+        432
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/B2_03_MambaOut_fig1_methods.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/B2_03_MambaOut_fig1_methods.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案三：呈现分支共享、合流或路径重排",
+      "scope": "full_partition",
+      "original_semantics": "左侧Gated CNN block相较右侧Mamba block省去SSM，门控合流仍可对应。",
+      "borrowed_organization": "B2目标为左侧本文模块；以保留的分支锚点定位删除操作，支路数无需为对称而改造。",
+      "limitations": "本图支持删除SSM后的分支对应，不直接支持任意参数共享或路由重排；省略的Normalization/shortcut不是被该设计删除。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        1451,
+        1139
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": {
+        "other_partition": "B1",
+        "same_region_key": "MambaOut_fig1_methods",
+        "other_ref_id": "B1-03"
+      },
+      "visual_review_note": "原始整页与最终裁图均已查看；两结构分叉、支路、合流、出口和名称完整。",
+      "applicable_when": "局部操作删除后仍能沿共同分叉和汇合锚点追踪变化时。",
+      "guide_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "MambaOut_fig1_methods",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/B_method_comparison/B2_proposed_method/references/index.md",
+      "sha256_actual_png": "c65dfda92baea05837b300f6ac85a5634fcf5ddf888e47b679fe8745ea6ebf83"
+    },
+    {
+      "paper_title": "REPA-E: Unlocking VAE for End-to-End Tuning with Latent Diffusion Transformers",
+      "conference": "ICCV",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Leng_REPA-E_Unlocking_VAE_for_End-to-End_Tuning_of_Latent_Diffusion_Transformers_ICCV_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Leng_REPA-E_Unlocking_VAE_for_End-to-End_Tuning_of_Latent_Diffusion_Transformers_ICCV_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B3-R01",
+      "partition": "B3",
+      "source_key": "REPA-E",
+      "pdf_page": 2,
+      "figure": "Figure 2(b)",
+      "region_key": "REPA-E_fig2b",
+      "crop_bbox_pt": [
+        333,
+        61,
+        540,
+        235
+      ],
+      "png_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R01_REPA-E_fig2b.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R01_REPA-E_fig2b.pdf",
+      "source_origin": "new_external",
+      "scheme": "方案一：条件内并列柱（仅组织）",
+      "scope": "partial_element",
+      "original_semantics": "在两种 VAE 条件下比较 REPA 与 REPA-E 于 400K 训练步的 gFID-50K，指标越低越好。",
+      "borrowed_organization": "分类轴先给共同实验条件，组内两柱稳定对应两条方法路线，柱顶直接读数，图例贯穿条件。",
+      "limitations": [
+        "源图截断柱轴不符合 guide 推荐的零基线柱；有效参考范围是分类×路线配对组织，不照搬柱长比例。",
+        "不支持单样本配对、因果机制或所有训练预算的改善。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "每柱：一个 VAE 条件×一种训练方法在固定 400K steps 的生成质量测量。",
+        "横轴：SD-VAE、IN-VAE 两个离散条件；纵轴 gFID-50K 为无量纲 FID 类指标，较低较好，不是百分数。",
+        "颜色：蓝 REPA、绿 REPA-E；柱宽固定无额外大小编码。",
+        "原图纵轴3到9，柱从3而非0开始，这是截断柱轴；只借鉴组内配对及条件组织，实际重画应按指南使用共同零基线或改点图。",
+        "归一化/误差/缺失：未归一成0–1，图中未画误差；没有重复样本数说明，不能把缺失读作0。"
+      ],
+      "semantic_verification": "PDF p2 Figure 2(b) 标题明确400K Steps，Figure 2 caption说明生成性能；已看完整页及400dpi裁图。",
+      "reference_family": "REPA-E_fig2",
+      "provenance_group": "new_figure_from_existing_paper",
+      "index_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/index.md",
+      "sha256_actual_png": "6a0513a0c68125602791bfd2c727ef43e3c7bbc7a185a61723864686ebc2173f"
+    },
+    {
+      "paper_title": "Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning",
+      "conference": "ICLR",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f649556471416b35e60ae0de7c1e3619-Abstract-Conference.html",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f649556471416b35e60ae0de7c1e3619-Paper-Conference.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B3-R02",
+      "partition": "B3",
+      "source_key": "HeadKV",
+      "pdf_page": 7,
+      "figure": "Figure 3",
+      "region_key": "HeadKV_fig3",
+      "crop_bbox_pt": [
+        107,
+        431,
+        505,
+        587
+      ],
+      "png_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R02_HeadKV_fig3.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R02_HeadKV_fig3.pdf",
+      "source_origin": "existing_cache_external",
+      "scheme": "方案四：真实有序条件多系列曲线",
+      "scope": "full_partition",
+      "original_semantics": "两个固定模型分别比较 KV 缓存预算改变时，多种缓存方案在 LongBench 六个数据集上的平均分；FullKV 水平虚线为完整缓存参考。",
+      "borrowed_organization": "相同有序预算轴上对齐各方法实测点，模型作为两个内部小面板，共用方法颜色和一套图例。适合预算敏感性、稳定差距和成本约束下的效果比较。",
+      "limitations": [
+        "纵轴未从零起但采用点线；不可把点的高度比解释为效果倍数。",
+        "两个面板的纵轴下界/刻度并非完全一致，跨面板比较需读数。",
+        "图中的整体得分差异本身不能证明任何局部机制的因果；只有目标 draft 的问题确为预算约束下质量退化时才与 C1 对应。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "统计对象：一个模型×一个方法×一个 KV 预算配置在六个 LongBench 数据集上的汇总分；每个点不是一个独立受试样本。",
+        "横轴：KV size 64、128、256、512、1024（保留缓存 token 预算），线性真实间距。纵轴：Avg. Score，较高较好，保留原评分口径；不能把混合任务分数泛称单一准确率百分比。",
+        "五种点线颜色分别映射方法，圆点大小固定，黑色水平虚线为 FullKV 参考，连线仅连接同系列相邻预算。",
+        "条件：左右面板固定模型；caption 说明平均输入长度 8,683 tokens。横轴不是实际运行时间、显存字节或每个 head 最终相同配额。",
+        "归一化/区间/缺失：图中未画误差，未显示额外 min-max 归一；无数据处不补线或补零，不将 FullKV 虚线外推为所有预算的实测点。"
+      ],
+      "semantic_verification": "PDF p7 Figure 3 caption、p5 §3.2 KV allocation、p7 Table 1 与预算结果段；已看完整页及400dpi裁图。",
+      "reference_family": "HeadKV_fig3",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/index.md",
+      "sha256_actual_png": "740d1690c6384d2716fa68068e75372600cf7500ae567874f75ed4dfe804ec02"
+    },
+    {
+      "paper_title": "Outlier-Aware Post-Training Quantization for Discrete Graph Diffusion Models",
+      "conference": "ICML",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.mlr.press/v267/gong25e.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gong25e/gong25e.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B3-R03",
+      "partition": "B3",
+      "source_key": "BitDGDM",
+      "pdf_page": 4,
+      "figure": "Figure 2 right panels",
+      "region_key": "BitDGDM_fig2_right",
+      "crop_bbox_pt": [
+        423,
+        63,
+        537,
+        223
+      ],
+      "png_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R03_BitDGDM_fig2_right.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R03_BitDGDM_fig2_right.pdf",
+      "source_origin": "new_external",
+      "scheme": "方案二：配对分类—数值点图",
+      "scope": "partial_element",
+      "original_semantics": "同一层在保留异常值与移除两端少量异常值条件下，分别比较激活 X 和权重 W 的峰度。激活移除两尾各0.1%共0.2%，权重各0.5%共1%。",
+      "borrowed_organization": "对象位置固定，两个状态用不同颜色端点，竖向短虚线连接同层的成对统计量；不同变量上下分面，使一个对象内的变化和对象间覆盖同时可读。",
+      "limitations": [
+        "这是针对性干预的中间诊断量；单独不足以代替最终质量、延迟或任务性能证据。作为 B3/C3 的配对点组织局部参考，scope=partial_element。",
+        "原图没有给逐层raw tensor或重复样本，不能重建CI或解释为统计显著。两面板不同移除比例不能当同一操作强度。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "统计对象：同一网络层在处理前后的一组张量数值分布；每个点是该层的峰度统计量，不是一条原始激活或独立实验运行。",
+        "横轴 Layer Index 为层编号，纵轴分别 X Kurtosis/W Kurtosis，无量纲；上下y范围不同。较低意味着本实验尾部特征减轻，不能概括为所有任务都更好。",
+        "颜色：上图绿/蓝和下图红/紫区分处理前后，点大小固定。竖向虚线是配对差距连接，不是误差棒/CI，也不是把不同层连接成时间轨迹。",
+        "移除比例是样本分位尾部比例；0.2%和1%是双尾合计，不能混淆为百分点评分改善。",
+        "公式：正文§4.1给κ=nΣ(x−均值)^4/[Σ(x−均值)^2]^2，为普通峰度而非减3后的超额峰度。未画误差，无缺失编码；横轴末尾省略号表示延续，不是数据缺失值。"
+      ],
+      "semantic_verification": "PDF p4 Figure 2 caption及§4.1峰度公式/尾部分位解释；已看完整页及400dpi裁图，虚线确认连接两状态点。",
+      "reference_family": "BitDGDM_fig2",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/index.md",
+      "sha256_actual_png": "bad720d1f8e7baac5e23578b1826664a0dda61e48f439730d4993187efbbf103"
+    },
+    {
+      "paper_title": "Rewrite the Stars",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Ma_Rewrite_the_Stars_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_Rewrite_the_Stars_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "B3-R04",
+      "partition": "B3",
+      "source_key": "StarNet",
+      "pdf_page": 1,
+      "figure": "Figure 1 right chart",
+      "region_key": "StarNet_fig1_right",
+      "crop_bbox_pt": [
+        376,
+        205,
+        548,
+        349
+      ],
+      "png_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R04_StarNet_fig1_right.png",
+      "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/B3-R04_StarNet_fig1_right.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案五：原值配对与零参照差值（局部）",
+      "scope": "partial_element",
+      "original_semantics": "在各网络宽度下，固定 DemoNet 其他结构，比较 sum 与 star 两算子的 ImageNet-1k Top-1 准确率；红线显示 star减sum 的差距。",
+      "borrowed_organization": "先按同一条件配对原值，再以明确差值系列表现在哪些条件改善更大；只借关系与差值定义，不把双轴叠加本身当唯一图式。",
+      "limitations": [
+        "原图双轴和截断柱轴有误读风险，故仅partial_element参考。按guide重画建议分成对齐的原值点/柱与零参照差值面板。",
+        "未提供逐运行配对记录，不可宣称个体样本的配对显著性。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "每对柱：固定网络宽度的两个算子配置；不是同一测试样本的两次独立观测。",
+        "横轴 Network width 96到448，等间距32；蓝/浅橙柱分别sum/star，左轴Top-1 accuracy为百分数刻度。",
+        "红色三角点和虚线为star−sum差距，右轴0到7；这是百分点差，不是相对提升百分比。点大小固定，颜色/形状区分统计系列。",
+        "原值柱轴从40起被截断，右差值轴从0起；两轴不能混读。差值线连接有序宽度，未表示时间。",
+        "原图无误差/CI；配置缺失不可当0、不可根据连线补出未测宽度。"
+      ],
+      "semantic_verification": "PDF p1 Figure 1 caption及正文，p4 §3.4.1控制DemoNet配置；已看完整页及400dpi裁图。",
+      "reference_family": "StarNet_fig1_right",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/B_method_comparison/B3_comparative_evidence/references/index.md",
+      "sha256_actual_png": "4d79d14bb5651a6929e383c6c8763cc606e074a1f5d4cb031d7cfe30854a809f"
+    },
+    {
+      "paper_title": "MLP Can Be A Good Transformer Learner",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Lin_MLP_Can_Be_A_Good_Transformer_Learner_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Lin_MLP_Can_Be_A_Good_Transformer_Learner_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C1-R01",
+      "partition": "C1",
+      "source_key": "MLPLearner",
+      "pdf_page": 1,
+      "figure": "Figure 1(a)",
+      "region_key": "MLPLearner_fig1a",
+      "crop_bbox_pt": [
+        49,
+        254,
+        225,
+        382
+      ],
+      "png_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/C1-R01_MLPLearner_fig1a.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/C1-R01_MLPLearner_fig1a.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "C1-A：按位置成对诊断",
+      "scope": "full_partition",
+      "original_semantics": "预训练 DeiT-B 每个 block 内，对 attention 与后续 MLP 的特征熵代理量成对比较，显示不同层位置的诊断模式。",
+      "borrowed_organization": "位置编号沿一个轴，组内两色对应两个被诊断对象，零线和正负方向保留，帮助指出哪些位置相似/不同。",
+      "limitations": [
+        "能支持同位置两组诊断的组织；熵代理量依赖特征尺度与采样口径，跨模型不能无条件比较。",
+        "正文给公式思路，但本次未重建数据；目标 draft 要另行提供自己可解释的诊断量、样本单位和汇总。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "每柱是一个 block 的一个组件特征集合的汇总代理量；不是样本频数，原图虽题为Entropy distribution仍不是直方图。",
+        "横轴 Layer Index 0–11 为层位置类别；纵轴 Entropy quantity 为可正可负的代理量，无性能百分数单位。",
+        "正文§3.2：从一批输入图像获取中间特征，按通道求标准差并累加其对数，省略常数项。不能当离散概率的非负Shannon熵。",
+        "颜色：橙attention、蓝MLP；柱宽固定，无面积/形状第三变量。共同零线，线性数轴。",
+        "未给本图具体输入批量数、完整聚合采样设置、误差或归一化。不得把同层相近柱值推成可替代性的因果证明。"
+      ],
+      "semantic_verification": "PDF p1 Figure 1(a) caption、p3 §3.2 Eq.4–6明确Gaussian近似与通道log标准差求和；已看完整页及400dpi裁图。",
+      "reference_family": "MLPLearner_fig1a",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/index.md",
+      "sha256_actual_png": "fb8ae17fc66599a53af9fd88ab97619d529aba379eed6a240eb0577c211e5164"
+    },
+    {
+      "paper_title": "Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning",
+      "conference": "ICLR",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f649556471416b35e60ae0de7c1e3619-Abstract-Conference.html",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f649556471416b35e60ae0de7c1e3619-Paper-Conference.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C1-R02",
+      "partition": "C1",
+      "source_key": "HeadKV",
+      "pdf_page": 8,
+      "figure": "Figure 4",
+      "region_key": "HeadKV_fig4",
+      "crop_bbox_pt": [
+        108,
+        80,
+        505,
+        196
+      ],
+      "png_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/C1-R02_HeadKV_fig4.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/C1-R02_HeadKV_fig4.pdf",
+      "source_origin": "existing_cache_external",
+      "scheme": "C1-D：位置×条件诊断热图",
+      "scope": "partial_element",
+      "original_semantics": "同一Llama-3-8B-Instruct上，以三种打分设计显示每层每个head的重要性分布，诊断稀疏的原检索分数与更稠密的修改分数。",
+      "borrowed_organization": "固定行列对象、三条件横向小多图，各面板保留自己的数值色标；便于定位空白/高值集中在哪些位置。",
+      "limitations": [
+        "三组统计打分规则不同且色标不共域；可借空间定位与条件并列，不可将黄格数量当总能力或因果证据。",
+        "图例归一化状态未独立确定，记录此边界；本条有效范围是位置热图组织和原图轴/色标，不是概率解释。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "每格：一个layer×一个head的重要性分数，不是一个测试样本。横轴Layers、纵轴Heads，均离散位置。",
+        "色标以紫→绿→黄从低到高；三图各自标尺，左约0–0.05，中最高刻度0.008，右最高刻度0.014，颜色不可跨图直接比较数值。",
+        "图标题区分Retrieval、Enhanced-Retrieval、Retrieval-Reasoning三种评分条件。格大小固定不编码数量。",
+        "正文§3.1定义从问答解码注意力估计分数；§3.2说明用于分配时对重要性分布做L1归一化。图4本身未明确声明色值处于哪一步，不将其擅自标成已归一概率或百分比。",
+        "深紫可表示实际低/零分，不是缺失；未显示误差。真实缺失需独立mask，不能沿用最低颜色。"
+      ],
+      "semantic_verification": "PDF p8 Figure 4与紧邻分析、p4–5§3.1–3.2；已看完整页及修正后的400dpi裁图，三个色标全部保留。",
+      "reference_family": "HeadKV_fig4",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/index.md",
+      "sha256_actual_png": "bf6c0ced4fe7a40d9f5a78d79f5fa3a5c8e30e13df4bea90ef35c756be83aeb3"
+    },
+    {
+      "paper_title": "Outlier-Aware Post-Training Quantization for Discrete Graph Diffusion Models",
+      "conference": "ICML",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.mlr.press/v267/gong25e.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gong25e/gong25e.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C1-R03",
+      "partition": "C1",
+      "source_key": "BitDGDM",
+      "pdf_page": 4,
+      "figure": "Figure 2",
+      "region_key": "BitDGDM_fig2",
+      "crop_bbox_pt": [
+        308,
+        63,
+        537,
+        223
+      ],
+      "png_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/C1-R03_BitDGDM_fig2.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/C1-R03_BitDGDM_fig2.pdf",
+      "source_origin": "new_external",
+      "scheme": "C1-C：样本分布诊断；C1-A配对诊断",
+      "scope": "full_partition",
+      "original_semantics": "同一模型第3层的激活/权重数值分布用直方图呈现，尾部百分位标出异常区；右边用多层处理前后的峰度对照定位尾部异常及其变化。",
+      "borrowed_organization": "左边放局部数值分布和异常阈值，上下按两类观测量分面；右边保留同类变量的多对象配对诊断。一个问题从具体分布延伸到跨位置覆盖。",
+      "limitations": [
+        "正文峰度公式已核实；具体直方图分箱边界和采样输入/批量未完整公开到此图，不据此重建原始分布。",
+        "图示处理降低峰度只能作为尾部结构诊断，不能自动推出下游质量提升或严格因果结论。",
+        "原图不同色域/单位已保留，目标 draft 需自带样本单位、分箱和阈值规则。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "左侧每个统计样本是一项激活张量元素或权重元素，不是图像、患者、模型或实验运行。每柱是落入数值区间的元素数。",
+        "直方图横轴分别X/W原数值，纵轴Count采用对数刻度10^k；不是概率密度，也未让面积积分为1。两面板数值范围及计数规模不同。",
+        "柱色仅区分激活/权重面板，无第三变量；同面板箱宽固定。竖虚线和水平箭头标尾部分位边界：X每尾0.1%，W每尾0.5%。",
+        "右侧横轴层编号，纵轴无量纲普通峰度；每层两个颜色点表示包含/移除异常值，固定大小，短虚线连接配对点，不是误差。",
+        "无误差区间或样本数统计显著性声明；原文说明激活数值量级比权重多，禁止凭较高Count认定更糟。未观测数据不补零，对数图中的零计数需另行处理。"
+      ],
+      "semantic_verification": "PDF p4 Figure 2、§4.1–4.2明确数值分布、双尾分位、峰度公式与计数规模；已看完整页及400dpi裁图。",
+      "reference_family": "BitDGDM_fig2",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/C_problem_solution/C1_problem_diagnosis/references/index.md",
+      "sha256_actual_png": "046d5aab5c4852748d29ad3745f8d85c150b7b84308eb2b72cd2dad8b4e57b26"
+    },
+    {
+      "paper_title": "MLP Can Be A Good Transformer Learner",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Lin_MLP_Can_Be_A_Good_Transformer_Learner_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Lin_MLP_Can_Be_A_Good_Transformer_Learner_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C2-01",
+      "partition": "C2",
+      "source_key": "MLPLearner",
+      "pdf_page": 1,
+      "figure": "Figure 1(b)",
+      "region_key": "MLPLearner_fig1_design",
+      "crop_bbox_pt": [
+        228,
+        238,
+        378,
+        383
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/C2_01_MLPLearner_fig1_design.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/C2_01_MLPLearner_fig1_design.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案 C2-A：局部结构改动前后对照",
+      "scope": "full_partition",
+      "original_semantics": "左右局部块保留输入和上部FFN结构；下部Self-attention在右侧变为Identical mapping，并以Degenerate改造箭头相连。",
+      "borrowed_organization": "共同局部上下文和接口位置保持可对应，变化点与改造指代明确。",
+      "limitations": "改造箭头不是左结构执行后接右结构；裁图不含熵诊断和量化结果，不证明数学等价或因果成因。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        834,
+        806
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；对应局部结构、残差线、改造箭头和(b)标签完整。",
+      "applicable_when": "同一局部接口内有明确被替换的操作，且需说明其位置时。",
+      "guide_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "MLPLearner_fig1_design",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/index.md",
+      "sha256_actual_png": "6706fb72059f076b1d353a211dcaf1e7f99447781042174b5f322a6c44929bb4"
+    },
+    {
+      "paper_title": "Rewrite the Stars",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Ma_Rewrite_the_Stars_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_Rewrite_the_Stars_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C2-02",
+      "partition": "C2",
+      "source_key": "StarNet",
+      "pdf_page": 1,
+      "figure": "Figure 1 left Demo block",
+      "region_key": "StarNet_fig1_block",
+      "crop_bbox_pt": [
+        307,
+        204,
+        374,
+        352
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/C2_02_StarNet_fig1_block.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/C2_02_StarNet_fig1_block.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案 C2-B：共同路径上的定点改造",
+      "scope": "partial_element",
+      "original_semantics": "共用Demo block的两支特征在问号位置选择sum或star，外围还有残差旁路；局部选项直接标在汇合处。",
+      "borrowed_organization": "共同路径只画一次，原/新操作在真实作用位置说明；保留分叉和旁路上下文。",
+      "limitations": "只直接支持共同路径的局部选项，不含具体问题诊断；不能将其普通机制对照自动认定为C类完整论证，也不能把两个选项画成同时执行。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        373,
+        823
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；输入分叉、两支、局部候选、残差旁路和出口完整。",
+      "applicable_when": "共同路径仅在一个真实汇合位置改变运算；仍须另备问题材料时。",
+      "guide_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "StarNet_fig1_block",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/index.md",
+      "sha256_actual_png": "726c30c094aadbc359be3eb3640525fdd1d6ff4d6a52482432fed2582e79d59d"
+    },
+    {
+      "paper_title": "Decouple to Reconstruct: High Quality UHD Restoration via Active Feature Disentanglement and Reversible Fusion",
+      "conference": "ICCV",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Liu_Decouple_to_Reconstruct_High_Quality_UHD_Restoration_via_Active_Feature_ICCV_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_Decouple_to_Reconstruct_High_Quality_UHD_Restoration_via_Active_Feature_ICCV_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C2-03",
+      "partition": "C2",
+      "source_key": "CD2VAE",
+      "pdf_page": 1,
+      "figure": "Figure 1(a,b) with shared legend and diagnostic context",
+      "region_key": "CD2VAE_fig1_design_context",
+      "crop_bbox_pt": [
+        316,
+        234,
+        546,
+        417
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/C2_03_CD2VAE_fig1_design_context.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/C2_03_CD2VAE_fig1_design_context.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案 C2-A；方案 C2-C 的局部问题—动作对应",
+      "scope": "full_partition",
+      "original_semantics": "上排给出全局压缩与高频注入及信息损失/残留标注；下排以主动解耦、针对恢复和可逆融合组织对应的新路径。",
+      "borrowed_organization": "保留同一实例、上下方法路径和问题标注，使设计动作能对应到受影响的表示与输出。",
+      "limitations": "为保全右下图例，保留整幅Fig1，包括下方诊断/量化；C2参考目标是(a,b)，下方不应填入设计区来冒充机制。原图仅有结构与观测，不独立证明所有因果解释。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        1279,
+        1017
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；上下方法路径及图例完整，诊断与量化因图例上下文一并保留。",
+      "applicable_when": "问题状态能落到路径上的表示，设计动作可逐项对应时。",
+      "guide_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "CD2VAE_fig1_design_context",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/C_problem_solution/C2_targeted_design/references/index.md",
+      "sha256_actual_png": "712e37ef9065ca57a4a1a8eedd41f8aa565a20dc5cd4975ed7664110d8ff77a7"
+    },
+    {
+      "paper_title": "REPA-E: Unlocking VAE for End-to-End Tuning with Latent Diffusion Transformers",
+      "conference": "ICCV",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Leng_REPA-E_Unlocking_VAE_for_End-to-End_Tuning_of_Latent_Diffusion_Transformers_ICCV_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Leng_REPA-E_Unlocking_VAE_for_End-to-End_Tuning_of_Latent_Diffusion_Transformers_ICCV_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C3-R01",
+      "partition": "C3",
+      "source_key": "REPA-E",
+      "pdf_page": 2,
+      "figure": "Figure 2(a–b)",
+      "region_key": "REPA-E_fig2",
+      "crop_bbox_pt": [
+        57,
+        61,
+        543,
+        235
+      ],
+      "png_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R01_REPA-E_fig2.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R01_REPA-E_fig2.pdf",
+      "source_origin": "new_external",
+      "scheme": "C3-D：同对象案例邻接量化；C3-A条件内配对",
+      "scope": "partial_element",
+      "original_semantics": "左侧每行同一输入图像，按两种 VAE 分组给出加入训练前后的三通道 PCA 潜空间投影；右侧给出固定 400K steps 的总体 gFID-50K 成对柱。",
+      "borrowed_organization": "案例列与数值面板相邻，案例按对象行对齐、每种条件保留前/后两列；量化用于检验整体改善，图例和条件名称把两部分联系起来。",
+      "limitations": [
+        "只能借案例/条件对应及邻接验证组织。PCA投影坐标基与跨列颜色可比规则本轮未独立核实，不将此源作为定量颜色编码依据。",
+        "总体指标不能单独证明每一案例的特定噪声/细节问题已解决；目标 draft 仍需与 C1 同对象、同条件的测量。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "案例样本单位为同一图像；左首列为 RGB 输入，随后两个 VAE 条件各有原状态/+REPA-E 两列，纵向四行是四个展示对象。",
+        "PCA 颜色来自三维投影到 RGB，不是逐像素误差热图、真实输出色彩或同一数值色标；不能按颜色深浅读取质量分数。",
+        "右图每柱为一个 VAE×方法的总体 gFID-50K，越低越好；横轴条件、蓝/绿方法、固定宽柱，400K steps固定。",
+        "案例与总体柱不是逐样本对应测量，不能给每行案例分配右侧总分。",
+        "右图未显示误差与归一化，纵轴3到9被截断；draft重画改零基线或点图，不仿照柱高比例。"
+      ],
+      "semantic_verification": "PDF p2 Figure 2 caption 明确PCA→3 channels RGB及两种VAE；图内量化400K steps；已看完整页及400dpi裁图。",
+      "reference_family": "REPA-E_fig2",
+      "provenance_group": "new_figure_from_existing_paper",
+      "index_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/index.md",
+      "sha256_actual_png": "ddb9183adadda454225e7f7f66fa8de515c5310ccbd79fb7f1d6e73a8fc68bf2"
+    },
+    {
+      "paper_title": "Not All Heads Matter: A Head-Level KV Cache Compression Method with Integrated Retrieval and Reasoning",
+      "conference": "ICLR",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/f649556471416b35e60ae0de7c1e3619-Abstract-Conference.html",
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f649556471416b35e60ae0de7c1e3619-Paper-Conference.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C3-R02",
+      "partition": "C3",
+      "source_key": "HeadKV",
+      "pdf_page": 7,
+      "figure": "Figure 3",
+      "region_key": "HeadKV_fig3",
+      "crop_bbox_pt": [
+        107,
+        431,
+        505,
+        587
+      ],
+      "png_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R02_HeadKV_fig3.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R02_HeadKV_fig3.pdf",
+      "source_origin": "existing_cache_external",
+      "scheme": "C3-C：有序条件下改善曲线",
+      "scope": "full_partition",
+      "original_semantics": "两个固定模型分别比较 KV 缓存预算改变时，多种缓存方案在 LongBench 六个数据集上的平均分；FullKV 水平虚线为完整缓存参考。",
+      "borrowed_organization": "相同有序预算轴上对齐各方法实测点，模型作为两个内部小面板，共用方法颜色和一套图例。适合预算敏感性、稳定差距和成本约束下的效果比较。",
+      "limitations": [
+        "纵轴未从零起但采用点线；不可把点的高度比解释为效果倍数。",
+        "两个面板的纵轴下界/刻度并非完全一致，跨面板比较需读数。",
+        "图中的整体得分差异本身不能证明任何局部机制的因果；只有目标 draft 的问题确为预算约束下质量退化时才与 C1 对应。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "统计对象：一个模型×一个方法×一个 KV 预算配置在六个 LongBench 数据集上的汇总分；每个点不是一个独立受试样本。",
+        "横轴：KV size 64、128、256、512、1024（保留缓存 token 预算），线性真实间距。纵轴：Avg. Score，较高较好，保留原评分口径；不能把混合任务分数泛称单一准确率百分比。",
+        "五种点线颜色分别映射方法，圆点大小固定，黑色水平虚线为 FullKV 参考，连线仅连接同系列相邻预算。",
+        "条件：左右面板固定模型；caption 说明平均输入长度 8,683 tokens。横轴不是实际运行时间、显存字节或每个 head 最终相同配额。",
+        "归一化/区间/缺失：图中未画误差，未显示额外 min-max 归一；无数据处不补线或补零，不将 FullKV 虚线外推为所有预算的实测点。"
+      ],
+      "semantic_verification": "PDF p7 Figure 3 caption、p5 §3.2 KV allocation、p7 Table 1 与预算结果段；已看完整页及400dpi裁图。",
+      "reference_family": "HeadKV_fig3",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/index.md",
+      "sha256_actual_png": "740d1690c6384d2716fa68068e75372600cf7500ae567874f75ed4dfe804ec02"
+    },
+    {
+      "paper_title": "Outlier-Aware Post-Training Quantization for Discrete Graph Diffusion Models",
+      "conference": "ICML",
+      "year": 2025,
+      "official_evidence_url": "https://proceedings.mlr.press/v267/gong25e.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gong25e/gong25e.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C3-R03",
+      "partition": "C3",
+      "source_key": "BitDGDM",
+      "pdf_page": 4,
+      "figure": "Figure 2 right panels",
+      "region_key": "BitDGDM_fig2_right",
+      "crop_bbox_pt": [
+        423,
+        63,
+        537,
+        223
+      ],
+      "png_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R03_BitDGDM_fig2_right.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R03_BitDGDM_fig2_right.pdf",
+      "source_origin": "new_external",
+      "scheme": "C3-B：逐对象前后配对点",
+      "scope": "partial_element",
+      "original_semantics": "同一层在保留异常值与移除两端少量异常值条件下，分别比较激活 X 和权重 W 的峰度。激活移除两尾各0.1%共0.2%，权重各0.5%共1%。",
+      "borrowed_organization": "对象位置固定，两个状态用不同颜色端点，竖向短虚线连接同层的成对统计量；不同变量上下分面，使一个对象内的变化和对象间覆盖同时可读。",
+      "limitations": [
+        "这是针对性干预的中间诊断量；单独不足以代替最终质量、延迟或任务性能证据。作为 B3/C3 的配对点组织局部参考，scope=partial_element。",
+        "原图没有给逐层raw tensor或重复样本，不能重建CI或解释为统计显著。两面板不同移除比例不能当同一操作强度。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "统计对象：同一网络层在处理前后的一组张量数值分布；每个点是该层的峰度统计量，不是一条原始激活或独立实验运行。",
+        "横轴 Layer Index 为层编号，纵轴分别 X Kurtosis/W Kurtosis，无量纲；上下y范围不同。较低意味着本实验尾部特征减轻，不能概括为所有任务都更好。",
+        "颜色：上图绿/蓝和下图红/紫区分处理前后，点大小固定。竖向虚线是配对差距连接，不是误差棒/CI，也不是把不同层连接成时间轨迹。",
+        "移除比例是样本分位尾部比例；0.2%和1%是双尾合计，不能混淆为百分点评分改善。",
+        "公式：正文§4.1给κ=nΣ(x−均值)^4/[Σ(x−均值)^2]^2，为普通峰度而非减3后的超额峰度。未画误差，无缺失编码；横轴末尾省略号表示延续，不是数据缺失值。"
+      ],
+      "semantic_verification": "PDF p4 Figure 2 caption及§4.1峰度公式/尾部分位解释；已看完整页及400dpi裁图，虚线确认连接两状态点。",
+      "reference_family": "BitDGDM_fig2",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/index.md",
+      "sha256_actual_png": "bad720d1f8e7baac5e23578b1826664a0dda61e48f439730d4993187efbbf103"
+    },
+    {
+      "paper_title": "Rewrite the Stars",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Ma_Rewrite_the_Stars_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_Rewrite_the_Stars_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "C3-R04",
+      "partition": "C3",
+      "source_key": "StarNet",
+      "pdf_page": 1,
+      "figure": "Figure 1 right chart",
+      "region_key": "StarNet_fig1_right",
+      "crop_bbox_pt": [
+        376,
+        205,
+        548,
+        349
+      ],
+      "png_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R04_StarNet_fig1_right.png",
+      "cropped_pdf_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/C3-R04_StarNet_fig1_right.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "C3-B：条件配对差值",
+      "scope": "partial_element",
+      "original_semantics": "在各网络宽度下，固定 DemoNet 其他结构，比较 sum 与 star 两算子的 ImageNet-1k Top-1 准确率；红线显示 star减sum 的差距。",
+      "borrowed_organization": "先按同一条件配对原值，再以明确差值系列表现在哪些条件改善更大；只借关系与差值定义，不把双轴叠加本身当唯一图式。",
+      "limitations": [
+        "原图双轴和截断柱轴有误读风险，故仅partial_element参考。按guide重画建议分成对齐的原值点/柱与零参照差值面板。",
+        "未提供逐运行配对记录，不可宣称个体样本的配对显著性。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "statistical_mapping": [
+        "每对柱：固定网络宽度的两个算子配置；不是同一测试样本的两次独立观测。",
+        "横轴 Network width 96到448，等间距32；蓝/浅橙柱分别sum/star，左轴Top-1 accuracy为百分数刻度。",
+        "红色三角点和虚线为star−sum差距，右轴0到7；这是百分点差，不是相对提升百分比。点大小固定，颜色/形状区分统计系列。",
+        "原值柱轴从40起被截断，右差值轴从0起；两轴不能混读。差值线连接有序宽度，未表示时间。",
+        "原图无误差/CI；配置缺失不可当0、不可根据连线补出未测宽度。"
+      ],
+      "semantic_verification": "PDF p1 Figure 1 caption及正文，p4 §3.4.1控制DemoNet配置；已看完整页及400dpi裁图。",
+      "reference_family": "StarNet_fig1_right",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/C_problem_solution/C3_improvement_evidence/references/index.md",
+      "sha256_actual_png": "4d79d14bb5651a6929e383c6c8763cc606e074a1f5d4cb031d7cfe30854a809f"
+    },
+    {
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "conference": "ICML",
+      "year": 2026,
+      "official_evidence_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "local_source_pdf": null,
+      "ref_id": "D1-01",
+      "partition": "D1",
+      "source_key": "SpatioLM",
+      "pdf_page": 1,
+      "figure": "Figure 1 left Data & Model region",
+      "region_key": "SpatioLM_fig1_shared",
+      "crop_bbox_pt": [
+        54,
+        172,
+        225,
+        376
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_01_SpatioLM_fig1_shared.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_01_SpatioLM_fig1_shared.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案一：输入接口—共享核心—复用出口",
+      "scope": "partial_element",
+      "original_semantics": "左列上部为数据来源和规模，下部为视觉模块与语言模型、图像/视频/文本输入符号。",
+      "borrowed_organization": "区分资料背景与运行输入，把共享主体组成和输入形式组织在同一基础区。",
+      "limitations": "内部连线和复用出口并未完整展开；仅作为组成与背景组织参考，不能据此补出参数共享、训练流程或所有应用相同配置。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        950,
+        1134
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；完整左列背景与模型区域保留，未将未展开关系补画。",
+      "applicable_when": "需要在共享方法入口区区分数据背景、输入模态和模型组成时。",
+      "guide_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "SpatioLM_fig1_shared",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/index.md",
+      "sha256_actual_png": "7cf6aedd8f5cc3cf02aab4be87002f1d46ae80c375852a223c11dc3958cd6e7d"
+    },
+    {
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "D1-02",
+      "partition": "D1",
+      "source_key": "LamRA",
+      "pdf_page": 1,
+      "figure": "Figure 1(b)",
+      "region_key": "LamRA-F1-query-service-results",
+      "crop_bbox_pt": [
+        59,
+        298,
+        353,
+        436
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_02_LamRA_fig1_service.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_02_LamRA_fig1_service.pdf",
+      "source_origin": "existing_teaser",
+      "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+      "scheme": "方案二：多个调用入口共用一个服务核心",
+      "scope": "partial_element",
+      "original_semantics": "多组图像、图文修改或文本请求共用候选池和LamRA服务，并返回相应图像或段落。",
+      "borrowed_organization": "共用服务只画一次，各请求与返回保持成对关系；同一资源与应用入口分开。",
+      "limitations": "检索与重排序内部细节在此图高度概括；保留案例仅用于接口语义，不能把这些完整案例都搬进D1。不同功能的实际参数共享需读目标稿件。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        1635,
+        768
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始整页与最终裁图均已查看；下方请求、候选池、服务、返回产物及(b)标签完整。",
+      "applicable_when": "多个应用请求通过同一服务接口并返回对应产物时。",
+      "guide_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "LamRA-F1-query-service-results",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/index.md",
+      "sha256_actual_png": "969ac66b4f664d43b4ad399ef32dc1fcfd9727554e93d8e7895e74d2021b7e06"
+    },
+    {
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "D1-03",
+      "partition": "D1",
+      "source_key": "LamRA",
+      "pdf_page": 3,
+      "figure": "Figure 2",
+      "region_key": "LamRA_fig2_framework",
+      "crop_bbox_pt": [
+        58,
+        72,
+        554,
+        338
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_03_LamRA_fig2_framework.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_03_LamRA_fig2_framework.pdf",
+      "source_origin": "new_external",
+      "source_note": "Newly downloaded full-paper method figure from an already catalogued paper",
+      "scheme": "方案一：输入接口—共享核心—复用出口",
+      "scope": "full_partition",
+      "original_semantics": "上部LamRA-Ret将图像、指令、文本和总结提示送入LMM获得embedding并用对比学习训练；下部LamRA-Rank展示listwise和pointwise重排序。",
+      "borrowed_organization": "明确不同输入角色、共同主体、输出表示和可调用功能，在同一方法区组织训练条件与服务接口。",
+      "limitations": "Ret与Rank是不同组件，不能据共同LMM名称认定同一参数实例；图内pre-training/instruction tuning属于训练说明，下部两方式不是串行阶段。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        2756,
+        1478
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始第3页与最终裁图均已查看；Fig2两行方法及输入角色、目标、训练条件完整。",
+      "applicable_when": "需要展开输入角色、核心组件及可被调用的检索/排序功能时。",
+      "guide_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "LamRA_fig2_framework",
+      "provenance_group": "new_figure_from_existing_paper",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/index.md",
+      "sha256_actual_png": "9488d3d4302954873a9456039004f0112b18c086fb533349cf02598a4dd1ee4d"
+    },
+    {
+      "paper_title": "Towards Universal Dataset Distillation via Task-Driven Diffusion",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "ref_id": "D1-04",
+      "partition": "D1",
+      "source_key": "UniDD",
+      "pdf_page": 4,
+      "figure": "Figure 3",
+      "region_key": "UniDD_fig3_framework",
+      "crop_bbox_pt": [
+        58,
+        70,
+        554,
+        300
+      ],
+      "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+      "png_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_04_UniDD_fig3_framework.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/D1_04_UniDD_fig3_framework.pdf",
+      "source_origin": "new_external",
+      "source_note": "Newly downloaded full-paper method figure from an already catalogued paper",
+      "scheme": "方案三：形成条件与运行共享核心分层",
+      "scope": "full_partition",
+      "original_semantics": "Stage I从真实多任务数据获得代理模型、标签与上下文；Stage II用这些条件引导扩散；下方噪声到合成图的总链及放大图保持对应。",
+      "borrowed_organization": "把离线形成产物与运行条件分开，通过真实产物传递连接共享处理；放大局部解释共用核心内部机制。",
+      "limitations": "各任务代理并非同一个参数实例；stage是方法形成/采样的职责划分，不是每个请求必须重新训练。下方refine和放大连线语义不同，不得混为普通时间箭头。",
+      "status": "valid",
+      "visually_checked": true,
+      "dpi": 400,
+      "png_size": [
+        2756,
+        1279
+      ],
+      "native_pdf_content_preserved": true,
+      "paired_role": null,
+      "visual_review_note": "原始第4页与最终裁图均已查看；两阶段、条件传递、生成总链及局部解释图完整。",
+      "applicable_when": "方法形成的产物成为运行条件，需区分离线形成与运行机制时。",
+      "guide_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/guide.md",
+      "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。",
+      "reference_family": "UniDD_fig3_framework",
+      "provenance_group": "new_figure_from_existing_paper",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D1_shared_method/references/index.md",
+      "sha256_actual_png": "e799cf3ba6a640d98b9d8e7e59544937c5d18e1e7b92a439e8ac9ecbbecdfb3a"
+    },
+    {
+      "ref_id": "D2_R01",
+      "partition": "D2",
+      "partition_directory": "D2_application_1",
+      "source_key": "SpatioLM",
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "conference": "ICML",
+      "year": 2026,
+      "official_evidence_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "SpatioLM-F1-perception-single-query",
+      "crop_bbox_pt": [
+        230,
+        174,
+        447,
+        225
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R01_SpatioLM_F1_perception_single_query.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R01_SpatioLM_F1_perception_single_query.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（仅实例局部）",
+      "scope": "partial_element",
+      "original_semantics": "图像中标记点的距离问答：请求包含图像、标记位置和米制要求，回答作为对话返回。",
+      "borrowed_organization": "任务说明和输入缩略图合并成请求，返回与请求就近配对；可用于应用入口及对应输出的紧凑组织。",
+      "limitations": [
+        "仅保留右上第一组问答，未保留方法内部作用或本应用统计证据，不能独立填满应用分区。",
+        "第二组速度问答存在算术不一致，已整体排除；两张雷达的归一规则及逐轴参照包络未确认，也已排除。",
+        "单个距离回答只是源图示例，未核实场景真实距离，不能据此声称模型准确性。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "单一空间测量请求与回答",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1206,
+        284
+      ],
+      "sha256_png": "59c3cf34d03fa16694d5184aec640062727bcdf0c61800c51dbe41c71dedfb4d",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2026_ICML_SpatioLM_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "右上 Spatial Perception 的第一组距离问答；未编号子面板",
+      "reference_family": "SpatioLM-F1-perception-single-query",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/index.md",
+      "sha256_actual_png": "59c3cf34d03fa16694d5184aec640062727bcdf0c61800c51dbe41c71dedfb4d"
+    },
+    {
+      "ref_id": "D2_R02",
+      "partition": "D2",
+      "partition_directory": "D2_application_1",
+      "source_key": "LamRA",
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "LamRA-F1-query-service-results",
+      "crop_bbox_pt": [
+        59,
+        298,
+        353,
+        436
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R02_LamRA_F1_query_service_results.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R02_LamRA_F1_query_service_results.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（请求—服务—输出部分）",
+      "scope": "partial_element",
+      "original_semantics": "相似图检索、图像加修改指令的检索、文本问答所需段落检索，各类请求经候选池与同一检索/重排服务得到图像或文本返回。",
+      "borrowed_organization": "请求、共用服务和返回沿对应行排列；颜色连线保持各请求到结果的关系，共用服务只出现一次。",
+      "limitations": [
+        "这是多种检索应用的组合局部；填入单个D2或D3时借鉴一个有完整语义的请求—调用—返回关系，不能将所有行冒充同一个应用或把行序读为执行先后。",
+        "右侧集中雷达已排除，此裁图没有量化证据；共享服务内部机制仅概括，目标稿件仍须说明实际调用功能。",
+        "返回是检索得到的候选而非必然由模型生成的编辑图或最终答案；不能改变原始检索语义。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "多种请求共用检索服务并对应返回",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1634,
+        767
+      ],
+      "sha256_png": "2c466d773e6bcdc73685fe0d3cf6b4e4bd3318b818ac266fba7ae89dc809ffa1",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2025_CVPR_LamRA_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "(b) The Capability to Handle Diverse Retrieval Tasks",
+      "reference_family": "LamRA-F1-query-service-results",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/index.md",
+      "sha256_actual_png": "2c466d773e6bcdc73685fe0d3cf6b4e4bd3318b818ac266fba7ae89dc809ffa1"
+    },
+    {
+      "ref_id": "D2_R03",
+      "partition": "D2",
+      "partition_directory": "D2_application_1",
+      "source_key": "UniDD",
+      "paper_title": "Towards Universal Dataset Distillation via Task-Driven Diffusion",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "UniDD-F1-task-input-output",
+      "crop_bbox_pt": [
+        75,
+        214,
+        367,
+        380
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R03_UniDD_F1_task_input_output.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R03_UniDD_F1_task_input_output.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（条件—共享作用—输出部分）",
+      "scope": "partial_element",
+      "original_semantics": "真实数据与类别、检测框、像素掩码等任务标签指导统一数据集蒸馏，从初始化噪声产生面向分类、检测和分割的合成数据。",
+      "borrowed_organization": "把输入数据和任务条件分组，经共同处理后按输出监督类型对应展示；各条条件连接与输出组保留一致的语义。",
+      "limitations": [
+        "多任务概览不是一个完整应用；用于D2/D3时只借鉴与目标独立应用相关的条件和输出组织，不把不同任务压成单一统计条件。",
+        "输出是合成训练数据，不是模型预测的分类、检测或分割结果。",
+        "共享处理框未展开内部机制，右侧雷达已排除，不能独立支持蒸馏质量或各任务效果主张。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "任务条件驱动的合成输出组",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1623,
+        923
+      ],
+      "sha256_png": "1c7162363da8b06a91561be88ed98c7ccc05269d7973d91afd7255ca8d7becee",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2025_CVPR_UniDD_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "(a) One Universal Dataset Distillation Framework for Multi-Tasks",
+      "reference_family": "UniDD-F1-task-input-output",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/index.md",
+      "sha256_actual_png": "1c7162363da8b06a91561be88ed98c7ccc05269d7973d91afd7255ca8d7becee"
+    },
+    {
+      "ref_id": "D2_R04",
+      "partition": "D2",
+      "partition_directory": "D2_application_1",
+      "source_key": "SpatioLM",
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "conference": "ICML",
+      "year": 2026,
+      "official_evidence_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "SpatioLM-F1-manipulation-application",
+      "crop_bbox_pt": [
+        54,
+        377,
+        543,
+        457
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R04_SpatioLM_F1_manipulation_application.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/D2_R04_SpatioLM_F1_manipulation_application.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（完整应用组织及并列柱）",
+      "scope": "full_partition",
+      "original_semantics": "共享视觉语言基础适配为离散及连续动作两种配置，语言和图像请求对应动作输出及行为帧列，右侧比较该操作任务的平均成功率。",
+      "borrowed_organization": "完整保留本应用的配置/作用说明、请求、两种输出语义、行为实例和就近量化证据；三者在一个应用父区内横向相邻。",
+      "limitations": [
+        "原图是宽横排列，用于目标应用时按实际材料重排内部关系，不改变主框位置，也不必须复制适配模块或行为帧数。",
+        "柱图纵轴未在图内写出百分比；已由源PDF第8页 Table4及相邻正文确认四柱为 LIBERO 成功率百分比，分别比较离散与连续动作设置。每任务套件500次试验（10任务×50回合），表格给出四套件结果及平均。两组 Baseline 是对应动作设置的不同基线配置，不是同一个固定系统。",
+        "图内没有误差线或区间；行为帧列未给时间戳，不能推断等间隔、动作耗时或统计轨迹。",
+        "上方问答算术与雷达疑点不在此裁区；本区数值与正文一致不等于核验整篇所有结论。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "操作应用的结构、行为与局部比较",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        2717,
+        445
+      ],
+      "sha256_png": "476d0fc4733f986b789e2ffd11bb8746c259ca13730c784df64a55564c581f65",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2026_ICML_SpatioLM_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "semantic_crosscheck": "已读取并视觉核对全文PDF第8页Table4及相邻正文：四柱对应两动作设置下的基线/本文跨四套件平均成功率百分比；每套件500次试验。",
+      "subpanel": "底部 Downstream - Manipulation 完整应用；未编号子面板",
+      "quantitative_encoding": "横轴 Discrete / Continuous 表示离散/连续动作设置；组内灰色 Baseline 与橙色 Ours 为方法系列。每柱表示该配置在 LIBERO 四个任务套件上的平均成功率（%，越高越好），柱高从零基线线性编码数值；纵轴刻度为0、20、40、60、80、100，图内未写百分号，单位由PDF第8页 Table 4及相邻正文确认。离散组为79.2和91.0，连续组为95.3和96.3；两组 Baseline 分别是 SenseNovaSI-VLA0 和 SenseNovaSI-OFT，Ours 分别是 SpatioLM-VLA0 和 SpatioLM-OFT。每套件500次试验（10任务×50回合），单柱不是单个行为实例。颜色只区分系列，柱宽不编码数据，无误差线或区间。",
+      "reference_family": "SpatioLM-F1-manipulation-application",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D2_application_1/references/index.md",
+      "sha256_actual_png": "476d0fc4733f986b789e2ffd11bb8746c259ca13730c784df64a55564c581f65"
+    },
+    {
+      "ref_id": "D3_R01",
+      "partition": "D3",
+      "partition_directory": "D3_application_2",
+      "source_key": "SpatioLM",
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "conference": "ICML",
+      "year": 2026,
+      "official_evidence_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "SpatioLM-F1-understanding-queries",
+      "crop_bbox_pt": [
+        230,
+        273,
+        447,
+        375
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R01_SpatioLM_F1_understanding_queries.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R01_SpatioLM_F1_understanding_queries.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（仅实例局部）",
+      "scope": "partial_element",
+      "original_semantics": "视频对象首次出现顺序与相对方位两个问答，均以输入画面、问题及文本回答成组展示。",
+      "borrowed_organization": "同一应用中的条件/问题与回答按行成对，视频标记保持输入类型可辨；只借鉴案例及输出说明。",
+      "limitations": [
+        "多个问答只是应用内部案例，不因问题数成为多个独立应用。",
+        "方法作用和量化结果没有纳入此裁图；视频缩略图不能独立证明文本答案正确。",
+        "排除了本图两雷达；不继承未知归一、多边形面积或逐轴最优包络的性能解释。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "视频输入与两类空间理解回答",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1206,
+        567
+      ],
+      "sha256_png": "32536cf0008ac93299ee40d02f708533987ae02aa1b42b6f937cf7b1f3180852",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2026_ICML_SpatioLM_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "右中 Spatial Understanding 的两组问答；未编号子面板",
+      "reference_family": "SpatioLM-F1-understanding-queries",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/index.md",
+      "sha256_actual_png": "32536cf0008ac93299ee40d02f708533987ae02aa1b42b6f937cf7b1f3180852"
+    },
+    {
+      "ref_id": "D3_R02",
+      "partition": "D3",
+      "partition_directory": "D3_application_2",
+      "source_key": "LamRA",
+      "paper_title": "LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "LamRA-F1-query-service-results",
+      "crop_bbox_pt": [
+        59,
+        298,
+        353,
+        436
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R02_LamRA_F1_query_service_results.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R02_LamRA_F1_query_service_results.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（请求—服务—输出部分）",
+      "scope": "partial_element",
+      "original_semantics": "相似图检索、图像加修改指令的检索、文本问答所需段落检索，各类请求经候选池与同一检索/重排服务得到图像或文本返回。",
+      "borrowed_organization": "请求、共用服务和返回沿对应行排列；颜色连线保持各请求到结果的关系，共用服务只出现一次。",
+      "limitations": [
+        "这是多种检索应用的组合局部；填入单个D2或D3时借鉴一个有完整语义的请求—调用—返回关系，不能将所有行冒充同一个应用或把行序读为执行先后。",
+        "右侧集中雷达已排除，此裁图没有量化证据；共享服务内部机制仅概括，目标稿件仍须说明实际调用功能。",
+        "返回是检索得到的候选而非必然由模型生成的编辑图或最终答案；不能改变原始检索语义。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "多种请求共用检索服务并对应返回",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1634,
+        767
+      ],
+      "sha256_png": "2c466d773e6bcdc73685fe0d3cf6b4e4bd3318b818ac266fba7ae89dc809ffa1",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2025_CVPR_LamRA_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "(b) The Capability to Handle Diverse Retrieval Tasks",
+      "reference_family": "LamRA-F1-query-service-results",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/index.md",
+      "sha256_actual_png": "2c466d773e6bcdc73685fe0d3cf6b4e4bd3318b818ac266fba7ae89dc809ffa1"
+    },
+    {
+      "ref_id": "D3_R03",
+      "partition": "D3",
+      "partition_directory": "D3_application_2",
+      "source_key": "UniDD",
+      "paper_title": "Towards Universal Dataset Distillation via Task-Driven Diffusion",
+      "conference": "CVPR",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "UniDD-F1-task-input-output",
+      "crop_bbox_pt": [
+        75,
+        214,
+        367,
+        380
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R03_UniDD_F1_task_input_output.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R03_UniDD_F1_task_input_output.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（条件—共享作用—输出部分）",
+      "scope": "partial_element",
+      "original_semantics": "真实数据与类别、检测框、像素掩码等任务标签指导统一数据集蒸馏，从初始化噪声产生面向分类、检测和分割的合成数据。",
+      "borrowed_organization": "把输入数据和任务条件分组，经共同处理后按输出监督类型对应展示；各条条件连接与输出组保留一致的语义。",
+      "limitations": [
+        "多任务概览不是一个完整应用；用于D2/D3时只借鉴与目标独立应用相关的条件和输出组织，不把不同任务压成单一统计条件。",
+        "输出是合成训练数据，不是模型预测的分类、检测或分割结果。",
+        "共享处理框未展开内部机制，右侧雷达已排除，不能独立支持蒸馏质量或各任务效果主张。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "任务条件驱动的合成输出组",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1623,
+        923
+      ],
+      "sha256_png": "1c7162363da8b06a91561be88ed98c7ccc05269d7973d91afd7255ca8d7becee",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2025_CVPR_UniDD_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "(a) One Universal Dataset Distillation Framework for Multi-Tasks",
+      "reference_family": "UniDD-F1-task-input-output",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/index.md",
+      "sha256_actual_png": "1c7162363da8b06a91561be88ed98c7ccc05269d7973d91afd7255ca8d7becee"
+    },
+    {
+      "ref_id": "D3_R04",
+      "partition": "D3",
+      "partition_directory": "D3_application_2",
+      "source_key": "SpatioLM",
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "conference": "ICML",
+      "year": 2026,
+      "official_evidence_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "SpatioLM-F1-manipulation-application",
+      "crop_bbox_pt": [
+        54,
+        377,
+        543,
+        457
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R04_SpatioLM_F1_manipulation_application.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/D3_R04_SpatioLM_F1_manipulation_application.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：任务实例、方法作用与单指标证据相邻（完整应用组织及并列柱）",
+      "scope": "full_partition",
+      "original_semantics": "共享视觉语言基础适配为离散及连续动作两种配置，语言和图像请求对应动作输出及行为帧列，右侧比较该操作任务的平均成功率。",
+      "borrowed_organization": "完整保留本应用的配置/作用说明、请求、两种输出语义、行为实例和就近量化证据；三者在一个应用父区内横向相邻。",
+      "limitations": [
+        "原图是宽横排列，用于目标应用时按实际材料重排内部关系，不改变主框位置，也不必须复制适配模块或行为帧数。",
+        "柱图纵轴未在图内写出百分比；已由源PDF第8页 Table4及相邻正文确认四柱为 LIBERO 成功率百分比，分别比较离散与连续动作设置。每任务套件500次试验（10任务×50回合），表格给出四套件结果及平均。两组 Baseline 是对应动作设置的不同基线配置，不是同一个固定系统。",
+        "图内没有误差线或区间；行为帧列未给时间戳，不能推断等间隔、动作耗时或统计轨迹。",
+        "上方问答算术与雷达疑点不在此裁区；本区数值与正文一致不等于核验整篇所有结论。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "操作应用的结构、行为与局部比较",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        2717,
+        445
+      ],
+      "sha256_png": "476d0fc4733f986b789e2ffd11bb8746c259ca13730c784df64a55564c581f65",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2026_ICML_SpatioLM_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "semantic_crosscheck": "已读取并视觉核对全文PDF第8页Table4及相邻正文：四柱对应两动作设置下的基线/本文跨四套件平均成功率百分比；每套件500次试验。",
+      "subpanel": "底部 Downstream - Manipulation 完整应用；未编号子面板",
+      "quantitative_encoding": "横轴 Discrete / Continuous 表示离散/连续动作设置；组内灰色 Baseline 与橙色 Ours 为方法系列。每柱表示该配置在 LIBERO 四个任务套件上的平均成功率（%，越高越好），柱高从零基线线性编码数值；纵轴刻度为0、20、40、60、80、100，图内未写百分号，单位由PDF第8页 Table 4及相邻正文确认。离散组为79.2和91.0，连续组为95.3和96.3；两组 Baseline 分别是 SenseNovaSI-VLA0 和 SenseNovaSI-OFT，Ours 分别是 SpatioLM-VLA0 和 SpatioLM-OFT。每套件500次试验（10任务×50回合），单柱不是单个行为实例。颜色只区分系列，柱宽不编码数据，无误差线或区间。",
+      "reference_family": "SpatioLM-F1-manipulation-application",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D3_application_2/references/index.md",
+      "sha256_actual_png": "476d0fc4733f986b789e2ffd11bb8746c259ca13730c784df64a55564c581f65"
+    },
+    {
+      "ref_id": "D4_R01",
+      "partition": "D4",
+      "partition_directory": "D4_application_3",
+      "source_key": "SpatioLM",
+      "paper_title": "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "conference": "ICML",
+      "year": 2026,
+      "official_evidence_url": "https://proceedings.mlr.press/v306/wu26bi.html",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v306/main/assets/wu26bi/wu26bi.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "SpatioLM-F1-manipulation-application",
+      "crop_bbox_pt": [
+        54,
+        377,
+        543,
+        457
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R01_SpatioLM_F1_manipulation_application.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R01_SpatioLM_F1_manipulation_application.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：应用入口—方法作用与输出—局部比较；方案二：真实行为过程（过程实例部分）",
+      "scope": "full_partition",
+      "original_semantics": "共享视觉语言基础适配为离散及连续动作两种配置，语言和图像请求对应动作输出及行为帧列，右侧比较该操作任务的平均成功率。",
+      "borrowed_organization": "完整保留本应用的配置/作用说明、请求、两种输出语义、行为实例和就近量化证据；三者在一个应用父区内横向相邻。",
+      "limitations": [
+        "原图是宽横排列，用于目标应用时按实际材料重排内部关系，不改变主框位置，也不必须复制适配模块或行为帧数。",
+        "柱图纵轴未在图内写出百分比；已由源PDF第8页 Table4及相邻正文确认四柱为 LIBERO 成功率百分比，分别比较离散与连续动作设置。每任务套件500次试验（10任务×50回合），表格给出四套件结果及平均。两组 Baseline 是对应动作设置的不同基线配置，不是同一个固定系统。",
+        "图内没有误差线或区间；行为帧列未给时间戳，不能推断等间隔、动作耗时或统计轨迹。",
+        "上方问答算术与雷达疑点不在此裁区；本区数值与正文一致不等于核验整篇所有结论。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "操作应用的结构、行为与局部比较",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        2717,
+        445
+      ],
+      "sha256_png": "476d0fc4733f986b789e2ffd11bb8746c259ca13730c784df64a55564c581f65",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": "raw-teaser-figure/D_capability_expansion/2026_ICML_SpatioLM_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "semantic_crosscheck": "已读取并视觉核对全文PDF第8页Table4及相邻正文：四柱对应两动作设置下的基线/本文跨四套件平均成功率百分比；每套件500次试验。",
+      "subpanel": "底部 Downstream - Manipulation 完整应用；未编号子面板",
+      "quantitative_encoding": "横轴 Discrete / Continuous 表示离散/连续动作设置；组内灰色 Baseline 与橙色 Ours 为方法系列。每柱表示该配置在 LIBERO 四个任务套件上的平均成功率（%，越高越好），柱高从零基线线性编码数值；纵轴刻度为0、20、40、60、80、100，图内未写百分号，单位由PDF第8页 Table 4及相邻正文确认。离散组为79.2和91.0，连续组为95.3和96.3；两组 Baseline 分别是 SenseNovaSI-VLA0 和 SenseNovaSI-OFT，Ours 分别是 SpatioLM-VLA0 和 SpatioLM-OFT。每套件500次试验（10任务×50回合），单柱不是单个行为实例。颜色只区分系列，柱宽不编码数据，无误差线或区间。",
+      "reference_family": "SpatioLM-F1-manipulation-application",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/index.md",
+      "sha256_actual_png": "476d0fc4733f986b789e2ffd11bb8746c259ca13730c784df64a55564c581f65"
+    },
+    {
+      "ref_id": "D4_R02",
+      "partition": "D4",
+      "partition_directory": "D4_application_3",
+      "source_key": "LiveInteractive",
+      "paper_title": "Live Interactive Training for Video Segmentation",
+      "conference": "CVPR",
+      "year": 2026,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2026/html/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.pdf",
+      "local_source_pdf": "raw-teaser-figure/C_problem_solution/2026_CVPR_LiveInteractive_fig1.pdf",
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "LiveInteractive-F1-correction-process",
+      "crop_bbox_pt": [
+        317,
+        213,
+        554,
+        421
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R02_LiveInteractive_F1_correction_process.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R02_LiveInteractive_F1_correction_process.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案二：有真实顺序的行为过程与过程级验证（仅过程局部）",
+      "scope": "partial_element",
+      "original_semantics": "同一视频上的传统交互与学习反馈两种过程：共同序列随时间推进，人工纠正和局部学习作用于后续分割输出。",
+      "borrowed_organization": "共同对象/序列对齐两种过程，干预说明靠近作用点，后续输出紧接可追踪反馈路径；用于独立交互分割应用的过程部分。",
+      "limitations": [
+        "裁图区保留必要共同序列、箭头及上下两过程；上下方案不是先后阶段，也不能当成D2与D3两项能力。",
+        "图下量化的修正次数与caption不一致，已全部排除量化区；图内“高效/低效”仅为原图标签，不作为本记录已验证结论。",
+        "没有时间戳、过程曲线或统计区间；只能借鉴行为与干预组织，目标D4仍需本应用真实量化证据。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "用户反馈影响后续帧的行为过程",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1317,
+        1156
+      ],
+      "sha256_png": "225aadb44b11f92e205c290cd2d7af1b6236bcdf0a2d9db6a8a9b84d2b69eea1",
+      "source_pdf_kind": "existing_teaser_crop_with_original_page_coordinates",
+      "original_visual_source": "raw-teaser-figure/C_problem_solution/2026_CVPR_LiveInteractive_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "Fig.1 上部 Current / Ours 交互过程；未编号子面板，排除底部量化区",
+      "reference_family": "LiveInteractive-F1-correction-process",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/index.md",
+      "sha256_actual_png": "225aadb44b11f92e205c290cd2d7af1b6236bcdf0a2d9db6a8a9b84d2b69eea1"
+    },
+    {
+      "ref_id": "D4_R03",
+      "partition": "D4",
+      "partition_directory": "D4_application_3",
+      "source_key": "SpatialSplat",
+      "paper_title": "SpatialSplat: Efficient Semantic 3D from Sparse Unposed Images",
+      "conference": "ICCV",
+      "year": 2025,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Sheng_SpatialSplat_Efficient_Semantic_3D_from_Sparse_Unposed_Images_ICCV_2025_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sheng_SpatialSplat_Efficient_Semantic_3D_from_Sparse_Unposed_Images_ICCV_2025_paper.pdf",
+      "local_source_pdf": "raw-teaser-figure/C_problem_solution/2025_ICCV_SpatialSplat_fig1.pdf",
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "SpatialSplat-F1b-input-method-output",
+      "crop_bbox_pt": [
+        252,
+        230,
+        445,
+        363
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R03_SpatialSplat_F1b_input_method_output.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R03_SpatialSplat_F1b_input_method_output.pdf",
+      "source_origin": "existing_teaser",
+      "scheme": "方案一：应用入口—方法作用与输出—局部比较（输入/方法/输出及局部表示部分）",
+      "scope": "partial_element",
+      "original_semantics": "成对图像输入形成冗余感知的空间高斯表示，输出的局部区域通过放大关系连接到细粒度实例场与粗粒度语义场。",
+      "borrowed_organization": "输入—方法—输出依赖与输出局部表示并置，保留定位框、放大连接和两层语义关系；可支持独立空间重建应用的输出解释。",
+      "limitations": [
+        "只裁Fig1(b)，排除左侧旧方案和右侧量化；源图的“No Redundancy”等文字保留为原始主张，不将单个示意作为已验证机制结论。",
+        "原Fig1(c)柱缺少完整数轴刻度，本记录不把其长度或大小关系作为定量编码参考；目标应用须另配真实量化证据。",
+        "源方法不是本库D1的实际共享模块；借鉴到D4时必须由目标稿件提供真实共享功能及调用关系，不能复制论文名称替代。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "多视图输入、空间输出与局部表示说明",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        1073,
+        739
+      ],
+      "sha256_png": "7910e30d701c9a06b44261d09244c16363eb8bfce06bff642fe5897af9a21418",
+      "source_pdf_kind": "existing_teaser_crop_with_original_page_coordinates",
+      "original_visual_source": "raw-teaser-figure/C_problem_solution/2025_ICCV_SpatialSplat_fig1.png",
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "(b) Paired Images / SpatialSplat / Duel-field Architecture",
+      "reference_family": "SpatialSplat-F1b-input-method-output",
+      "provenance_group": "existing_teaser",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/index.md",
+      "sha256_actual_png": "7910e30d701c9a06b44261d09244c16363eb8bfce06bff642fe5897af9a21418"
+    },
+    {
+      "ref_id": "D4_R04",
+      "partition": "D4",
+      "partition_directory": "D4_application_3",
+      "source_key": "PhysGaussian",
+      "paper_title": "PhysGaussian: Physics-Integrated 3D Gaussians for Generative Dynamics",
+      "conference": "CVPR",
+      "year": 2024,
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Xie_PhysGaussian_Physics-Integrated_3D_Gaussians_for_Generative_Dynamics_CVPR_2024_paper.html",
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xie_PhysGaussian_Physics-Integrated_3D_Gaussians_for_Generative_Dynamics_CVPR_2024_paper.pdf",
+      "local_source_pdf": null,
+      "pdf_page": 1,
+      "figure": "1",
+      "region_key": "PhysGaussian-F1-temporal-outputs",
+      "crop_bbox_pt": [
+        49,
+        213,
+        543,
+        349
+      ],
+      "coordinate_system": "full original PDF page, top-left origin, 72 pt/in",
+      "original_page_size_pt": [
+        612,
+        792
+      ],
+      "png_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R04_PhysGaussian_F1_temporal_outputs.png",
+      "cropped_pdf_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/D4_R04_PhysGaussian_F1_temporal_outputs.pdf",
+      "source_origin": "new_external",
+      "scheme": "方案二：有真实顺序的行为过程与过程级验证（仅行为输出部分）",
+      "scope": "partial_element",
+      "original_semantics": "两个物体场景的动态渲染/模拟状态沿时间展开，右侧斜分对照可见外观与用于模拟的高斯表示。",
+      "borrowed_organization": "同一对象连续状态沿明确t箭头排列，多对象分别成行；侧边同画面表示对照解释可见外观与模拟结构的对应。",
+      "limitations": [
+        "时间箭头给顺序但没有刻度或采样间隔，不能推断等时间间隔、仿真速度或物理精度。",
+        "图内没有输入条件、机制细节或量化性能，是应用行为输出的局部参考；不能单独当作完整D4。",
+        "两种对象是动态生成应用中的示例，不自动构成独立能力；斜分对照是表示差异而非方法改动前后实验。"
+      ],
+      "status": "valid",
+      "visually_checked": true,
+      "title": "动态输出序列与可视/模拟表示对应",
+      "resolution_dpi": 400,
+      "image_size_px": [
+        2745,
+        756
+      ],
+      "sha256_png": "13d908dd3acb932ae6c7e7af9747e50b00571e0acb16d782e01f993ca0828ba6",
+      "source_pdf_kind": "full_pdf",
+      "original_visual_source": null,
+      "visual_check_notes": "已实际查看完整原始teaser或原PDF整页及400dpi裁后PNG；标题、实例、连接、图例/坐标（如有）无截断。限定用途，不背书排除区域或未验证数值。",
+      "subpanel": "Fig.1 完整动态输出区；无编号子面板",
+      "reference_family": "PhysGaussian-F1-temporal-outputs",
+      "provenance_group": "new_paper_to_partition_library",
+      "index_path": "subfigure-frameworks/D_capability_expansion/D4_application_3/references/index.md",
+      "sha256_actual_png": "13d908dd3acb932ae6c7e7af9747e50b00571e0acb16d782e01f993ca0828ba6"
+    }
+  ]
+}

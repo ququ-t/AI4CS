@@ -1,0 +1,219 @@
+{
+  "task": "C类继续新增2025–2026主会首页复合图；数据库检索及ELVA独立复核",
+  "date": "2026-12-08",
+  "scope_note": "本轮先检索VLDB/ICDE/SIGMOD/KDD，由root交接ELVA并要求独立审图裁图。未重复SQLStorm和前轮已拒绝图。会议年与PVLDB出版年不混用。",
+  "candidates": [
+    {
+      "paper_title": "PrePrompt",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3770855.3817682",
+      "decision": "download_failed_alternative_reviewed",
+      "reason": "HTTP Error 403: Forbidden；同论文作者公开PDF已下载并查看。",
+      "screening_stage": "publisher_download"
+    },
+    {
+      "paper_title": "PrePrompt: Predictive Prompting for Class Incremental Learning",
+      "pdf_url": "https://arxiv.org/pdf/2505.08586",
+      "decision": "excluded",
+      "reason": "作者公开PDF首页为方案结构对照，没有量化实验；版本还标Under review，未作为正式图交付。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "Online Irregular Multivariate Time Series Forecasting via Uncertainty-Driven Dual-Expert Calibration",
+      "pdf_url": "https://arxiv.org/pdf/2605.28603",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "AgentGen",
+      "pdf_url": "https://dl.acm.org/doi/pdf/10.1145/3690624.3709321",
+      "decision": "download_failed_alternative_reviewed",
+      "reason": "HTTP Error 403: Forbidden；同论文作者公开PDF已下载并查看。",
+      "screening_stage": "publisher_download"
+    },
+    {
+      "paper_title": "AgentGen: Enhancing Planning Abilities for Large Language Model based Agent via Environment and Task Generation",
+      "pdf_url": "https://arxiv.org/pdf/2408.00764",
+      "decision": "excluded",
+      "reason": "作者公开版标KDD2025 Research Track，但首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "A New Paradigm in Tuning Learned Indexes: A Reinforcement Learning Enhanced Approach",
+      "pdf_url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/35a0920e-1526-4040-b5e4-11244bf0c410/content",
+      "decision": "excluded",
+      "reason": "大学仓储正式出版版首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "Tabular: Efficiently Building Efficient Indexes",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p1991-yan.pdf",
+      "decision": "excluded",
+      "reason": "首页有hand-crafted/naive/Tabular结构比较，但图内无量化实验。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "Morphing-based Compression for Data-centric ML Pipelines",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p440-baunsgaard.pdf",
+      "decision": "excluded",
+      "reason": "首页是框架总览，无量化实验。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "LLM-R2: A Large Language Model Enhanced Rule-based Rewrite System for Boosting Query Efficiency",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p53-yuan.pdf",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "ThriftLLM: On Cost-Effective Selection of Large Language Models for Classification Queries",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p4410-huang.pdf",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "LIMAO: A Framework for Lifelong Modular Learned Query Optimization",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p4546-zhang.pdf",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "Weak-to-Strong Prompts with Lightweight-to-Powerful LLMs for High-Accuracy, Low-Cost, and Explainable Data Transformation",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p2371-tang.pdf",
+      "decision": "excluded",
+      "reason": "首页是六类输入输出例子，数值为数据内容，无方法与量化改善。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "CEDAR: A System for Cost-Efficient Data-Driven Claim Verification",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p4492-jayasekara.pdf",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "The Key to Effective UDF Optimization: Before Inlining, First Perform Outlining",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p1-arch.pdf",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "PipeTGL: (Near) Zero Bubble Memory-based Temporal Graph Neural Network Training via Pipeline Optimization",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p2722-du.pdf",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "LEAP: LLM-powered End-to-end Automatic Library for Processing Social Science Queries on Unstructured Data",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p253-hu.pdf",
+      "decision": "excluded",
+      "reason": "首页无图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "SDEcho: Efficient Explanation of Aggregated Sequence Difference",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p784-he.pdf",
+      "decision": "excluded",
+      "reason": "首页图是查询结果及探索示例，无针对方法和改善实验。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "Outback: Fast and Communication-efficient Index for Key-Value Store on Disaggregated Memory",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p335-liu.pdf",
+      "decision": "excluded",
+      "reason": "首页仅两种RDMA架构示例，无本文针对设计和图内量化改善。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    },
+    {
+      "paper_title": "Breaking the Encoder Barrier for Seamless Video-Language Understanding",
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Breaking_the_Encoder_Barrier_for_Seamless_Video-Language_Understanding_ICCV_2025_paper.pdf",
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Li_Breaking_the_Encoder_Barrier_for_Seamless_Video-Language_Understanding_ICCV_2025_paper.html",
+      "conference": "ICCV",
+      "conference_year": 2025,
+      "decision": "accepted",
+      "reason": "图内把视觉编码器带来的计算开销具体定位为限制，比较经视觉编码器与直接视频/文本入LLM的结构，再通过不同帧数下的FLOPs及84.8%减少标注量化开销改善；右侧分辨率与交互瓶颈保留为原图列出的限制，不将FLOPs结果视为这两项问题已解决的证据。",
+      "screening_stage": "parent_candidate_independently_reviewed_and_cropped",
+      "first_page_visually_reviewed": true,
+      "first_page_image": null
+    }
+  ],
+  "accepted_count": 1,
+  "downloaded_first_pages_visually_reviewed": 17,
+  "publisher_download_failures": 2,
+  "database_candidates_from": "https://vldb.org/2025/?program-schedule-2025=",
+  "database_screening_note": "10篇VLDB候选从缓存官方主会议程的原始PDF链接筛选。另6篇来自官方PDF/大学仓储/作者公开版。16篇本地首页均实际查看，均未达到完整C标准。",
+  "additional_web_screening": [
+    {
+      "paper_title": "CAPS: Cost-Aware ML Pipeline Selection",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p1427-kontaxakis.pdf",
+      "decision": "excluded",
+      "reason": "官方PDF网页呈现散点与耗时柱图，无图内机制。"
+    },
+    {
+      "paper_title": "FB+-tree: A Memory-Optimized B+-tree with Latch-Free Update",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p1579-li.pdf",
+      "decision": "excluded",
+      "reason": "官方PDF网页呈现硬件事件/吞吐两张柱图，无图内机制。"
+    },
+    {
+      "paper_title": "Efficiently Joining Large Relations on Multi-GPU Systems",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p4653-maltenberger.pdf",
+      "decision": "excluded",
+      "reason": "官方PDF网页呈现两张join延迟柱图，无图内机制。"
+    },
+    {
+      "paper_title": "High-Performance DBMSs with io_uring: When and How to Use It",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p2317-jasny.pdf",
+      "decision": "excluded",
+      "reason": "官方PDF网页呈现buffer manager/network shuffle性能柱图，缺少具体设计。"
+    }
+  ],
+  "additional_web_screening_note": "以上仅官方PDF网页图描述/文字初筛，不声称本地视觉检查。",
+  "search_queries": [
+    "site:vldb.org/pvldb/vol19 \"Figure 1\" \"pipeline\" \"queries\"",
+    "\"SIGMOD 2025\" \"Figure 1\" \"latency\"",
+    "\"ICDE 2026\" \"Figure 1\" \"latency\"",
+    "\"KDD 2025\" \"teaser\"",
+    "\"KDD 2026\" \"teaser\"",
+    "site:vldb.org/pvldb/vol18 \"Figure 1\" \"execution time\"",
+    "site:vldb.org/pvldb/vol19 \"Figure 1\" \"improvement\""
+  ],
+  "root_files_modified": false
+}

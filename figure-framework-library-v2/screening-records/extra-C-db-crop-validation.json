@@ -1,0 +1,32 @@
+{
+  "paper_title": "SQLStorm: Taking Database Benchmarking into the LLM Era",
+  "source_first_page_visually_reviewed": true,
+  "final_png_visually_reviewed": true,
+  "cropped_pdf_render_visually_reviewed": true,
+  "dpi": [
+    399.9992,
+    399.9992
+  ],
+  "pixel_dimensions": [
+    1345,
+    773
+  ],
+  "crop_coordinates": {
+    "unit": "PDF point (72 points/inch)",
+    "origin": "top-left",
+    "bbox": [
+      317,
+      197,
+      559,
+      336
+    ]
+  },
+  "pdf_page_count": 1,
+  "native_pdf_contents_unchanged": true,
+  "sha256": {
+    "2025_VLDB_SQLStorm_fig1.png": "74a8430c05c6eeca582e4a122f5abc523324a9e9a5aa611b2630967890600a4c",
+    "2025_VLDB_SQLStorm_fig1.pdf": "21b9ec0f7652d149cb9c77f9bd9f39f2aa2fe09a27b289375df35e9c3c7f5954"
+  },
+  "official_main_conference_verified": true,
+  "visual_result": "通过：完整保留上下方案、全部查询/计划/轨迹数字、分隔线、提示数量和3条过滤规则；没有caption、正文、标题；未重绘、加色或增添文字。"
+}

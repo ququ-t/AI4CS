@@ -1,0 +1,64 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" method benchmark datasets quantitative comparison table CVPR filetype:pdf",
+      "site:aclanthology.org/2025.acl-long \"Table 1\" \"Abstract\" accuracy evaluation benchmark performance on tasks results",
+      "site:aclanthology.org/2025.acl-long \"Table 1: Performance\" introduction Abstract accuracy score \"1 Introduction\" filetype:pdf"
+    ],
+    "notes": "首面仅纳入有真实模型实验的结果表。模型规模清单与示例表不计。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+        "venue": "NAACL",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.naacl-long.28/",
+        "pdf": "https://aclanthology.org/2024.naacl-long.28.pdf",
+        "page": 1,
+        "figure": "Table 1",
+        "image": "teaser/BookSQL-p1.png",
+        "analysis": "teaser/BookSQL-p1.md",
+        "crop_pt": [
+          305,
+          214,
+          527,
+          293
+        ],
+        "vector": "teaser/BookSQL-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/BookSQL-p1.caption.txt"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" method benchmark datasets quantitative comparison table CVPR results filetype:pdf",
+      "site:aclanthology.org/2025.acl-long \"Table 1\" \"Abstract\" accuracy evaluation benchmark performance on tasks results",
+      "site:aclanthology.org/2025.acl-long \"Table 1: Performance\" introduction Abstract accuracy score \"1 Introduction\" filetype:pdf"
+    ],
+    "notes": "检查同一任务的正文多级列头和缺项，保留原图表号。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "BookSQL: A Large Scale Text-to-SQL Dataset for Accounting Domain",
+        "venue": "NAACL",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.naacl-long.28/",
+        "pdf": "https://aclanthology.org/2024.naacl-long.28.pdf",
+        "page": 7,
+        "figure": "Table 5",
+        "image": "experiments/BookSQL-p7.png",
+        "analysis": "experiments/BookSQL-p7.md",
+        "crop_pt": [
+          65,
+          49,
+          530,
+          199
+        ],
+        "vector": "experiments/BookSQL-p7.pdf",
+        "dpi": 400,
+        "caption": "experiments/BookSQL-p7.caption.txt"
+      }
+    ]
+  }
+}

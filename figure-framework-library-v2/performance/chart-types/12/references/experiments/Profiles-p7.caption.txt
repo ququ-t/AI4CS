@@ -1,0 +1,1 @@
+Fig. 4.1. Performance proﬁle on [0, 10]

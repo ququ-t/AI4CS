@@ -1,0 +1,351 @@
+{
+  "primary_category": "B_method_comparison",
+  "candidate_count": 38,
+  "downloaded_and_page1_visual_reviewed": 33,
+  "included_count": 5,
+  "criteria": "2024-2026顶会主会；第一页完整复合图；可理解方案机制对照+图内量化结果；不跨类重复",
+  "candidates": [
+    {
+      "candidate_id": "TaylorSeer",
+      "paper_title": "From Reusing to Forecasting: Accelerating Diffusion Models with TaylorSeers",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_From_Reusing_to_Forecasting_Accelerating_Diffusion_Models_with_TaylorSeers_ICCV_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1为特征及导数PCA轨迹分析，未解释并列方案机制，也不是方案性能证据。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "DistriFusion",
+      "paper_title": "DistriFusion: Distributed Parallel Inference for High-Resolution Diffusion Models",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Li_DistriFusion_Distributed_Parallel_Inference_for_High-Resolution_Diffusion_Models_CVPR_2024_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1只有并列生成结果、MACs和时延；原始/朴素分块/本文方案的计算机制需后页Fig2解释，故不以结果对比充当机制对照。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "DiTFastAttn",
+      "paper_title": "DiTFastAttn: Attention Compression for Diffusion Transformer Models",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/0267925e3c276e79189251585b4100bf-Paper-Conference.pdf",
+      "decision": "excluded",
+      "reason": "官方第一页没有图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "FlashDecodingPP",
+      "paper_title": "FlashDecoding++: Faster Large Language Model Inference with Asynchronization, Flat GEMM Optimization, and Heuristics",
+      "source_url": "https://proceedings.mlsys.org/paper_files/paper/2024/file/5321b1dabcd2be188d796c21b733e8c7-Paper-Conference.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1仅吞吐柱图和时延散点图，无方案机制。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "SVDQuant",
+      "paper_title": "SVDQuant: Absorbing Outliers by Low-Rank Components for 4-Bit Diffusion Models",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/f34f0630c33be15b8c89426bb8056798-Paper-Conference.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1只有生成图像、LPIPS/内存/时延；没有量化方案的内部处理关系。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "SageAttention2",
+      "paper_title": "SageAttention2: Efficient Attention with Thorough Outlier Smoothing and Per-thread INT4 Quantization",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ae/zhang25ae.pdf",
+      "decision": "excluded",
+      "reason": "官方第一页没有图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "PipeFusion",
+      "paper_title": "PipeFusion: Patch-level Pipeline Parallelism for Diffusion Transformers Inference",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/8da04a60948be713dc766f0c7e3a5b1f-Paper-Conference.pdf",
+      "decision": "excluded",
+      "reason": "官方第一页没有图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "Matryoshka",
+      "paper_title": "Matryoshka Multimodal Models",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/722fcbc1a6667f2075d75ea79a1b3552-Paper-Conference.pdf",
+      "decision": "excluded",
+      "reason": "官方第一页没有图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "LlavaUHD",
+      "paper_title": "LLaVA-UHD: an LMM Perceiving any Aspect Ratio and High-Resolution Images",
+      "source_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/11080.pdf",
+      "decision": "excluded",
+      "reason": "官方第一页没有图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "HiResLlava",
+      "paper_title": "HiRes-LLaVA: Restoring Fragmentation Input in High-Resolution Large Vision-Language Models",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Huang_HiRes-LLaVA_Restoring_Fragmentation_Input_in_High-Resolution_Large_Vision-Language_Models_CVPR_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页解释碎片输入问题并配差距柱图，但未展开已有与本文两种路线机制；更接近问题现象证据，已通知主审。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "CASP",
+      "paper_title": "CASP: Compression of Large Multimodal Models Based on Attention Sparsity",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Gholami_CASP_Compression_of_Large_Multimodal_Models_Based_on_Attention_Sparsity_CVPR_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1是PPL柱状图，没有机制组织。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "METEOR",
+      "paper_title": "METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_METEOR_Multi-Encoder_Collaborative_Token_Pruning_for_Efficient_Vision_Language_Models_ICCV_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "单方法链条加性能曲线，并无不同方案机制对照；交C负责人判定，不在B重复。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "EarlyTom",
+      "paper_title": "EarlyTom: Early Token Compression Completes Fast Video Understanding",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wang_EarlyTom_Early_Token_Compression_Completes_Fast_Video_Understanding_CVPR_2026_paper.pdf",
+      "decision": "excluded",
+      "reason": "单方法内部流程与散点图，没有并列方案机制；通知主审可供其它主类判断。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "DiTFastAttnV2",
+      "paper_title": "DiTFastAttnV2: Head-wise Attention Compression for Multi-Modality Diffusion Transformers",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_DiTFastAttnV2_Head-wise_Attention_Compression_for_Multi-Modality_Diffusion_Transformers_ICCV_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页只有不同压缩阈值生成样例和注意力减少比例，没有机制。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "MVSplat",
+      "paper_title": "MVSplat: Efficient 3D Gaussian Splatting from Sparse Multi-View Images",
+      "source_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/03187.pdf",
+      "decision": "excluded",
+      "reason": "共享输入连接两种方法的表示/结果并配柱图，但方法箭头为黑箱标签，内部差异未展开；严格不以结果画廊代替机制。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "DyCoke",
+      "paper_title": "DyCoke: Dynamic Compression of Tokens for Fast Video Large Language Models",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Tao_DyCoke_Dynamic_Compression_of_Tokens_for_Fast_Video_Large_Language_CVPR_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "单方法流程加结果，没有并列不同路线的机制。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "AdaCM2",
+      "paper_title": "AdaCM2: On Understanding Extremely Long-Term Video with Adaptive Cross-Modality Memory Reduction",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Man_AdaCM2_On_Understanding_Extremely_Long-Term_Video_with_Adaptive_Cross-Modality_Memory_CVPR_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页双路线机制清楚，但图内没有量化结果；摘要数字不补入图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "LlavaUHDv2",
+      "paper_title": "LLaVA-UHD v2: an MLLM Integrating High-Resolution Semantic Pyramid via Hierarchical Window Transformer",
+      "source_url": "https://arxiv.org/pdf/2412.13871",
+      "decision": "excluded",
+      "reason": "官方AAAI下载返回非PDF后检查作者公开版，第一页没有图；不入选。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "RAE",
+      "paper_title": "Diffusion Transformers with Representation Autoencoders",
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3c4141c12660ad3625eb4ae845e0a6f9-Paper-Conference.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1只有FID按年份比较，无方案机制图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "MAETok",
+      "paper_title": "Masked Autoencoders Are Effective Tokenizers for Diffusion Models",
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/chen25v/chen25v.pdf",
+      "decision": "excluded",
+      "reason": "官方第一页没有图。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "TiTok",
+      "paper_title": "An Image is Worth 32 Tokens for Reconstruction and Generation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/e91bf7dfba0477554994c6d64833e9d8-Paper-Conference.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1为重建/生成样例与token数，没有解释方案差异的机制组织。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "LogitStd",
+      "paper_title": "Logit Standardization in Knowledge Distillation",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Sun_Logit_Standardization_in_Knowledge_Distillation_CVPR_2024_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页双路线图清楚，但柱子是无数值刻度的logit示意，未提供清楚的量化实验证据。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "CrossKD",
+      "paper_title": "CrossKD: Cross-Head Knowledge Distillation for Object Detection",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_CrossKD_Cross-Head_Knowledge_Distillation_for_Object_Detection_CVPR_2024_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1仅三种蒸馏连接方式，没有图内量化。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "InceptionNeXt",
+      "paper_title": "InceptionNeXt: When Inception Meets ConvNeXt",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Yu_InceptionNeXt_When_Inception_Meets_ConvNeXt_CVPR_2024_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1仅准确率/吞吐图，没有机制。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "MambaVision",
+      "paper_title": "MambaVision: A Hybrid Mamba-Transformer Vision Backbone",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Hatamizadeh_MambaVision_A_Hybrid_Mamba-Transformer_Vision_Backbone_CVPR_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1仅准确率/吞吐图，没有机制。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "RNNLinear",
+      "paper_title": "RNN as Linear Transformer: A Closer Investigation into Representational Potentials of Visual Mamba Models",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_RNN_as_Linear_Transformer_A_Closer_Investigation_into_Representational_Potentials_CVPR_2026_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1是激活热图样例，无机制组织与量化结果。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "EAMamba",
+      "paper_title": "EAMamba: Efficient All-Around Vision State Space Model for Image Restoration",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Lin_EAMamba_Efficient_All-Around_Vision_State_Space_Model_for_Image_Restoration_ICCV_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "首页Fig1只有四任务性能/算力图，没有方法机制。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "AcquireAdapt",
+      "paper_title": "Acquire and then Adapt: Squeezing out Text-to-Image Model for Image Restoration",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Deng_Acquire_and_then_Adapt_Squeezing_out_Text-to-Image_Model_for_Image_CVPR_2025_paper.pdf",
+      "decision": "excluded",
+      "reason": "备选：三条训练路线、恢复结果与训练成本数字齐全，但能力结果只有定性样例。优先选同时明确给出准确率/质量数值的五份，不纳入正式5篇。",
+      "page1_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "REPAE",
+      "paper_title": "REPA-E: Unlocking VAE for End-to-End Tuning of Latent Diffusion Transformers",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Leng_REPA-E_Unlocking_VAE_for_End-to-End_Tuning_of_Latent_Diffusion_Transformers_ICCV_2025_paper.pdf",
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Leng_REPA-E_Unlocking_VAE_for_End-to-End_Tuning_of_Latent_Diffusion_Transformers_ICCV_2025_paper.html",
+      "decision": "included",
+      "reason": "在共同的潜空间扩散训练任务下，并列传统冻结VAE、直接端到端更新、REPA-E三条训练路线，明确画出梯度停止、BatchNorm与对齐损失的差别；右侧FID随训练步数曲线以对应方法名承接，并标出17倍与45倍达到相应质量的训练速度差异。图内同时具备机制对照和质量/训练代价量化。",
+      "page1_visual_reviewed": true,
+      "final_png_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "RSD",
+      "paper_title": "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.pdf",
+      "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.html",
+      "decision": "included",
+      "reason": "同一教师—学生蒸馏任务下，上排并列OFA的多级Proj及损失连接与RSD的AAD单模块连接；下排以三种教师学生架构组合，对应给出准确率与额外参数数值。结构简化与实测准确率/代价共同呈现，路线名称与图例一一对应。",
+      "page1_visual_reviewed": true,
+      "final_png_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "MambaOut",
+      "paper_title": "MambaOut: Do We Really Need Mamba for Vision?",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.pdf",
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.html",
+      "decision": "included",
+      "reason": "左侧在同一视觉表征任务下并列Gated CNN block与Mamba block，清楚表示后者增加SSM而其余门控路径对应；右侧以ImageNet Top-1、MACs和模型大小量化两类路线的表现。代表性机制展开与额外结果基线清楚分离，符合方案对照主线。",
+      "page1_visual_reviewed": true,
+      "final_png_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "StarNet",
+      "paper_title": "Rewrite the Stars",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_Rewrite_the_Stars_CVPR_2024_paper.pdf",
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2024/html/Ma_Rewrite_the_Stars_CVPR_2024_paper.html",
+      "decision": "included",
+      "reason": "使用共享Demo block明确控制其它网络结构，仅在两支特征合流处对照sum与star两种算子；右侧逐网络宽度并列两种算子的ImageNet Top-1准确率柱，并给出差值曲线。虽未重复绘制两条完整流程，图内的可替换机制与成对量化结果直接对应，属于同条件下的机制方案对照。",
+      "page1_visual_reviewed": true,
+      "final_png_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "candidate_id": "SketchyNet",
+      "paper_title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.pdf",
+      "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.html",
+      "decision": "included",
+      "reason": "同一素描检索任务下，右侧并列高分辨率素描输入大模型的既有路线与矢量素描经Canvas-size selector生成低分辨率输入小模型的路线；左侧对应列出VGG-16、SketchyNetV1/V2与MobileNetV2的FLOPs和准确率。输入表示/分辨率选择与模型代价变化可理解，实测准确率与算力一起承接。",
+      "page1_visual_reviewed": true,
+      "final_png_visual_reviewed": true,
+      "page1_preview": null
+    },
+    {
+      "paper_title": "TokenPacker: Efficient Visual Projector for Multimodal LLM",
+      "source_url": "https://github.com/CircleRadon/TokenPacker",
+      "decision": "excluded_at_source_check",
+      "reason": "作者官方仓库确认IJCV2025期刊，非本轮顶会主会。",
+      "page1_visual_reviewed": false
+    },
+    {
+      "paper_title": "DeCo: Decoupling Token Compression from Semantic Abstraction in Multimodal Large Language Models",
+      "source_url": "https://yaolinli.github.io/",
+      "decision": "excluded_at_source_check",
+      "reason": "作者主页仍标Preprint2024，未核实主会接受，不下载计入。",
+      "page1_visual_reviewed": false
+    },
+    {
+      "paper_title": "One-for-All: Bridge the Gap Between Heterogeneous Architectures in Knowledge Distillation",
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2023/hash/fb8e5f198c7a5dcd48860354e38c0edc-Abstract-Conference.html",
+      "decision": "excluded_at_source_check",
+      "reason": "正式NeurIPS2023，年份不符。",
+      "page1_visual_reviewed": false
+    },
+    {
+      "paper_title": "LocalMamba: Visual State Space Model with Windowed Selective Scan",
+      "source_url": "https://dblp.org/rec/conf/eccv/HuangPYWQX24.html",
+      "decision": "excluded_at_source_check",
+      "reason": "核实为ECCV2024 Workshops，排除。",
+      "page1_visual_reviewed": false
+    },
+    {
+      "paper_title": "PlainMamba: Improving Non-Hierarchical Mamba in Visual Recognition",
+      "source_url": "https://bmvc2024.org/proceedings/755/",
+      "decision": "excluded_at_source_check",
+      "reason": "正式BMVC2024，未列入本轮优先顶会主会范围，停止后续筛图。",
+      "page1_visual_reviewed": false
+    }
+  ]
+}

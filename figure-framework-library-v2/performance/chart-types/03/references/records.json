@@ -1,0 +1,73 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" dumbbell plot accuracy difference methods benchmarks models ACL filetype:pdf",
+      "site:aclanthology.org \"dumbbell\" plot evaluation models accuracy dots performance by language",
+      "site:arxiv.org \"dumbbell plot\" \"Figure 1\" models performance benchmarks LLM results data",
+      "site:aclanthology.org \"dumbbell plot\" score accuracy results models performance",
+      "site:aclanthology.org \"Figure 1\" gains model difference start end points performance dots arrows baseline score filetype:pdf",
+      "site:aclanthology.org \"dumbbell\" \"Figure 1\" LLM scoring comparison graph increase accuracy test cases methods score plot pdf"
+    ],
+    "notes": "检查 ACL 对照、CVPR 方案与本地首图。两个连续量之间的带箭头散点不满足同一标尺下的两端对照。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" dumbbell plot accuracy difference methods benchmarks models ACL results filetype:pdf",
+      "site:aclanthology.org \"dumbbell\" plot evaluation models accuracy dots performance by language",
+      "site:arxiv.org \"dumbbell plot\" \"Figure 1\" models performance benchmarks LLM results data",
+      "site:aclanthology.org \"dumbbell plot\" score accuracy results models performance",
+      "site:aclanthology.org \"Figure 1\" gains model difference start end points performance dots arrows baseline score filetype:pdf",
+      "site:aclanthology.org \"dumbbell\" \"Figure 1\" LLM scoring comparison graph increase accuracy test cases methods score plot pdf"
+    ],
+    "notes": "并查竖向与横向配对端点。峰度移除前后使用同一量，跨指标评分尺度不同的只记相近。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Outlier-Aware Post-Training Quantization for Discrete Graph Diffusion Models",
+        "venue": "ICML",
+        "year": 2025,
+        "url": "https://proceedings.mlr.press/v267/gong25e.html",
+        "pdf": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/gong25e/gong25e.pdf",
+        "page": 4,
+        "figure": "Figure 2 右侧上下两图",
+        "image": "experiments/BitDGDM-p4.png",
+        "analysis": "experiments/BitDGDM-p4.md",
+        "crop_pt": [
+          304,
+          60,
+          546,
+          223
+        ],
+        "vector": "experiments/BitDGDM-p4.pdf",
+        "dpi": 400,
+        "caption": "experiments/BitDGDM-p4.caption.txt",
+        "companion": "experiments/BitDGDM-p4-detail.png",
+        "recommended": true,
+        "recommendation_reason": "看右列两图。每层的两个端点由短竖线连接，表示同一层处理前后的峰度。两类对象各用自己的量程，连线只在配对内部出现。",
+        "recommended_view": "experiments/BitDGDM-p4-detail.png"
+      },
+      {
+        "match": "related",
+        "title": "A Diagnostic Framework for Auditing Reference-Free Vision-Language Metrics",
+        "venue": "IJCNLP-AACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.ijcnlp-long.142/",
+        "pdf": "https://aclanthology.org/2025.ijcnlp-long.142.pdf",
+        "page": 7,
+        "figure": "Figure 6",
+        "image": "experiments/Audit-p7.png",
+        "analysis": "experiments/Audit-p7.md",
+        "crop_pt": [
+          305,
+          68,
+          527,
+          223
+        ],
+        "vector": "experiments/Audit-p7.pdf",
+        "dpi": 400,
+        "caption": "experiments/Audit-p7.caption.txt"
+      }
+    ]
+  }
+}

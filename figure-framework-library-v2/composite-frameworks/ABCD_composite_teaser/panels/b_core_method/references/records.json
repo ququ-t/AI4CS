@@ -1,0 +1,628 @@
+[
+  {
+    "project": "PEAR / RURL",
+    "version": "PPTX v5",
+    "role": "宽幅主参考",
+    "source_png": "figure1-teaser_figure/pear-pptx-teaser-v5/PEAR_RURL_Real_Robots_Figure1_Teaser_v5.png",
+    "source_sha256": "874abf861a2554f775966b2256afb29aeb28ea9f17f7055bce695a714fd07f24",
+    "source_size_px": [
+      3984,
+      2316
+    ],
+    "source_size_pt": [
+      478.125,
+      278.0
+    ],
+    "source_aspect": 1.71987,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/pear-pptx-teaser-v5/PEAR_RURL_Real_Robots_Figure1_Teaser_v5.pptx",
+    "editable_source_sha256": "f572a0d944f482ec6c9b958edd142d2a339002decd6d0a9890ff81f43bda9bd4",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。照片为可替换的位图。流程线为形状路径，移动节点后需检查端点。",
+    "slide_number": 1,
+    "group": "Panel_b",
+    "group_xywh_pt": [
+      115.0,
+      5.0,
+      246.0,
+      180.0
+    ],
+    "native_objects": {
+      "shapes": 218,
+      "text_shapes": 20,
+      "custom_geometries": 112,
+      "pictures": 2,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 0
+    },
+    "source_slide_objects": {
+      "shapes": 457,
+      "text_shapes": 89,
+      "custom_geometries": 206,
+      "pictures": 2,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/pear-pptx-teaser-v5/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/paper2611-pptx-teaser-v5/render03/validated/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/paper2611-pptx-teaser-v5/render03/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/pear-pptx-teaser-v5/a_work/draw.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/a_work/scenes.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/draw_bcd.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/scenes.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/native_helpers.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/merge_render.ps1",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/reproduce.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/pear-pptx-teaser-v5/teaser_audit.md",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/teaser_data.json",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/native_audit.json",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/README.md",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/assets/fig7_Im2.jpg",
+      "figure1-teaser_figure/pear-pptx-teaser-v4/PEAR_RURL_Real_Robots_Figure1_Teaser_v4.pptx"
+    ],
+    "source_layout_cut": "按四个原生组的边界取相邻留白。上排最下缘在 185 pt，(d) 始于 187 pt。",
+    "id": "pear_v5_b",
+    "file": "pear_v5_b.png",
+    "panel": "b",
+    "source_id": "pear_v5",
+    "purpose": "上沿输入汇入执行主体。实线表示执行和部署，虚线回到完整主体，照片局部细节使用无箭头引线。",
+    "extraction": "crop",
+    "crop_xyxy_px": [
+      939,
+      0,
+      3031,
+      1563
+    ],
+    "size_px": [
+      2092,
+      1563
+    ],
+    "white_margins_ltrb_px": [
+      19,
+      68,
+      21,
+      21
+    ],
+    "pixel_match": true,
+    "sha256": "b6c56efa14ea32c1f94c989636fdb0704819db3c3a2b4065d7df6563f9e1ba6a",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_b_R01",
+    "partition": "b",
+    "subfigure": "(b)",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/panels/b_core_method/references/pear_v5_b.png",
+    "region_key": "pear_v5_b",
+    "source_origin": "local_history",
+    "scope": "panel",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "source_layout": "(a)(b)(c) / (d)"
+  },
+  {
+    "project": "DPara",
+    "version": "PPTX wide v5",
+    "role": "宽幅主参考",
+    "source_png": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v5.png",
+    "source_sha256": "a49b67caa65b34d982b7db5ff1dfef46cd187776cbe26dfbc7edc4afa567239c",
+    "source_size_px": [
+      3300,
+      1886
+    ],
+    "source_size_pt": [
+      448.0,
+      256.0
+    ],
+    "source_aspect": 1.75,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v5.pptx",
+    "editable_source_sha256": "9ee469563d51194800fe7871716bb9f97c30c2eaad422032ee97435efd455e78",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。流程线为形状路径，移动节点后需检查端点。",
+    "slide_number": 1,
+    "group": "Panel_b",
+    "group_xywh_pt": [
+      116.0,
+      5.0,
+      218.0,
+      122.0
+    ],
+    "native_objects": {
+      "shapes": 80,
+      "text_shapes": 24,
+      "custom_geometries": 27,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 0
+    },
+    "source_slide_objects": {
+      "shapes": 312,
+      "text_shapes": 84,
+      "custom_geometries": 96,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 16
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/dpara-pptx-wide-v5/validated/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/dpara-pptx-wide-v5/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/a_work/draw_a.mjs",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/draw_bcd.mjs",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/native_helpers.mjs",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/merge_render.ps1",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/edit_legend.py",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/render.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v4.pptx",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/teaser_audit.md",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/teaser_audit.md",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/teaser_data.json",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/edit_manifest.json"
+    ],
+    "source_layout_cut": "Panel_layout 的两条竖线在 112 和 337 pt，裁图排除竖线。(b) 输出框贴 127 pt 横线，横线随上排保留，切在该线下的空白。",
+    "id": "dpara_wide_v5_b",
+    "file": "dpara_wide_v5_b.png",
+    "panel": "b",
+    "source_id": "dpara_wide_v5",
+    "purpose": "两个并发计算位于共同窗口，在边界揭晓后选择实际分支。用位置说明并行，箭头只表示依赖。",
+    "extraction": "crop",
+    "crop_xyxy_px": [
+      831,
+      0,
+      2477,
+      949
+    ],
+    "size_px": [
+      1646,
+      949
+    ],
+    "white_margins_ltrb_px": [
+      0,
+      58,
+      0,
+      11
+    ],
+    "pixel_match": true,
+    "sha256": "647c74361eee0a67db8248d28697ddc72731e5caa4a12e8c988f9e4f37533755",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_b_R02",
+    "partition": "b",
+    "subfigure": "(b)",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/panels/b_core_method/references/dpara_wide_v5_b.png",
+    "region_key": "dpara_wide_v5_b",
+    "source_origin": "local_history",
+    "scope": "panel",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "legend_source": "dpara_wide_v5_d.png",
+    "predecessor_pptx": "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v4.pptx",
+    "source_layout": "(a)(b)(c) / (d)"
+  },
+  {
+    "project": "Ancient Language",
+    "version": "2026-12-09 / v1",
+    "role": "较高的同构变体",
+    "source_png": "figure1-teaser_figure/five-papers-20261209-v1/ancient/teaser_figure.png",
+    "source_sha256": "ac19053981d39439c2be0821db6920bf61400dbee1f08e6a151135cf5db3b04d",
+    "source_size_px": [
+      4252,
+      3358
+    ],
+    "source_size_pt": [
+      510.25,
+      403.0
+    ],
+    "source_aspect": 1.26613,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/five-papers-20261209-v1/ancient/Ancient_Language_Role_Interaction_Figure1_Teaser_v1.pptx",
+    "editable_source_sha256": "d80bb6360a120d2f3fcf4bb256d96ba18272579af018ad21fdc5b9c9c7aa5958",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。流程线为形状路径，移动节点后需检查端点。",
+    "slide_number": 1,
+    "group": "Panel_b",
+    "group_xywh_pt": [
+      138.0,
+      8.0,
+      220.0,
+      231.0
+    ],
+    "native_objects": {
+      "shapes": 41,
+      "text_shapes": 12,
+      "custom_geometries": 21,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 0
+    },
+    "source_slide_objects": {
+      "shapes": 140,
+      "text_shapes": 51,
+      "custom_geometries": 64,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/five-papers-20261209-v1/ancient/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/five-teasers-20261209/ancient/render03/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/five-teasers-20261209/ancient/render03/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/draw.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/native_helpers.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/finalize.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/process_figures.ps1",
+      "figure1-teaser_figure/five-papers-20261209-v1/reproduce.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/teaser_audit.md",
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/teaser_data.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/native_audit.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/README.md"
+    ],
+    "source_layout_cut": "按 132、364 pt 列间留白和 246 pt 行间留白分切。",
+    "id": "ancient_v1_b",
+    "file": "ancient_v1_b.png",
+    "panel": "b",
+    "source_id": "ancient_v1",
+    "purpose": "角色互动输出文本和事件两路查询，在重排处合流。区分生成的线索与真实双语证据。",
+    "extraction": "crop",
+    "crop_xyxy_px": [
+      1100,
+      0,
+      3033,
+      2050
+    ],
+    "size_px": [
+      1933,
+      2050
+    ],
+    "white_margins_ltrb_px": [
+      54,
+      104,
+      63,
+      73
+    ],
+    "pixel_match": true,
+    "sha256": "5e90852ea8a25216228a0e5c5bc5c8b4c45cafa15005a953fd4318fc208a46c9",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_b_R03",
+    "partition": "b",
+    "subfigure": "(b)",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/panels/b_core_method/references/ancient_v1_b.png",
+    "region_key": "ancient_v1_b",
+    "source_origin": "local_history",
+    "scope": "panel",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "source_layout": "(a)(b)(c) / (d)"
+  },
+  {
+    "project": "Fixed-pool QA / RAG",
+    "version": "2026-12-09 / v1",
+    "role": "双列原图的局部",
+    "source_png": "figure1-teaser_figure/five-papers-20261209-v1/rag/teaser_figure.png",
+    "source_sha256": "5f7f97aebfd25f4bbc07c8e89da1f406a9fe68aa956ffa73e1a69ef2bb0bf36e",
+    "source_size_px": [
+      4252,
+      3767
+    ],
+    "source_size_pt": [
+      510.25,
+      452.0
+    ],
+    "source_aspect": 1.12887,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/five-papers-20261209-v1/rag/Competitive_RAG_Fixed_Passage_Pools_Figure1_Teaser_v1.pptx",
+    "editable_source_sha256": "5ff89e4bc0b88576c39ac3363d0ec7336ce50466601e14c83efe5b693f1c5cfc",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。流程线为形状路径，移动节点后需检查端点。",
+    "slide_number": 1,
+    "group": "Panel_b",
+    "group_xywh_pt": [
+      170.0,
+      8.0,
+      332.0,
+      233.0
+    ],
+    "native_objects": {
+      "shapes": 44,
+      "text_shapes": 11,
+      "custom_geometries": 24,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 0
+    },
+    "source_slide_objects": {
+      "shapes": 163,
+      "text_shapes": 59,
+      "custom_geometries": 72,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/five-papers-20261209-v1/rag/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/five-teasers-20261209/rag/render04/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/five-teasers-20261209/rag/render04/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/five-papers-20261209-v1/rag/draw.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/native_helpers.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/finalize.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/process_figures.ps1",
+      "figure1-teaser_figure/five-papers-20261209-v1/reproduce.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/five-papers-20261209-v1/rag/teaser_audit.md",
+      "figure1-teaser_figure/five-papers-20261209-v1/rag/teaser_data.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/rag/native_audit.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/README.md"
+    ],
+    "source_layout_cut": "原图上行的列间空白在 162 pt，行间空白在 245 pt。下行是并列的 (c)(d)。",
+    "id": "rag_v1_b",
+    "file": "rag_v1_b.png",
+    "panel": "b",
+    "source_id": "rag_v1",
+    "purpose": "同一输入下展开两条按任务分别评测的处理支路。左右色彩对应任务域，分支不代表自动路由。",
+    "extraction": "crop",
+    "crop_xyxy_px": [
+      1350,
+      0,
+      4252,
+      2042
+    ],
+    "size_px": [
+      2902,
+      2042
+    ],
+    "white_margins_ltrb_px": [
+      67,
+      104,
+      69,
+      33
+    ],
+    "pixel_match": true,
+    "sha256": "4288523ed5d1317d27297baf54cebcc509ae3e08a7761bd145864ce9f0270212",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_b_R04",
+    "partition": "b",
+    "subfigure": "(b)",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/panels/b_core_method/references/rag_v1_b.png",
+    "region_key": "rag_v1_b",
+    "source_origin": "local_history",
+    "scope": "panel",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "source_layout": "(a)(b) / (c)(d)"
+  },
+  {
+    "project": "SCAR / MVI",
+    "version": "2026-12-09 / v1",
+    "role": "双列原图的局部",
+    "source_png": "figure1-teaser_figure/five-papers-20261209-v1/mvi/teaser_figure.png",
+    "source_sha256": "c982bd452a0e726471346eb36c0f06864695c5d0b96a50df29b8fcc55a8cddc7",
+    "source_size_px": [
+      4252,
+      3496
+    ],
+    "source_size_pt": [
+      510.25,
+      419.5
+    ],
+    "source_aspect": 1.21633,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/five-papers-20261209-v1/mvi/SCAR_Beyond_Single_View_Indexing_Figure1_Teaser_v1.pptx",
+    "editable_source_sha256": "5ffa85552f850d6c3a003b0246be6dc68c2bca662917be65b2250c9c9c8e7e44",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。流程线为形状路径，移动节点后需检查端点。",
+    "slide_number": 1,
+    "group": "Panel_b",
+    "group_xywh_pt": [
+      8.0,
+      8.0,
+      494.0,
+      225.01
+    ],
+    "native_objects": {
+      "shapes": 113,
+      "text_shapes": 13,
+      "custom_geometries": 62,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 0
+    },
+    "source_slide_objects": {
+      "shapes": 244,
+      "text_shapes": 62,
+      "custom_geometries": 108,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/five-papers-20261209-v1/mvi/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/five-teasers-20261209/mvi/render03/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/five-teasers-20261209/mvi/render03/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/five-papers-20261209-v1/mvi/draw.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/native_helpers.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/finalize.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/process_figures.ps1",
+      "figure1-teaser_figure/five-papers-20261209-v1/reproduce.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/five-papers-20261209-v1/mvi/teaser_audit.md",
+      "figure1-teaser_figure/five-papers-20261209-v1/mvi/teaser_data.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/mvi/native_audit.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/README.md"
+    ],
+    "source_layout_cut": "Panel_b 含跨全图的分隔线。按 149 和 233 pt 排除上排分隔线，下排按实际图例右边与 (d) 左端的空白切分。",
+    "id": "mvi_v1_b",
+    "file": "mvi_v1_b.png",
+    "panel": "b",
+    "source_id": "mvi_v1",
+    "purpose": "三路同构处理沿水平方向排列，集中处理跨视图重复，末端区分检索结果与下游答案。",
+    "extraction": "crop",
+    "crop_xyxy_px": [
+      1249,
+      0,
+      4252,
+      1934
+    ],
+    "size_px": [
+      3003,
+      1934
+    ],
+    "white_margins_ltrb_px": [
+      40,
+      112,
+      132,
+      138
+    ],
+    "pixel_match": true,
+    "sha256": "8c6c8e2c14b8e2d9f3724f4d13bf5bf4fc08909187afd147ee07dd947daf0675",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_b_R05",
+    "partition": "b",
+    "subfigure": "(b)",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/panels/b_core_method/references/mvi_v1_b.png",
+    "region_key": "mvi_v1_b",
+    "source_origin": "local_history",
+    "scope": "panel",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "source_layout": "(a)(b) / (c)(d)"
+  },
+  {
+    "project": "STEPS-MATA",
+    "version": "2026-12-09 / v1",
+    "role": "双列原图的局部",
+    "source_png": "figure1-teaser_figure/five-papers-20261209-v1/steps/teaser_figure.png",
+    "source_sha256": "a3c5f2c10ff71a10948cd6913e29004ff11ede5151b145509713d4ce7131eb8d",
+    "source_size_px": [
+      4252,
+      3591
+    ],
+    "source_size_pt": [
+      510.25,
+      430.875
+    ],
+    "source_aspect": 1.18422,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/five-papers-20261209-v1/steps/STEPS_MATA_Temporal_Stock_Prediction_Figure1_Teaser_v1.pptx",
+    "editable_source_sha256": "d679d66d97fce5891bffd281ef5197cf91ab5792636d76c72d44d3241c22b4ef",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。流程线为形状路径，移动节点后需检查端点。",
+    "slide_number": 1,
+    "group": "Panel_b",
+    "group_xywh_pt": [
+      178.0,
+      9.0,
+      322.0,
+      184.0
+    ],
+    "native_objects": {
+      "shapes": 65,
+      "text_shapes": 24,
+      "custom_geometries": 11,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 0
+    },
+    "source_slide_objects": {
+      "shapes": 188,
+      "text_shapes": 73,
+      "custom_geometries": 67,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 12
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/five-papers-20261209-v1/steps/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/five-teasers-20261209/steps/render03/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/five-teasers-20261209/steps/render03/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/five-papers-20261209-v1/steps/draw.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/native_helpers.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/finalize.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/process_figures.ps1",
+      "figure1-teaser_figure/five-papers-20261209-v1/reproduce.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/five-papers-20261209-v1/steps/teaser_audit.md",
+      "figure1-teaser_figure/five-papers-20261209-v1/steps/teaser_data.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/steps/native_audit.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/README.md"
+    ],
+    "source_layout_cut": "按 rule_AB 164 pt、rule_CD 247 pt 和 rule_top 207 pt 分隔线内侧留白裁切。",
+    "id": "steps_v1_b",
+    "file": "steps_v1_b.png",
+    "panel": "b",
+    "source_id": "steps_v1",
+    "purpose": "实线连接推理和输出，历史监督经独立虚线从下方进入更新模块。须确认训练信号的时间范围。",
+    "extraction": "crop",
+    "crop_xyxy_px": [
+      1376,
+      0,
+      4252,
+      1715
+    ],
+    "size_px": [
+      2876,
+      1715
+    ],
+    "white_margins_ltrb_px": [
+      111,
+      116,
+      139,
+      133
+    ],
+    "pixel_match": true,
+    "sha256": "d7a253e3804e0eca9c081cc6ef677a949ead7a6d5dc04105675ed1fefd6d3680",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_b_R06",
+    "partition": "b",
+    "subfigure": "(b)",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/panels/b_core_method/references/steps_v1_b.png",
+    "region_key": "steps_v1_b",
+    "source_origin": "local_history",
+    "scope": "panel",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "source_layout": "(a)(b) / (c)(d)"
+  }
+]

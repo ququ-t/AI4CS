@@ -1,0 +1,35 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="pareto" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Pareto frontier</title><desc>Example 16. Illustrative data only. Original physical size 207 × 92 pt. 帕累托前沿散点图。每点是一项实测配置。横轴成本越低越好，纵轴质量越高越好。高亮无其他点两项都不差且至少一项更好的配置。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-16-003">Quality (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-16-004">Non-dominated in teal</text>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-16-005"/>
+<text x="23.333333" y="95.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-006">40</text>
+<line x1="28.666667" x2="264.666667" y1="63.6" y2="63.6" stroke="#D9E3E8" stroke-width="0.666667" id="fig-16-007"/>
+<text x="23.333333" y="66.266667" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-008">60</text>
+<line x1="28.666667" x2="264.666667" y1="34.533333" y2="34.533333" stroke="#D9E3E8" stroke-width="0.666667" id="fig-16-009"/>
+<text x="23.333333" y="37.2" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-010">80</text>
+<line x1="28.666667" x2="28.666667" y1="20" y2="92.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-16-011"/>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-16-012"/>
+<text x="28.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-013">0</text>
+<text x="87.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-014">25</text>
+<text x="146.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-015">50</text>
+<text x="205.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-016">75</text>
+<text x="264.666667" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-16-017">100</text>
+<text x="146.666667" y="117.333333" text-anchor="middle" fill="#476076" font-size="6.25pt" font-weight="550" id="fig-16-018">Latency (ms) ↓</text>
+<circle cx="47.546667" cy="81.04" r="3.733333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-16-019"/>
+<circle cx="61.706667" cy="63.6" r="3.733333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-16-020"/>
+<circle cx="73.506667" cy="75.226667" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-021"/>
+<circle cx="87.666667" cy="51.973333" r="3.733333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-16-022"/>
+<circle cx="97.106667" cy="54.88" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-023"/>
+<circle cx="99.466667" cy="67.96" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-024"/>
+<circle cx="118.346667" cy="41.8" r="3.733333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-16-025"/>
+<circle cx="127.786667" cy="46.16" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-026"/>
+<circle cx="146.666667" cy="65.053333" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-027"/>
+<circle cx="146.666667" cy="50.52" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-028"/>
+<circle cx="158.466667" cy="31.626667" r="3.733333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-16-029"/>
+<circle cx="189.146667" cy="35.986667" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-030"/>
+<circle cx="193.866667" cy="63.6" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-031"/>
+<circle cx="210.386667" cy="25.813333" r="3.733333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-16-032"/>
+<circle cx="229.266667" cy="38.893333" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-033"/>
+<circle cx="248.146667" cy="37.44" r="2.733333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-16-034"/>
+</svg>

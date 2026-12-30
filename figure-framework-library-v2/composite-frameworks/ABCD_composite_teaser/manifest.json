@@ -1,0 +1,588 @@
+{
+  "name": "ABCD_composite_teaser",
+  "revision": 1,
+  "entries": [
+    {
+      "id": "ABCD_01_layout",
+      "title": "整体空白布局",
+      "origin": "新建布局",
+      "use": "先分配面积，再设计内容。四个可删的浅色区域只表示预留范围。",
+      "size_pt": [
+        504,
+        288
+      ],
+      "files": {
+        "pptx": "frameworks/ABCD_01_layout.pptx",
+        "svg": "frameworks/ABCD_01_layout.svg",
+        "png": "frameworks/ABCD_01_layout.png"
+      },
+      "sha256": {
+        "pptx": "d81ca83494bc1659f7c70ef53c2188710cf3e1af5b21776596c7049eafa84a26",
+        "svg": "6c5dab7e7eeb5c028e50f372bc8d8d34c82b383651b7ba6f41fc146f0aba510a",
+        "png": "e4d006feb5e9c379541b068235e52a3e1c8973749730cb30edf6f9c445a1c44c"
+      },
+      "source_shapes": {
+        "a_title": "p:a_title",
+        "b_title": "p:b_title",
+        "c_title": "p:c_title",
+        "d_title": "p:d_title",
+        "sep_0": "d:sep_a_b",
+        "sep_1": "d:sep_a_b",
+        "sep_evidence": "d:sep_results"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          2520,
+          1440
+        ],
+        "slides": 1,
+        "native_shapes": 15,
+        "text_shapes": 8,
+        "groups": 10,
+        "capability_cells": 0,
+        "max_state_anchor_error_pt": null,
+        "svgelements_with_unique_ids": 27,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          1512,
+          864
+        ]
+      }
+    },
+    {
+      "id": "ABCD_02_fillable",
+      "title": "可填充整图",
+      "origin": "历史结构的通用抽象",
+      "use": "双问题、核心机制、三圈能力比较和通栏双图位，所有文字和标记均可替换。",
+      "size_pt": [
+        504,
+        288
+      ],
+      "files": {
+        "pptx": "frameworks/ABCD_02_fillable.pptx",
+        "svg": "frameworks/ABCD_02_fillable.svg",
+        "png": "frameworks/ABCD_02_fillable.png"
+      },
+      "sha256": {
+        "pptx": "36a9c3381d572aedbd7b489900102f4d755033800a66dafe118a60db4695de4b",
+        "svg": "14d1c53e50fda64b02b99ccf423da6d48c4d9e6a02ffcf3b1c3d4a94141914ec",
+        "png": "c5fe1d08b88d8c53bf626821b09b44e32472ffd9e280c24450e0a71a8cb19136"
+      },
+      "source_shapes": {
+        "a_title": "p:a_title",
+        "a_case_A_node_0": "p:b_input_card_0",
+        "a_case_A_node_1": "p:b_input_card_0",
+        "a_case_A_node_2": "p:b_input_card_0",
+        "a_case_A_phrase": "p:a_base_bottleneck",
+        "a_case_B_node_0": "p:b_input_card_0",
+        "a_case_B_node_1": "p:b_input_card_0",
+        "a_case_B_node_2": "p:b_input_card_0",
+        "a_case_B_phrase": "p:a_base_bottleneck",
+        "a_case_divider": "p:a_divider",
+        "b_title": "p:b_title",
+        "b_input_slot_0": "p:b_input_card_0",
+        "b_input_slot_1": "p:b_input_card_0",
+        "b_core_boundary": "p:b_agent",
+        "b_core_name": "p:b_agent_title",
+        "b_step_frame_0": "p:b_input_card_0",
+        "b_step_frame_1": "p:b_input_card_0",
+        "b_output_slot": "p:b_input_card_0",
+        "c_title": "p:c_title",
+        "c_cell_0_0": "p:c_cell_0_0",
+        "c_cell_0_1": "p:c_cell_0_1",
+        "c_cell_0_2": "p:c_cell_0_2",
+        "c_cell_1_0": "p:c_cell_1_0",
+        "c_cell_1_1": "p:c_cell_1_1",
+        "c_cell_1_2": "p:c_cell_1_2",
+        "c_cell_2_0": "p:c_cell_2_0",
+        "c_cell_2_1": "p:c_cell_2_1",
+        "c_cell_2_2": "p:c_cell_2_2",
+        "d_title": "p:d_title",
+        "d_plot_0_grid_0": "d:d_grid_0_1",
+        "d_plot_0_grid_1": "d:d_grid_0_1",
+        "d_plot_0_grid_2": "d:d_grid_0_1",
+        "d_plot_1_grid_0": "d:d_grid_0_1",
+        "d_plot_1_grid_1": "d:d_grid_0_1",
+        "d_plot_1_grid_2": "d:d_grid_0_1",
+        "d_plot_separator": "d:sep_a_b",
+        "sep_0": "d:sep_a_b",
+        "sep_1": "d:sep_a_b",
+        "sep_evidence": "d:sep_results"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          2520,
+          1440
+        ],
+        "slides": 1,
+        "native_shapes": 121,
+        "text_shapes": 56,
+        "groups": 24,
+        "capability_cells": 9,
+        "max_state_anchor_error_pt": 4.3e-05,
+        "svgelements_with_unique_ids": 147,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          1512,
+          864
+        ]
+      }
+    },
+    {
+      "id": "A_01_two_cases",
+      "title": "(a) 两个瓶颈实例",
+      "origin": "双实例的抽象",
+      "use": "共用输入、处理和结果的阅读顺序，两处着色标记不同的失效位置。",
+      "size_pt": [
+        120,
+        187
+      ],
+      "files": {
+        "pptx": "panels/a_bottlenecks/frameworks/A_01_two_cases.pptx",
+        "svg": "panels/a_bottlenecks/frameworks/A_01_two_cases.svg",
+        "png": "panels/a_bottlenecks/frameworks/A_01_two_cases.png"
+      },
+      "sha256": {
+        "pptx": "e240385a688be1b7f64bdf5928c512e848b3a691250381290250f1e6bfbc188c",
+        "svg": "6b8a0f595fddd964bfb60e5fece153e1ce84842fa548dc3f701f409b960eea3d",
+        "png": "4c5374d24c7c350cc479bf0d92b85b2bab1dfb516dbf750c821d003a68ed995d"
+      },
+      "source_shapes": {
+        "a_title": "p:a_title",
+        "a_case_A_node_0": "p:b_input_card_0",
+        "a_case_A_node_1": "p:b_input_card_0",
+        "a_case_A_node_2": "p:b_input_card_0",
+        "a_case_A_phrase": "p:a_base_bottleneck",
+        "a_case_B_node_0": "p:b_input_card_0",
+        "a_case_B_node_1": "p:b_input_card_0",
+        "a_case_B_node_2": "p:b_input_card_0",
+        "a_case_B_phrase": "p:a_base_bottleneck",
+        "a_case_divider": "p:a_divider"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          600,
+          935
+        ],
+        "slides": 1,
+        "native_shapes": 29,
+        "text_shapes": 12,
+        "groups": 4,
+        "capability_cells": 0,
+        "max_state_anchor_error_pt": null,
+        "svgelements_with_unique_ids": 35,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          360,
+          561
+        ]
+      }
+    },
+    {
+      "id": "B_01_core_flow",
+      "title": "(b) 核心机制与可选反馈",
+      "origin": "重新组织的通用变体",
+      "use": "横向的输入、机制与输出，核心内部留有两步操作位，反馈可整组删除。",
+      "size_pt": [
+        266,
+        187
+      ],
+      "files": {
+        "pptx": "panels/b_core_method/frameworks/B_01_core_flow.pptx",
+        "svg": "panels/b_core_method/frameworks/B_01_core_flow.svg",
+        "png": "panels/b_core_method/frameworks/B_01_core_flow.png"
+      },
+      "sha256": {
+        "pptx": "8d30647eaed228725673f8979c485d6d6d778d4fcb021b4a78da31c82cc5713d",
+        "svg": "19e88b38f9de6e64e201a49ef651c791baf3cfd205eb918c990e13cac71c012a",
+        "png": "efe00ba873d3acf5f3ea4564bfa8b5d0ea8216a4d5080f03f4843ce59c1f7913"
+      },
+      "source_shapes": {
+        "b_title": "p:b_title",
+        "b_input_slot_0": "p:b_input_card_0",
+        "b_input_slot_1": "p:b_input_card_0",
+        "b_core_boundary": "p:b_agent",
+        "b_core_name": "p:b_agent_title",
+        "b_step_frame_0": "p:b_input_card_0",
+        "b_step_frame_1": "p:b_input_card_0",
+        "b_output_slot": "p:b_input_card_0"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          1330,
+          935
+        ],
+        "slides": 1,
+        "native_shapes": 26,
+        "text_shapes": 11,
+        "groups": 6,
+        "capability_cells": 0,
+        "max_state_anchor_error_pt": null,
+        "svgelements_with_unique_ids": 34,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          798,
+          561
+        ]
+      }
+    },
+    {
+      "id": "C_01_rings_3x3",
+      "title": "(c) 三圈三维",
+      "origin": "从历史三圈路径抽象",
+      "use": "外圈向内三种配置，共用三个等角扇区，九个状态待填。",
+      "size_pt": [
+        120,
+        187
+      ],
+      "files": {
+        "pptx": "panels/c_capability_comparison/frameworks/C_01_rings_3x3.pptx",
+        "svg": "panels/c_capability_comparison/frameworks/C_01_rings_3x3.svg",
+        "png": "panels/c_capability_comparison/frameworks/C_01_rings_3x3.png"
+      },
+      "sha256": {
+        "pptx": "957ad2f8846d30e3a28ba9b95837e782b294ca02213fcccacd9193f828349976",
+        "svg": "4423bf69eda87a6cdec1445b174bd8db3cbebb2d399e0d904cb5ec067bd93c17",
+        "png": "38448bb97bb9e77ff336c94f5e7750e6e0dc39fdd3ff5adbbfc7a94ca6cbae3b"
+      },
+      "source_shapes": {
+        "c_title": "p:c_title",
+        "c_cell_0_0": "p:c_cell_0_0",
+        "c_cell_0_1": "p:c_cell_0_1",
+        "c_cell_0_2": "p:c_cell_0_2",
+        "c_cell_1_0": "p:c_cell_1_0",
+        "c_cell_1_1": "p:c_cell_1_1",
+        "c_cell_1_2": "p:c_cell_1_2",
+        "c_cell_2_0": "p:c_cell_2_0",
+        "c_cell_2_1": "p:c_cell_2_1",
+        "c_cell_2_2": "p:c_cell_2_2"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          600,
+          935
+        ],
+        "slides": 1,
+        "native_shapes": 29,
+        "text_shapes": 17,
+        "groups": 7,
+        "capability_cells": 9,
+        "max_state_anchor_error_pt": 4.3e-05,
+        "svgelements_with_unique_ids": 38,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          360,
+          561
+        ]
+      }
+    },
+    {
+      "id": "C_02_rings_4x4",
+      "title": "(c) 四圈四维",
+      "origin": "四圈路径与局部图例变体",
+      "use": "四种配置、四项能力和十六个独立状态位，底部使用局部图例。",
+      "size_pt": [
+        120,
+        187
+      ],
+      "files": {
+        "pptx": "panels/c_capability_comparison/frameworks/C_02_rings_4x4.pptx",
+        "svg": "panels/c_capability_comparison/frameworks/C_02_rings_4x4.svg",
+        "png": "panels/c_capability_comparison/frameworks/C_02_rings_4x4.png"
+      },
+      "sha256": {
+        "pptx": "7c7bcf83c844627543eedf160747d23fe2b19d70d82a2dd7f70d2049181827ba",
+        "svg": "a4336fdcee948cc82ade30a46aed32d8b0b6f687de3a67c0a8411372149b5d6f",
+        "png": "0abb2afef241f35769fa8f49e0e6510796091c02e8681b59b0fed8091b522eca"
+      },
+      "source_shapes": {
+        "c_title": "p:c_title",
+        "c_cell_0_0": "d:c_cell_0_0",
+        "c_cell_0_1": "d:c_cell_0_1",
+        "c_cell_0_2": "d:c_cell_0_2",
+        "c_cell_0_3": "d:c_cell_0_3",
+        "c_cell_1_0": "d:c_cell_1_0",
+        "c_cell_1_1": "d:c_cell_1_1",
+        "c_cell_1_2": "d:c_cell_1_2",
+        "c_cell_1_3": "d:c_cell_1_3",
+        "c_cell_2_0": "d:c_cell_2_0",
+        "c_cell_2_1": "d:c_cell_2_1",
+        "c_cell_2_2": "d:c_cell_2_2",
+        "c_cell_2_3": "d:c_cell_2_3",
+        "c_cell_3_0": "d:c_cell_3_0",
+        "c_cell_3_1": "d:c_cell_3_1",
+        "c_cell_3_2": "d:c_cell_3_2",
+        "c_cell_3_3": "d:c_cell_3_3"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          600,
+          935
+        ],
+        "slides": 1,
+        "native_shapes": 46,
+        "text_shapes": 26,
+        "groups": 8,
+        "capability_cells": 16,
+        "max_state_anchor_error_pt": 0.000102,
+        "svgelements_with_unique_ids": 56,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          360,
+          561
+        ]
+      }
+    },
+    {
+      "id": "D_01_paired_plots",
+      "title": "(d) 并排实验图",
+      "origin": "多图结果带的推导变体",
+      "use": "两组条件共享方法图例，可填入点图、柱图或有来源的区间。",
+      "size_pt": [
+        502,
+        100
+      ],
+      "files": {
+        "pptx": "panels/d_experimental_evidence/frameworks/D_01_paired_plots.pptx",
+        "svg": "panels/d_experimental_evidence/frameworks/D_01_paired_plots.svg",
+        "png": "panels/d_experimental_evidence/frameworks/D_01_paired_plots.png"
+      },
+      "sha256": {
+        "pptx": "8bd631aca30a0cb1c4304627ba29195107fc3043c861438ea99c2badc9a6140b",
+        "svg": "ef5e4ceccdaa618a2d70e2b802a3e6f35797b01025e70cb848e08a0425171132",
+        "png": "c0c8d35423d8219f41118e3c00d198cb7b989d934c4a57e70ddda99592cd6ef6"
+      },
+      "source_shapes": {
+        "d_title": "p:d_title",
+        "d_plot_0_grid_0": "d:d_grid_0_1",
+        "d_plot_0_grid_1": "d:d_grid_0_1",
+        "d_plot_0_grid_2": "d:d_grid_0_1",
+        "d_plot_1_grid_0": "d:d_grid_0_1",
+        "d_plot_1_grid_1": "d:d_grid_0_1",
+        "d_plot_1_grid_2": "d:d_grid_0_1",
+        "d_plot_separator": "d:sep_a_b"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          2510,
+          500
+        ],
+        "slides": 1,
+        "native_shapes": 34,
+        "text_shapes": 16,
+        "groups": 5,
+        "capability_cells": 0,
+        "max_state_anchor_error_pt": null,
+        "svgelements_with_unique_ids": 41,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          1506,
+          300
+        ]
+      }
+    },
+    {
+      "id": "D_02_bubble_rows",
+      "title": "(d) 双排气泡图",
+      "origin": "双排气泡的抽象",
+      "use": "两个设置共用尺度、方法色与半径规则。数据区域留空，图例圆只标位置。",
+      "size_pt": [
+        502,
+        148
+      ],
+      "files": {
+        "pptx": "panels/d_experimental_evidence/frameworks/D_02_bubble_rows.pptx",
+        "svg": "panels/d_experimental_evidence/frameworks/D_02_bubble_rows.svg",
+        "png": "panels/d_experimental_evidence/frameworks/D_02_bubble_rows.png"
+      },
+      "sha256": {
+        "pptx": "455f54cfa210459b2c261bc85904b06633dd5862430ed4e1512722203f51b374",
+        "svg": "be3943ac9864de4610c476ac64aa0b0d5016eee6026a0dbb20584c9fb6e39fcb",
+        "png": "c32f43f409fbd5c7b83e0ef7d36167ffe03a77a7acd4367586ba930e94a26cb3"
+      },
+      "source_shapes": {
+        "d_title": "p:d_title",
+        "d_plot_0_grid_0": "d:d_grid_0_1",
+        "d_plot_0_grid_1": "d:d_grid_0_1",
+        "d_plot_0_grid_2": "d:d_grid_0_1",
+        "d_plot_1_grid_0": "d:d_grid_0_1",
+        "d_plot_1_grid_1": "d:d_grid_0_1",
+        "d_plot_1_grid_2": "d:d_grid_0_1"
+      },
+      "verification": {
+        "renderer": {
+          "name": "Microsoft PowerPoint COM",
+          "version": "16.0"
+        },
+        "size_px": [
+          2510,
+          740
+        ],
+        "slides": 1,
+        "native_shapes": 37,
+        "text_shapes": 17,
+        "groups": 6,
+        "capability_cells": 0,
+        "max_state_anchor_error_pt": null,
+        "svgelements_with_unique_ids": 45,
+        "svg_text_and_ids_match": true,
+        "embedded_images": 0,
+        "structural_findings": 0,
+        "com_text_box_overflows": 0,
+        "svg_raster_checked_px": [
+          1506,
+          444
+        ]
+      }
+    }
+  ],
+  "reference_sets": [
+    {
+      "path": "panels/a_bottlenecks/references/records.json",
+      "count": 5,
+      "panel": "a"
+    },
+    {
+      "path": "panels/b_core_method/references/records.json",
+      "count": 6,
+      "panel": "b"
+    },
+    {
+      "path": "panels/c_capability_comparison/references/records.json",
+      "count": 7,
+      "panel": "c"
+    },
+    {
+      "path": "panels/d_experimental_evidence/references/records.json",
+      "count": 8,
+      "panel": "d"
+    },
+    {
+      "path": "references/records.json",
+      "count": 3,
+      "panel": "abcd"
+    }
+  ],
+  "historical_editable_source_counts_by_reference": {
+    "PPTX": 24,
+    "SVG": 5
+  },
+  "historical_unique_editable_sources": 12,
+  "historical_prototypes": {
+    "p": "figure1-teaser_figure/pear-pptx-teaser-v5/PEAR_RURL_Real_Robots_Figure1_Teaser_v5.pptx",
+    "d": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v5.pptx"
+  },
+  "notes": "Paths to prototypes are project-relative. All template and preview paths are local to this entry. See the linked records.json for original source paths and hashes.",
+  "edit_test": {
+    "template": "ABCD_02_fillable",
+    "saved_copy_in_powerpoint": true,
+    "checked_after_save": [
+      "b_core_name",
+      "c_state_0_0",
+      "c_cell_0_0"
+    ]
+  },
+  "unique_sources_by_format": {
+    "PPTX": 8,
+    "SVG": 4
+  },
+  "historical_unique_sources": [
+    {
+      "path": "figure1-teaser_figure/dpara-panel-d-v6/panel_d.svg",
+      "sha256": "e4ebdd3fcb1a13cadb1820d07a25ae5663a382695cb2de1fb738048ba822ac6d"
+    },
+    {
+      "path": "figure1-teaser_figure/dpara-paper-led-teaser-v1/teaser_figure.svg",
+      "sha256": "d74a6e18bceefc6e9f27a81e6437d1389e015f9f01d22ba570c8465b8c5b6edb"
+    },
+    {
+      "path": "figure1-teaser_figure/dpara-paper-led-teaser-v2/panels/panel_c.svg",
+      "sha256": "8244acf3b65a3d7d4696cedf10a1b19ff377611956746e05927cb62dedfb58a7"
+    },
+    {
+      "path": "figure1-teaser_figure/dpara-paper-led-teaser-v2/panels/panel_d.svg",
+      "sha256": "5e789e0cf754a784b8c671222722487b62ddd0ee85e19627506d299b33a4a2b2"
+    },
+    {
+      "path": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v5.pptx",
+      "sha256": "9ee469563d51194800fe7871716bb9f97c30c2eaad422032ee97435efd455e78"
+    },
+    {
+      "path": "figure1-teaser_figure/five-papers-20261209-v1/ai4tech/MiM_StocR_IJCAI25_AI4Tech_Figure1_Teaser_v1.pptx",
+      "sha256": "1f2897328066587757db7b71a16d08536166a8b3ed46f9e484b8e3ff8a05be6b"
+    },
+    {
+      "path": "figure1-teaser_figure/five-papers-20261209-v1/ancient/Ancient_Language_Role_Interaction_Figure1_Teaser_v1.pptx",
+      "sha256": "d80bb6360a120d2f3fcf4bb256d96ba18272579af018ad21fdc5b9c9c7aa5958"
+    },
+    {
+      "path": "figure1-teaser_figure/five-papers-20261209-v1/mvi/SCAR_Beyond_Single_View_Indexing_Figure1_Teaser_v1.pptx",
+      "sha256": "5ffa85552f850d6c3a003b0246be6dc68c2bca662917be65b2250c9c9c8e7e44"
+    },
+    {
+      "path": "figure1-teaser_figure/five-papers-20261209-v1/rag/Competitive_RAG_Fixed_Passage_Pools_Figure1_Teaser_v1.pptx",
+      "sha256": "5ff89e4bc0b88576c39ac3363d0ec7336ce50466601e14c83efe5b693f1c5cfc"
+    },
+    {
+      "path": "figure1-teaser_figure/five-papers-20261209-v1/steps/STEPS_MATA_Temporal_Stock_Prediction_Figure1_Teaser_v1.pptx",
+      "sha256": "d679d66d97fce5891bffd281ef5197cf91ab5792636d76c72d44d3241c22b4ef"
+    },
+    {
+      "path": "figure1-teaser_figure/pear-2611-18562v2-workflow-20261214/final/v2/PEAR_RURL_2611_18562v2_Figure1_Teaser_v2.pptx",
+      "sha256": "dc9c515210495139d6475a64a3aed6daae2622fc1da265bc5eb59fac93142cdd"
+    },
+    {
+      "path": "figure1-teaser_figure/pear-pptx-teaser-v5/PEAR_RURL_Real_Robots_Figure1_Teaser_v5.pptx",
+      "sha256": "f572a0d944f482ec6c9b958edd142d2a339002decd6d0a9890ff81f43bda9bd4"
+    }
+  ]
+}

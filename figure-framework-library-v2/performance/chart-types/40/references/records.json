@@ -1,0 +1,45 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"reliability diagram\" accuracy confidence site:aclanthology.org filetype:pdf",
+      "\"Figure 1: Reliability diagram\" calibration site:proceedings.mlr.press filetype:pdf",
+      "\"figure 1\" \"reliability diagram\" confidence bins site:openaccess.thecvf.com/papers OR site:openaccess.thecvf.com/content/ICCV2025/papers OR site:openaccess.thecvf.com/content/CVPR2025/papers filetype:pdf"
+    ],
+    "notes": "CVPR 2024 首页左侧确有置信度与正例频率曲线。ICML 2023 首页为机制图，ACL 2026 Figure 1 位于第 2 页。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Towards Calibrated Multi-label Deep Neural Networks",
+        "venue": "CVPR",
+        "year": 2024,
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Cheng_Towards_Calibrated_Multi-label_Deep_Neural_Networks_CVPR_2024_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2024/papers/Cheng_Towards_Calibrated_Multi-label_Deep_Neural_Networks_CVPR_2024_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1 (left)",
+        "image": "teaser/40_2024_Calibrated_F1L.png",
+        "analysis": "teaser/40_2024_Calibrated_F1L.md"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"reliability diagrams\" bins site:proceedings.mlr.press filetype:pdf",
+      "\"Figure 1: Calibration curves\" calibration accuracy LLM site:aclanthology.org filetype:pdf"
+    ],
+    "notes": "EMNLP 2024 正文 Figure 6 用分箱柱形和颜色密度编码，与首页曲线形成补充。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Calibrating the Confidence of Large Language Models by Eliciting Fidelity",
+        "venue": "EMNLP",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.emnlp-main.173/",
+        "pdf": "https://aclanthology.org/2024.emnlp-main.173.pdf",
+        "page": 8,
+        "figure": "Figure 6 (leftmost)",
+        "image": "experiments/40_2024_Fidelity_F6.png",
+        "analysis": "experiments/40_2024_Fidelity_F6.md"
+      }
+    ]
+  }
+}

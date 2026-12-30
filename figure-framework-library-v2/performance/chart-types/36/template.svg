@@ -1,0 +1,40 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="slo_attainment" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>SLO attainment curve</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 36. Illustrative data only. Original physical size 207 × 92 pt. 服务目标达标率曲线。横轴为到达负载，纵轴为满足既定时延门槛的请求数占全部请求数的比例。画水平线标明达标率要求。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-36-003">Latency ≤ 100 ms (%) ↑</text>
+<line x1="178" x2="190" y1="7.333333" y2="7.333333" stroke="#526879" stroke-width="1.666667" stroke-dasharray="3.333333 1.333333" id="fig-36-004"/>
+<line x1="224.666667" x2="236.666667" y1="7.333333" y2="7.333333" stroke="#713E50" stroke-width="1.666667" id="fig-36-005"/>
+<text x="194" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-36-006">Ref.</text>
+<text x="240.666667" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-36-007">New</text>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-36-008"/>
+<text x="23.333333" y="95.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-009">0</text>
+<line x1="28.666667" x2="264.666667" y1="56.333333" y2="56.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-36-010"/>
+<text x="23.333333" y="59" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-011">50</text>
+<line x1="28.666667" x2="264.666667" y1="20" y2="20" stroke="#C4CFD6" stroke-width="0.666667" id="fig-36-012"/>
+<text x="23.333333" y="22.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-013">100</text>
+<line x1="28.666667" x2="28.666667" y1="20" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-36-014"/>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-36-015"/>
+<text x="28.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-016">0</text>
+<text x="87.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-017">30</text>
+<text x="146.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-018">60</text>
+<text x="205.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-019">90</text>
+<text x="264.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-36-020">120</text>
+<text x="146.666667" y="117.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="550" id="fig-36-021">Arrival rate (requests/s)</text>
+<line x1="28.666667" x2="264.666667" y1="27.266667" y2="27.266667" stroke="#2E4352" stroke-width="0.8" stroke-dasharray="2 2" id="fig-36-022"/>
+<text x="262.7" y="24.36" text-anchor="end" fill="#2E4352" font-size="7.5333333" font-weight="450" id="fig-36-023">90% target</text>
+<path d="M38.5,20.726667 L68,22.18 L107.333333,26.54 L146.666667,41.8 L186,62.146667 L225.333333,78.86 L264.666667,86.853333" stroke="#526879" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-dasharray="3.333333 2" id="fig-36-024"/>
+<circle cx="38.5" cy="20.726667" r="2.4" fill="#526879" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-025"/>
+<circle cx="68" cy="22.18" r="2.4" fill="#526879" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-026"/>
+<circle cx="107.333333" cy="26.54" r="2.4" fill="#526879" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-027"/>
+<circle cx="146.666667" cy="41.8" r="2.4" fill="#526879" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-028"/>
+<circle cx="186" cy="62.146667" r="2.4" fill="#526879" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-029"/>
+<circle cx="225.333333" cy="78.86" r="2.4" fill="#526879" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-030"/>
+<circle cx="264.666667" cy="86.853333" r="2.4" fill="#526879" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-031"/>
+<path d="M38.5,20 L68,20 L107.333333,21.453333 L146.666667,22.18 L186,29.446667 L225.333333,42.526667 L264.666667,62.146667" stroke="#713E50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-36-032"/>
+<circle cx="38.5" cy="20" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-033"/>
+<circle cx="68" cy="20" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-034"/>
+<circle cx="107.333333" cy="21.453333" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-035"/>
+<circle cx="146.666667" cy="22.18" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-036"/>
+<circle cx="186" cy="29.446667" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-037"/>
+<circle cx="225.333333" cy="42.526667" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-038"/>
+<circle cx="264.666667" cy="62.146667" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-36-039"/>
+</svg>

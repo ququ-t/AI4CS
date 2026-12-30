@@ -1,0 +1,26 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="timeline" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Gantt / trace timeline</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 46. Illustrative data only. Original physical size 207 × 92 pt. 并行时间线。横轴为同一时钟，行是计算流或资源，区间由真实起止时间确定。重叠表示并行，空段表示未记录活动。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-46-003">Resource lanes</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-46-004">Shading = active</text>
+<line x1="50" x2="50" y1="17.333333" y2="93.333333" stroke="#8FA4B3" stroke-width="0.666667" id="fig-46-005"/>
+<line x1="50" x2="262" y1="93.333333" y2="93.333333" stroke="#8FA4B3" stroke-width="0.666667" id="fig-46-006"/>
+<text x="50" y="104" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-46-007">0</text>
+<text x="103" y="104" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-46-008">3</text>
+<text x="156" y="104" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-46-009">6</text>
+<text x="209" y="104" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-46-010">9</text>
+<text x="262" y="104" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-46-011">12</text>
+<text x="156" y="118" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="550" id="fig-46-012">Time (ms)</text>
+<text x="42" y="32.666667" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-46-013">CPU</text>
+<rect x="50" y="22.666667" width="212" height="14" fill="#EFE2CE" rx="0" opacity="1" id="fig-46-014"/>
+<rect x="50" y="22.666667" width="35.333333" height="14" fill="#526879" rx="1.2" opacity="1" id="fig-46-015"/>
+<rect x="120.666667" y="22.666667" width="35.333333" height="14" fill="#526879" rx="1.2" opacity="1" id="fig-46-016"/>
+<rect x="191.333333" y="22.666667" width="35.333333" height="14" fill="#526879" rx="1.2" opacity="1" id="fig-46-017"/>
+<text x="42" y="56.666667" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-46-018">GPU</text>
+<rect x="50" y="46.666667" width="212" height="14" fill="#EFE2CE" rx="0" opacity="1" id="fig-46-019"/>
+<rect x="85.333333" y="46.666667" width="70.666667" height="14" fill="#713E50" rx="1.2" opacity="1" id="fig-46-020"/>
+<rect x="159.533333" y="46.666667" width="67.133333" height="14" fill="#713E50" rx="1.2" opacity="1" id="fig-46-021"/>
+<text x="42" y="80.666667" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-46-022">I/O</text>
+<rect x="50" y="70.666667" width="212" height="14" fill="#EFE2CE" rx="0" opacity="1" id="fig-46-023"/>
+<rect x="138.333333" y="70.666667" width="35.333333" height="14" fill="#B59467" rx="1.2" opacity="1" id="fig-46-024"/>
+<rect x="209" y="70.666667" width="53" height="14" fill="#B59467" rx="1.2" opacity="1" id="fig-46-025"/>
+</svg>

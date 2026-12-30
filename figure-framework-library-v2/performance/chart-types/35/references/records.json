@@ -1,0 +1,68 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"strong scaling\" 2025 GPU ideal speedup filetype:pdf",
+      "site:usenix.org/system/files \"strong scaling\" speedup after:2024-01-01",
+      "site:proceedings.mlsys.org \"strong scaling\" \"ideal\" after:2024-01-01",
+      "site:sc24.conference-program.com \"strong scaling\" \"ideal\" speedup GPU pdf",
+      "\"strong scaling\" \"ideal speedup\" 2025 after:2024-01-01 site:arxiv.org pdf SC25",
+      "\"strong scaling\" \"speedup\" \"ideal\" parallel after:2024-01-01 GPU site:vldb.org/pvldb/",
+      "\"strong scaling\" \"ideal\" \"speedup\" GPU site:proceedings.mlr.press after:2024-01-01",
+      "\"strong scaling\" \"ideal\" \"speedup\" site:arxiv.org GPU after:2024-01-01 \"SC24\" or \"SC25\"",
+      "\"strong scaling\" \"ideal\" \"speedup\" site:dl.acm.org \"ICS\" GPU 2025 overhead",
+      "\"strong scaling\" \"ideal\" \"speedup\" 2025 GPU site:cs.umd.edu/pubs OR site:cs.umd.edu/~bhatele",
+      "\"strong scaling\" \"Ideal\" speedup GPU parallel speedup \"2025\" filetype:pdf",
+      "\"strong scaling\" \"Linear Speedup\" 2024 GPU \"Figure\" filetype:pdf",
+      "\"strong scaling\" \"Speedup\" \"ideal\" OR \"theoretical\" 2024 site:gmd.copernicus.org GPU"
+    ],
+    "notes": "检索 GPU strong scaling、ideal speedup 和固定工作量。首页结果含早年文章、海报及未确认发表的科学计算预印本，未纳入。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "site:openreview.net \"strong scaling\" \"ideal\" speedup ICML 2025 OR ICLR 2025",
+      "site:usenix.org/system/files \"strong scaling\" speedup after:2024-01-01",
+      "site:proceedings.mlsys.org \"strong scaling\" \"ideal\" after:2024-01-01",
+      "site:sc24.conference-program.com \"strong scaling\" \"ideal\" speedup GPU pdf",
+      "\"strong scaling\" \"ideal speedup\" 2025 after:2024-01-01 site:arxiv.org pdf SC25",
+      "\"strong scaling\" \"speedup\" \"ideal\" parallel after:2024-01-01 GPU site:vldb.org/pvldb/",
+      "\"strong scaling\" \"ideal\" \"speedup\" GPU site:proceedings.mlr.press after:2024-01-01",
+      "\"strong scaling\" \"ideal\" \"speedup\" site:arxiv.org GPU after:2024-01-01 \"SC24\" or \"SC25\"",
+      "\"strong scaling\" \"ideal\" \"speedup\" site:dl.acm.org \"ICS\" GPU 2025 overhead",
+      "\"strong scaling\" \"ideal\" \"speedup\" 2025 GPU site:cs.umd.edu/pubs OR site:cs.umd.edu/~bhatele",
+      "\"strong scaling\" \"Ideal\" speedup GPU parallel speedup \"2025\" filetype:pdf",
+      "\"strong scaling\" \"Linear Speedup\" 2024 GPU \"Figure\" filetype:pdf",
+      "\"strong scaling\" \"Speedup\" \"ideal\" OR \"theoretical\" 2024 site:gmd.copernicus.org GPU"
+    ],
+    "notes": "扩展至系统性能研究，收录 Procedia Computer Science 267（第三届 EuroHPC User Day 同行评审论文）Figure 1 的固定规模、实测和理想加速线。HypeReca 左图实验虽固定总批量，但纵轴为实测吞吐且无理想线，只列相近。",
+    "items": [
+      {
+        "match": "related",
+        "title": "HypeReca: Distributed Heterogeneous In-Memory Embedding Database for Training Recommender Models",
+        "venue": "USENIX ATC",
+        "year": 2025,
+        "url": "https://www.usenix.org/conference/atc25/presentation/he-jiaao",
+        "pdf": "https://www.usenix.org/system/files/atc25-he-jiaao.pdf",
+        "page": 11,
+        "figure": "Figure 12",
+        "image": "experiments/2025_USENIXATC_HypeReca_F12.png",
+        "analysis": "experiments/2025_USENIXATC_HypeReca_F12.md"
+      },
+      {
+        "match": "strict",
+        "title": "Towards Exascale Computing for Astrophysical Simulation Leveraging the Leonardo EuroHPC System",
+        "venue": "Procedia Computer Science",
+        "year": 2025,
+        "url": "https://doi.org/10.1016/j.procs.2025.08.238",
+        "pdf": "https://www.space-coe.eu/files/1-s2.0-S1877050925025803-main.pdf",
+        "page": 4,
+        "figure": "Figure 1",
+        "image": "experiments/2025_ProcediaComputerScience_Leonardo_F1.png",
+        "analysis": "experiments/2025_ProcediaComputerScience_Leonardo_F1.md",
+        "recommended": true,
+        "recommendation_reason": "看左图。固定总工作量，横向按倍增的节点数排布，纵向为相对单节点的加速比。实测点与理想虚线的间隔显示扩展损失。",
+        "recommended_view": "experiments/2025_ProcediaComputerScience_Leonardo_F1.png"
+      }
+    ]
+  }
+}

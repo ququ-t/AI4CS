@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="performance_profile" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Performance profile</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 12. Illustrative data only. Original physical size 207 × 92 pt. 性能剖面图。按任务用正耗时除以该任务最快的正耗时。横轴为容许倍数，纵轴是比值不超过它的任务比例。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-12-003">Tasks covered (%) ↑</text>
+<line x1="178" x2="190" y1="7.333333" y2="7.333333" stroke="#526879" stroke-width="1.666667" stroke-dasharray="3.333333 1.333333" id="fig-12-004"/>
+<line x1="224.666667" x2="236.666667" y1="7.333333" y2="7.333333" stroke="#713E50" stroke-width="1.666667" id="fig-12-005"/>
+<text x="194" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-12-006">Ref.</text>
+<text x="240.666667" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-12-007">New</text>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-12-008"/>
+<text x="23.333333" y="95.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-12-009">0</text>
+<line x1="28.666667" x2="264.666667" y1="56.333333" y2="56.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-12-010"/>
+<text x="23.333333" y="59" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-12-011">50</text>
+<line x1="28.666667" x2="264.666667" y1="20" y2="20" stroke="#C4CFD6" stroke-width="0.666667" id="fig-12-012"/>
+<text x="23.333333" y="22.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-12-013">100</text>
+<line x1="28.666667" x2="28.666667" y1="20" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-12-014"/>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-12-015"/>
+<text x="28.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-12-016">1</text>
+<text x="107.333333" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-12-017">1.5</text>
+<text x="186" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-12-018">2</text>
+<text x="264.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-12-019">2.5</text>
+<text x="146.666667" y="117.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="550" id="fig-12-020">Time / best time on each task (×)</text>
+<path d="M28.666667,70.866667 L36.533333,70.866667 L36.533333,63.6 L60.133333,63.6 L60.133333,56.333333 L90.026667,56.333333 L90.026667,49.066667 L112.053333,49.066667 L112.053333,41.8 L138.8,41.8 L138.8,34.533333 L186,34.533333 L186,27.266667 L217.466667,27.266667 L217.466667,20 L264.666667,20 L264.666667,20" stroke="#526879" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-dasharray="3.333333 1.333333" id="fig-12-021"/>
+<path d="M28.666667,41.8 L44.4,41.8 L44.4,34.533333 L56.986667,34.533333 L56.986667,27.266667 L80.586667,27.266667 L80.586667,20 L264.666667,20 L264.666667,20" stroke="#713E50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-12-022"/>
+</svg>

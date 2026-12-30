@@ -1,0 +1,34 @@
+{
+  "paper_title": "Breaking the Encoder Barrier for Seamless Video-Language Understanding",
+  "official_main_conference_verified": true,
+  "official_html_cache": "ELVA-official.html",
+  "source_first_page_visually_reviewed": true,
+  "independent_category_review": "C accepted; supplementary scheme comparison; FLOPs evidence applies to computational overhead only",
+  "final_png_visually_reviewed": true,
+  "cropped_pdf_render_visually_reviewed": true,
+  "pixel_dimensions": [
+    1284,
+    1323
+  ],
+  "dpi": [
+    399.9992,
+    399.9992
+  ],
+  "crop_coordinates": {
+    "unit": "PDF point (72 points/inch)",
+    "origin": "top-left",
+    "bbox": [
+      317,
+      213,
+      548,
+      451
+    ]
+  },
+  "pdf_page_count": 1,
+  "native_pdf_contents_unchanged": true,
+  "sha256": {
+    "2025_ICCV_ELVA_fig1.png": "0734f31e104c05ad06386a80da4797b748d1e4ffd07a049c0451f7984141e9fe",
+    "2025_ICCV_ELVA_fig1.pdf": "e91913e67e9aa43cbc22bd3ac711c24bbcb3a1c069a7f26ba1df24bd9cd1dce2"
+  },
+  "visual_result": "通过：结构、三项限制、柱图及图例/坐标轴/84.8%标注完整；无caption、标题、正文；未重绘或修改图内文字颜色。"
+}

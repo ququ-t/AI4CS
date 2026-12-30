@@ -1,0 +1,1 @@
+Table 1: Performance (Exact Match Accuracy (c.f. §5)) of pre-trained SOTA Text-to-SQL models on Spider and the proposed BookSQL dataset. As can be observed existing models have very poor performance on Book- SQL indicative of poor domain generalization.

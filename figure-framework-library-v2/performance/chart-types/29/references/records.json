@@ -1,0 +1,46 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"95% confidence intervals\" dot plots language models LLM performance horizontal site:aclanthology.org filetype:pdf",
+      "\"95% confidence intervals\" \"dots represent\" accuracies site:proceedings.mlr.press filetype:pdf"
+    ],
+    "notes": "EMNLP 2024 首页 Figure 1 同时保留两种估计及明确定义的区间，采用竖向点区间形式。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Precise Model Benchmarking with Only a Few Observations",
+        "venue": "EMNLP",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.emnlp-main.536/",
+        "pdf": "https://aclanthology.org/2024.emnlp-main.536.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/29_2024_Benchmark_F1.png",
+        "analysis": "teaser/29_2024_Benchmark_F1.md"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:aclanthology.org \"horizontal lines\" \"95% confidence intervals\" dots model comparison filetype:pdf",
+      "site:aclanthology.org \"95% confidence intervals\" horizontal bars 2025 scores accuracy mean 2026 filetype:pdf",
+      "\"dots\" \"95% confidence intervals\" differences model performance site:aclanthology.org/2025.emnlp-main OR site:aclanthology.org/2025.acl-long filetype:pdf",
+      "\"points\" \"error bars represent 95%\" horizontal evaluation performance site:aclanthology.org/2026.acl-long OR site:aclanthology.org/2024.emnlp-main filetype:pdf"
+    ],
+    "notes": "COLING 2025 正文的 ΔLL 估计有点、区间和检验标记。其他候选以柱长编码中心量，未混入点区间图。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Not Every Metric is Equal: Cognitive Models for Predicting N400 and P600 Components During Reading Comprehension",
+        "venue": "COLING",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.coling-main.246/",
+        "pdf": "https://aclanthology.org/2025.coling-main.246.pdf",
+        "page": 4,
+        "figure": "Figure 1 (upper, N400)",
+        "image": "experiments/29_2025_Metrics_F1.png",
+        "analysis": "experiments/29_2025_Metrics_F1.md"
+      }
+    ]
+  }
+}

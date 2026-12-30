@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="A_01_two_cases" viewBox="0 0 120 187" width="120pt" height="187pt">
+  <rect id="canvas_background" width="120" height="187" fill="#FFFFFF"/>
+  <g id="panel_a">
+    <g id="a_group_header">
+      <text id="a_index" x="5" y="14.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(a)</text>
+      <text id="a_title" x="21" y="14.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Bottlenecks</text>
+    </g>
+    <g id="a_group_case_A">
+      <text id="a_case_A_route" x="5" y="34.9584" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.6" font-weight="700" text-anchor="start">Scenario A</text>
+      <rect x="5" y="44" width="28" height="21" rx="2.1" id="a_case_A_node_0" fill="#F1F5F7" stroke="#CCDAE0" stroke-width="0.5" stroke-linejoin="round"/>
+      <text id="a_case_A_role_0" x="19" y="57.1144" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.6" font-weight="400" text-anchor="middle">Input</text>
+      <path d="M34 54.5 L44.5 54.5" id="a_case_A_flow_0" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M42.26213 55.72252 L44.5 54.5 L42.26213 53.27748" id="a_case_A_flow_0_tip" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <rect x="46" y="44" width="27" height="21" rx="2.1" id="a_case_A_node_1" fill="#FFF0E7" stroke="#CE774C" stroke-width="0.85" stroke-linejoin="round"/>
+      <text id="a_case_A_role_1" x="59.5" y="57.1144" fill="#964321" font-family="Arial, Liberation Sans, sans-serif" font-size="7.6" font-weight="700" text-anchor="middle">Step</text>
+      <path d="M74 54.5 L84.5 54.5" id="a_case_A_flow_1" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M82.26213 55.72252 L84.5 54.5 L82.26213 53.27748" id="a_case_A_flow_1_tip" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <rect x="86" y="44" width="29" height="21" rx="2.1" id="a_case_A_node_2" fill="#F1F5F7" stroke="#CCDAE0" stroke-width="0.5" stroke-linejoin="round"/>
+      <text id="a_case_A_role_2" x="100.5" y="57.1144" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.6" font-weight="400" text-anchor="middle">Result</text>
+      <path d="M59.5 65 L59.5 76" id="a_case_A_locator" fill="none" stroke="#BD6B43" stroke-width="0.72" stroke-linejoin="round"/>
+      <text id="a_case_A_phrase" x="60" y="86.596" fill="#964321" font-family="Arial, Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">[Bottleneck A]</text>
+    </g>
+    <g id="a_group_case_B">
+      <text id="a_case_B_route" x="5" y="114.9584" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.6" font-weight="700" text-anchor="start">Scenario B</text>
+      <rect x="5" y="124" width="28" height="21" rx="2.1" id="a_case_B_node_0" fill="#F1F5F7" stroke="#CCDAE0" stroke-width="0.5" stroke-linejoin="round"/>
+      <text id="a_case_B_role_0" x="19" y="137.1144" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.6" font-weight="400" text-anchor="middle">Input</text>
+      <path d="M34 134.5 L44.5 134.5" id="a_case_B_flow_0" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M42.26213 135.72252 L44.5 134.5 L42.26213 133.27748" id="a_case_B_flow_0_tip" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <rect x="46" y="124" width="27" height="21" rx="2.1" id="a_case_B_node_1" fill="#F1F5F7" stroke="#CCDAE0" stroke-width="0.5" stroke-linejoin="round"/>
+      <text id="a_case_B_role_1" x="59.5" y="137.1144" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.6" font-weight="400" text-anchor="middle">Step</text>
+      <path d="M74 134.5 L84.5 134.5" id="a_case_B_flow_1" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <path d="M82.26213 135.72252 L84.5 134.5 L82.26213 133.27748" id="a_case_B_flow_1_tip" fill="none" stroke="#445E70" stroke-width="0.8" stroke-linejoin="round"/>
+      <rect x="86" y="124" width="29" height="21" rx="2.1" id="a_case_B_node_2" fill="#FFF0E7" stroke="#CE774C" stroke-width="0.85" stroke-linejoin="round"/>
+      <text id="a_case_B_role_2" x="100.5" y="137.1144" fill="#964321" font-family="Arial, Liberation Sans, sans-serif" font-size="7.6" font-weight="700" text-anchor="middle">Result</text>
+      <path d="M100.5 145 L100.5 152 L60 152 L60 156" id="a_case_B_locator" fill="none" stroke="#BD6B43" stroke-width="0.72" stroke-linejoin="round"/>
+      <text id="a_case_B_phrase" x="60" y="166.596" fill="#964321" font-family="Arial, Liberation Sans, sans-serif" font-size="9" font-weight="700" text-anchor="middle">[Bottleneck B]</text>
+    </g>
+    <path d="M5 98 L115 98" id="a_case_divider" fill="none" stroke="#CBD9DF" stroke-width="0.6" stroke-linejoin="round"/>
+  </g>
+</svg>

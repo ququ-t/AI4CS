@@ -1,0 +1,1 @@
+Figure 2: Breakdown of absolute improvement (%) made by AMORLIP over CLIP model on all 38 DataComp Tasks [23] under large scale setting.

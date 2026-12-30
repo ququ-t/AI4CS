@@ -1,0 +1,1 @@
+Figure 2. The left panels illustrate the numerical distributions of activations and weights for the layer with index 3. On the right, the top and bottom panels show how removing the largest and smallest 0.1% and 0.5% of outliers signiﬁcantly reduces the kurtosis of the numerical distributions. A lower kurtosis corresponds to a ﬂatter distribution, which facilitates quantization.

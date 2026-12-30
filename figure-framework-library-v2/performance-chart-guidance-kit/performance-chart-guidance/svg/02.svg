@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="ranked_dot" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Cleveland dot plot</title><desc>Example 02. Illustrative data only. Original physical size 207 × 92 pt. 克利夫兰点图。纵向列方法，横向位置表示分数。可按实测值排序，长方法名放在左侧。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-02-003">Accuracy (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-02-004">Ranked by score</text>
+<line x1="50.666667" x2="50.666667" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-02-005"/>
+<text x="50.666667" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-02-006">70</text>
+<line x1="92.266667" x2="92.266667" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-02-007"/>
+<text x="92.266667" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-02-008">75</text>
+<line x1="133.866667" x2="133.866667" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-02-009"/>
+<text x="133.866667" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-02-010">80</text>
+<line x1="175.466667" x2="175.466667" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-02-011"/>
+<text x="175.466667" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-02-012">85</text>
+<line x1="217.066667" x2="217.066667" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-02-013"/>
+<text x="217.066667" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-02-014">90</text>
+<line x1="258.666667" x2="258.666667" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-02-015"/>
+<text x="258.666667" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-02-016">95</text>
+<text x="42.666667" y="29.466667" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-02-017">New</text>
+<text x="42.666667" y="45.733333" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-02-018">Ref. 1</text>
+<text x="42.666667" y="62" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-02-019">Ref. 2</text>
+<text x="42.666667" y="78.266667" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-02-020">Ref. 3</text>
+<text x="42.666667" y="94.533333" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-02-021">Ref. 4</text>
+<line x1="50.666667" x2="258.666667" y1="26.8" y2="26.8" stroke="#F1F5F6" stroke-width="0.666667" id="fig-02-022"/>
+<circle cx="242.026667" cy="26.8" r="3.666667" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-02-023"/>
+<text x="250.026667" y="29.466667" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="540" id="fig-02-024">93</text>
+<line x1="50.666667" x2="258.666667" y1="43.066667" y2="43.066667" stroke="#F1F5F6" stroke-width="0.666667" id="fig-02-025"/>
+<circle cx="225.386667" cy="43.066667" r="3.666667" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-02-026"/>
+<text x="233.386667" y="45.733333" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="540" id="fig-02-027">91</text>
+<line x1="50.666667" x2="258.666667" y1="59.333333" y2="59.333333" stroke="#F1F5F6" stroke-width="0.666667" id="fig-02-028"/>
+<circle cx="158.826667" cy="59.333333" r="3.666667" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-02-029"/>
+<text x="166.826667" y="62" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="540" id="fig-02-030">83</text>
+<line x1="50.666667" x2="258.666667" y1="75.6" y2="75.6" stroke="#F1F5F6" stroke-width="0.666667" id="fig-02-031"/>
+<circle cx="133.866667" cy="75.6" r="3.666667" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-02-032"/>
+<text x="141.866667" y="78.266667" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="540" id="fig-02-033">80</text>
+<line x1="50.666667" x2="258.666667" y1="91.866667" y2="91.866667" stroke="#F1F5F6" stroke-width="0.666667" id="fig-02-034"/>
+<circle cx="92.266667" cy="91.866667" r="3.666667" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-02-035"/>
+<text x="100.266667" y="94.533333" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="540" id="fig-02-036">75</text>
+</svg>

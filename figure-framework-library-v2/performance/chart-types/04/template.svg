@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="bullet" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Bullet graph</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 04. Illustrative data only. Original physical size 207 × 92 pt. 子弹图。条长表示当前值，短竖线表示同条件基线或目标。只在有依据时增加等级背景带。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-04-003">Score (%) ↑</text>
+<rect x="174.666667" y="4.666667" width="12.666667" height="5.333333" fill="#713E50" rx="0" opacity="1" id="fig-04-004"/>
+<text x="191.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.1333333" font-weight="450" id="fig-04-005">New</text>
+<line x1="226" x2="226" y1="2" y2="12.666667" stroke="#3B1022" stroke-width="2" id="fig-04-006"/>
+<text x="231.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.1333333" font-weight="450" id="fig-04-007">Ref.</text>
+<line x1="49.333333" x2="49.333333" y1="18.666667" y2="100" stroke="#8FA4B3" stroke-width="0.9" id="fig-04-008"/>
+<text x="49.333333" y="112" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-04-009">0</text>
+<line x1="100.833333" x2="100.833333" y1="18.666667" y2="100" stroke="#C4CFD6" stroke-width="0.666667" id="fig-04-010"/>
+<text x="100.833333" y="112" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-04-011">25</text>
+<line x1="152.333333" x2="152.333333" y1="18.666667" y2="100" stroke="#C4CFD6" stroke-width="0.666667" id="fig-04-012"/>
+<text x="152.333333" y="112" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-04-013">50</text>
+<line x1="203.833333" x2="203.833333" y1="18.666667" y2="100" stroke="#C4CFD6" stroke-width="0.666667" id="fig-04-014"/>
+<text x="203.833333" y="112" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-04-015">75</text>
+<line x1="255.333333" x2="255.333333" y1="18.666667" y2="100" stroke="#C4CFD6" stroke-width="0.666667" id="fig-04-016"/>
+<text x="255.333333" y="112" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-04-017">100</text>
+<text x="41.333333" y="31.5" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-04-018">Set 1</text>
+<text x="41.333333" y="51.833333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-04-019">Set 2</text>
+<text x="41.333333" y="72.166667" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-04-020">Set 3</text>
+<text x="41.333333" y="92.5" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-04-021">Set 4</text>
+<rect x="49.333333" y="24.833333" width="131.84" height="8" fill="#713E50" rx="0" opacity="1" id="fig-04-022"/>
+<line x1="135.853333" x2="135.853333" y1="22.166667" y2="35.5" stroke="#3B1022" stroke-width="2.2" id="fig-04-023"/>
+<rect x="49.333333" y="45.166667" width="160.68" height="8" fill="#713E50" rx="0" opacity="1" id="fig-04-024"/>
+<line x1="158.513333" x2="158.513333" y1="42.5" y2="55.833333" stroke="#3B1022" stroke-width="2.2" id="fig-04-025"/>
+<rect x="49.333333" y="65.5" width="121.54" height="8" fill="#713E50" rx="0" opacity="1" id="fig-04-026"/>
+<line x1="185.293333" x2="185.293333" y1="62.833333" y2="76.166667" stroke="#3B1022" stroke-width="2.2" id="fig-04-027"/>
+<rect x="49.333333" y="85.833333" width="170.98" height="8" fill="#713E50" rx="0" opacity="1" id="fig-04-028"/>
+<line x1="197.653333" x2="197.653333" y1="83.166667" y2="96.5" stroke="#3B1022" stroke-width="2.2" id="fig-04-029"/>
+</svg>

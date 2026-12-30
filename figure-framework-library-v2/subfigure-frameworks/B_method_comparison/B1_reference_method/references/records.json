@@ -1,0 +1,143 @@
+[
+  {
+    "paper_title": "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+    "conference": "ICCV",
+    "year": 2025,
+    "official_evidence_url": "https://openaccess.thecvf.com/content/ICCV2025/html/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.pdf",
+    "local_source_pdf": null,
+    "ref_id": "B1-01",
+    "partition": "B1",
+    "source_key": "RSD",
+    "pdf_page": 1,
+    "figure": "Figure 1 upper method pair",
+    "region_key": "RSD_fig1_methods",
+    "crop_bbox_pt": [
+      316,
+      211,
+      556,
+      287
+    ],
+    "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+    "png_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_01_RSD_fig1_methods.png",
+    "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_01_RSD_fig1_methods.pdf",
+    "source_origin": "existing_teaser",
+    "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+    "scheme": "方案一：双主体协作与约束",
+    "scope": "full_partition",
+    "original_semantics": "左侧OFA参照保留教师/学生、重复投影接口及约束；右侧RSD保留对应主体而更换接口。",
+    "borrowed_organization": "B1目标为左侧路线；保留右侧作为角色对应上下文，供B2配对使用。",
+    "limitations": "原图局部符号需在目标draft中重新定义；重复接口数量不能机械照搬。两方案不是串联执行。",
+    "status": "valid",
+    "visually_checked": true,
+    "dpi": 400,
+    "png_size": [
+      1334,
+      423
+    ],
+    "native_pdf_content_preserved": true,
+    "paired_role": {
+      "other_partition": "B2",
+      "same_region_key": "RSD_fig1_methods",
+      "other_ref_id": "B2-01"
+    },
+    "visual_review_note": "原始整页与最终裁图均已查看；两方案主体、输入、投影/AAD、约束和方案标签完整。",
+    "applicable_when": "参照方法包含两类协作主体及多个显式接口/约束时。",
+    "guide_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/guide.md",
+    "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。"
+  },
+  {
+    "paper_title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+    "conference": "CVPR",
+    "year": 2025,
+    "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.pdf",
+    "local_source_pdf": null,
+    "ref_id": "B1-02",
+    "partition": "B1",
+    "source_key": "SketchyNet",
+    "pdf_page": 1,
+    "figure": "Figure 1 right method pair",
+    "region_key": "SketchyNet_fig1_methods",
+    "crop_bbox_pt": [
+      452,
+      229,
+      555,
+      335
+    ],
+    "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+    "png_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_02_SketchyNet_fig1_methods.png",
+    "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_02_SketchyNet_fig1_methods.pdf",
+    "source_origin": "existing_teaser",
+    "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+    "scheme": "方案二：输入—关键处理—输出链",
+    "scope": "full_partition",
+    "original_semantics": "上排参照使用高分辨率素描进入大模型完成检索，下排方法从矢量素描经画布选择和低分辨率表示进入小模型。",
+    "borrowed_organization": "B1取上排输入—处理—检索输出链；下排保留作为B2的对应上下文。",
+    "limitations": "输入表示和分辨率并不完全相同；不得写成全部输入条件保持不变。保留模型和末端Retrieval标签。",
+    "status": "valid",
+    "visually_checked": true,
+    "dpi": 400,
+    "png_size": [
+      573,
+      590
+    ],
+    "native_pdf_content_preserved": true,
+    "paired_role": {
+      "other_partition": "B2",
+      "same_region_key": "SketchyNet_fig1_methods",
+      "other_ref_id": "B2-02"
+    },
+    "visual_review_note": "原始整页与最终裁图均已查看；下缘已扩展到335 pt，完整保留Canvas-size selector及两路线出口。",
+    "applicable_when": "参照可用输入—处理—任务出口的短链解释时。",
+    "guide_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/guide.md",
+    "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。"
+  },
+  {
+    "paper_title": "MambaOut: Do We Really Need Mamba for Vision?",
+    "conference": "CVPR",
+    "year": 2025,
+    "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.html",
+    "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.pdf",
+    "local_source_pdf": null,
+    "ref_id": "B1-03",
+    "partition": "B1",
+    "source_key": "MambaOut",
+    "pdf_page": 1,
+    "figure": "Figure 1(a)",
+    "region_key": "MambaOut_fig1_methods",
+    "crop_bbox_pt": [
+      57,
+      227,
+      318,
+      432
+    ],
+    "crop_coordinate_system": "PDF point, original full-page top-left, 72 pt/in",
+    "png_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_03_MambaOut_fig1_methods.png",
+    "cropped_pdf_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/references/B1_03_MambaOut_fig1_methods.pdf",
+    "source_origin": "existing_teaser",
+    "source_note": "Crop from original full PDF of existing teaser; original full-page bbox recorded",
+    "scheme": "方案三：分支—汇合与共享路径",
+    "scope": "full_partition",
+    "original_semantics": "右侧Mamba block在门控分支中包含SSM，左侧Gated CNN block保留可对应的分叉、卷积、激活和合流关系。",
+    "borrowed_organization": "B1目标为右侧参照；按入口、支路职责、合流与出口和B2建立对应。",
+    "limitations": "原图左右顺序是本文在左参照在右，与B主框默认顺序相反；仅借角色关系。图注说明省略Normalization和shortcut，不得认为这些结构不存在。",
+    "status": "valid",
+    "visually_checked": true,
+    "dpi": 400,
+    "png_size": [
+      1451,
+      1139
+    ],
+    "native_pdf_content_preserved": true,
+    "paired_role": {
+      "other_partition": "B2",
+      "same_region_key": "MambaOut_fig1_methods",
+      "other_ref_id": "B2-03"
+    },
+    "visual_review_note": "原始整页与最终裁图均已查看；两结构分叉、支路、合流、出口和名称完整。",
+    "applicable_when": "参照的分支、门控、汇合需与本文逐点对应时。",
+    "guide_path": "subfigure-frameworks/B_method_comparison/B1_reference_method/guide.md",
+    "official_evidence_note": "会议与年份沿用根 manifest 已核实的正式主会来源；本轮对原始 PDF 图页和裁图另行视觉检查。"
+  }
+]

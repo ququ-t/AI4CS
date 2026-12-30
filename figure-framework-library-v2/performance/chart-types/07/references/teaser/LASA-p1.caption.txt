@@ -1,0 +1,1 @@
+Figure 1: Heatmap of safety score for different meth- ods on Qwen2.5-7B-Instruct. When safety training is conducted on English (En), Chinese (Zh) and Korean (Ko) only, the safety score on Swahili (Sw) remains low (50%) across all baselines. In contrast, our LASA framework improves it to 87%.

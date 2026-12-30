@@ -1,0 +1,1 @@
+Figure 1: Comparison of the original and long-context models via ABF (Xiong et al., 2024) or PI (Chen et al., 2023) on common short-text benchmarks.

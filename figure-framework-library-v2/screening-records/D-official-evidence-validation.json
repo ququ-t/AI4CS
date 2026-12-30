@@ -1,0 +1,20 @@
+[
+  {
+    "id": "UniDD",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Qi_Towards_Universal_Dataset_Distillation_via_Task-Driven_Diffusion_CVPR_2025_paper.html",
+    "title_verified": true,
+    "bibtex": "@InProceedings{Qi_2025_CVPR,\n    author    = {Qi, Ding and Li, Jian and Gao, Junyao and Dou, Shuguang and Tai, Ying and Hu, Jianlong and Zhao, Bo and Wang, Yabiao and Wang, Chengjie and Zhao, Cairong},\n    title     = {Towards Universal Dataset Distillation via Task-Driven Diffusion},\n    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n    month     = {June},\n    year      = {2025},\n    pages     = {10557-10566}\n}"
+  },
+  {
+    "id": "LamRA",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Liu_LamRA_Large_Multimodal_Model_as_Your_Advanced_Retrieval_Assistant_CVPR_2025_paper.html",
+    "title_verified": true,
+    "bibtex": "@InProceedings{Liu_2025_CVPR,\n    author    = {Liu, Yikun and Zhang, Yajie and Cai, Jiayin and Jiang, Xiaolong and Hu, Yao and Yao, Jiangchao and Wang, Yanfeng and Xie, Weidi},\n    title     = {LamRA: Large Multimodal Model as Your Advanced Retrieval Assistant},\n    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n    month     = {June},\n    year      = {2025},\n    pages     = {4015-4025}\n}"
+  },
+  {
+    "id": "CUE",
+    "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Lin_Towards_Continual_Universal_Segmentation_CVPR_2025_paper.html",
+    "title_verified": true,
+    "bibtex": "@InProceedings{Lin_2025_CVPR,\n    author    = {Lin, Zihan and Wang, Zilei and Wang, Xu},\n    title     = {Towards Continual Universal Segmentation},\n    booktitle = {Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)},\n    month     = {June},\n    year      = {2025},\n    pages     = {29417-29427}\n}"
+  }
+]

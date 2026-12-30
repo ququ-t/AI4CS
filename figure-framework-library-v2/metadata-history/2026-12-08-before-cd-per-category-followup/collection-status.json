@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-08",
+  "status": "target_met_with_additional_C_material",
+  "target_total": 20,
+  "selected_total": 21,
+  "target_per_category": 5,
+  "actual_counts": {
+    "A_system_overview": 5,
+    "B_method_comparison": 5,
+    "C_problem_solution": 6,
+    "D_capability_expansion": 5
+  },
+  "shortfalls": {
+    "A_system_overview": 0,
+    "B_method_comparison": 0,
+    "C_problem_solution": 0,
+    "D_capability_expansion": 0
+  },
+  "unfinished": null,
+  "search_evidence": "初轮与本轮检索记录分别保存在screening-records；extra-*记录本轮候选及实际视觉核验阶段。正式清单只计通过官方归属、首页图组织与裁图检查的素材。",
+  "representative_exclusions": [
+    {
+      "paper": "OpenVLA",
+      "reason": "首页多机器人方法图内仅参数量/数据规模，缺少实验性能。"
+    },
+    {
+      "paper": "RDT-1B",
+      "reason": "复合Figure 1位于PDF第2页。"
+    },
+    {
+      "paper": "RoboMamba",
+      "reason": "正式PDF首页无图。"
+    },
+    {
+      "paper": "UniRestore",
+      "reason": "只有一个恢复输入输出，分类/分割主要以目的标签和指标出现，独立应用展开不足。"
+    },
+    {
+      "paper": "GIFNet",
+      "reason": "图内数字主要为计算量及验证任务数，不能充当各场景能力证据。"
+    },
+    {
+      "paper": "Fast3R",
+      "reason": "方法主体黑箱，内部组成与协作不足；已裁图保留reference-only，不计正式数量。"
+    }
+  ],
+  "source_cache": null,
+  "preservation_note": "已有18份PNG和裁切PDF均与先前验收SHA-256一致，保留原始文件；更新前根索引及验收元数据已备份。",
+  "guide": "framework-guide.md",
+  "manifest": "manifest.jsonl",
+  "preview": "index.html",
+  "quality_checks": "validation-report.json",
+  "latest_expansion": {
+    "date": "2026-12-08",
+    "requested_years": [
+      2025,
+      2026
+    ],
+    "added": 3,
+    "added_by_category": {
+      "C_problem_solution": 1,
+      "D_capability_expansion": 2
+    },
+    "papers": [
+      "SQLStorm: Taking Database Benchmarking into the LLM Era",
+      "UniMedVL: Unifying Medical Multimodal Understanding and Generation through Observation-Knowledge-Analysis",
+      "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models"
+    ],
+    "source_cache": null,
+    "previous_selected_total": 18,
+    "previous_metadata": "metadata-history/2026-12-08-before-cd-expansion",
+    "existing_18_png_and_pdf_hashes_unchanged": true
+  }
+}

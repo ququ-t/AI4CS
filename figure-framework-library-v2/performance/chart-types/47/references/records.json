@@ -1,0 +1,40 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"flame graph\" OSDI OR SOSP OR ATC 2025",
+      "\"CPU flame graph\" \"Figure\" site:vldb.org after:2024-01-01",
+      "\"Flame graph\" \"Figure\" performance profiling stacked site:usenix.org/system/files after:2024-01-01",
+      "site:arxiv.org \"Figure\" \"CPU Flame graph\" function 2025 after:2024-01-01",
+      "site:arxiv.org \"flamegraph\" \"Figure\" cpu flamegraphs perf after:2024-01-01"
+    ],
+    "notes": "按 CPU flame graph 和调用栈搜索，多篇仅提到 perf。HongMeng 的实图在第 5 页，未找到第一页真实采样栈。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "site:usenix.org/system/files \"flame graph\" 2024 OR 2025",
+      "\"CPU flame graph\" \"Figure\" site:vldb.org after:2024-01-01",
+      "\"Flame graph\" \"Figure\" performance profiling stacked site:usenix.org/system/files after:2024-01-01",
+      "site:arxiv.org \"Figure\" \"CPU Flame graph\" function 2025 after:2024-01-01",
+      "site:arxiv.org \"flamegraph\" \"Figure\" cpu flamegraphs perf after:2024-01-01"
+    ],
+    "notes": "HongMeng Figure 2 呈现 CPU 调用栈热点。Opening Up Kernel-Bypass TCP Stacks 仅提取样用途，QDSR 的统计柱不纳入。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Microkernel Goes General: Performance and Compatibility in the HongMeng Production Microkernel",
+        "venue": "OSDI",
+        "year": 2024,
+        "url": "https://www.usenix.org/conference/osdi24/presentation/chen-haibo",
+        "pdf": "https://www.usenix.org/system/files/osdi24-chen-haibo.pdf",
+        "page": 5,
+        "figure": "Figure 2",
+        "image": "experiments/2024_OSDI_HongMeng_F2.png",
+        "analysis": "experiments/2024_OSDI_HongMeng_F2.md",
+        "recommended": true,
+        "recommendation_reason": "由下向上追踪调用深度，框宽对应累计 CPU 权重。局部框和引线标出热点，横向位置不表示程序执行时间。",
+        "recommended_view": "experiments/2024_OSDI_HongMeng_F2.png"
+      }
+    ]
+  }
+}

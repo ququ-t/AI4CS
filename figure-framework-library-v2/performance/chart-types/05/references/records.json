@@ -1,0 +1,101 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" absolute change accuracy gains drops negative baseline performance bar ACL filetype:pdf",
+      "site:aclanthology.org/2025.acl-long \"Figure 1\" positive negative performance change baseline bars improvement drop",
+      "site:aclanthology.org \"Figure 1: Performance changes\" LLM baseline absolute accuracy tasks drops",
+      "site:aclanthology.org \"Figure 1: Performance difference\" relative improvement with vs without tasks changes accuracy",
+      "site:openaccess.thecvf.com \"Figure 1. Performance changes\" relative drop gains compared to baseline accuracy",
+      "site:aclanthology.org \"Figure 1: Change in accuracy\" prompting negative changes absolute difference 2025",
+      "site:aclanthology.org \"Figure 1: Accuracy change\" tasks languages improvement relative degradation",
+      "site:aclanthology.org \"Figure 1: Performance gains\" drops decrease relative to baseline red bars 2025 tasks",
+      "site:aclanthology.org \"Figure 1\" \"negative\" \"positive\" \"performance change\" tasks gains drops 2025 baseline bars percentage points prompt",
+      "site:aclanthology.org \"Figure 1: Performance differences\" LLM scores models 2025 change positive negative across datasets",
+      "site:aclanthology.org \"Figure 1: Difference in accuracy\" results prompting models errors 2025 2026",
+      "site:aclanthology.org \"Figure 1: Relative performance\" multilingual degradation 2025 2026 languages accuracy bar gains decreases",
+      "site:aclanthology.org \"Figure 1:\" \"Red bars\" improvements negative changes decline accuracy LLM gains prompting relative decrease",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"negative transfer\" relative performance improvement compared to single task bars 2025 2026 tasks",
+      "site:aclanthology.org \"Figure 1:\" \"Performance change\" forgetting general capabilities fine-tuning versus base model 2025",
+      "site:aclanthology.org \"Figure 1:\" \"Performance gains\" drop bars 2025 across tasks model prompt origin improvement regressions",
+      "site:aclanthology.org \"Figure 1:\" \"accuracy drops\" model prompting gains comparison accuracy gains 2026 vertical bars improvement percentage points",
+      "site:openaccess.thecvf.com \"Figure 1.\" accuracy drop different models relative to baseline improvement \"negative\" 2025 model degradation delta generalization tasks",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"performance changes\" baseline change accuracy gains drops 2025 zero shot compared datasets few shot",
+      "site:aclanthology.org \"Figure 1:\" \"Changes in performance\" multilingual models relative to different language chat multilingual 2024 2025",
+      "site:aclanthology.org \"Figure 1:\" \"accuracy gains\" percentage points ground truth models baseline gains drops percentage points red blue 2026",
+      "site:aclanthology.org \"Figure 1:\" \"performance gap\" \"negative values\" 2025 2026 models accuracy differences"
+    ],
+    "notes": "核查 NeurIPS 的 AMORLIP 首图只展示正差，其他材料多为实际水平，未计双向条。 补查 ACL、EMNLP 和 CVF 的性能增减、微调退化和迁移例外。ACL 2025 A Little Human Data 首页是差值曲线，ACL 2023 Token Dropping 各组为绝对值，未列入。CVPR 2026 IAD 首页保留正负整组条，已核对第 7 页表 4 的平均分与差值。",
+    "items": [
+      {
+        "match": "related",
+        "title": "AMORLIP: Efficient Language-Image Pretraining via Amortization",
+        "venue": "NeurIPS",
+        "year": 2025,
+        "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/445ff69ea52306c704fcd8a003b3d28b-Abstract-Conference.html",
+        "pdf": "https://papers.neurips.cc/paper_files/paper/2025/file/445ff69ea52306c704fcd8a003b3d28b-Paper-Conference.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/AMORLIP-p1.png",
+        "analysis": "teaser/AMORLIP-p1.md",
+        "crop_pt": [
+          316,
+          476,
+          510,
+          589
+        ],
+        "vector": "teaser/AMORLIP-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/AMORLIP-p1.caption.txt"
+      },
+      {
+        "match": "strict",
+        "title": "From Infusion to Assimilation Distillation for Medical Image Segmentation",
+        "venue": "CVPR",
+        "year": 2026,
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Hong_From_Infusion_to_Assimilation_Distillation_for_Medical_Image_Segmentation_CVPR_2026_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hong_From_Infusion_to_Assimilation_Distillation_for_Medical_Image_Segmentation_CVPR_2026_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 完整双系列差值条",
+        "image": "teaser/05_2026_IAD_F1.png",
+        "analysis": "teaser/05_2026_IAD_F1.md",
+        "bbox_pt": [
+          312,
+          223,
+          558,
+          387
+        ],
+        "original_pdf_crop": "teaser/05_2026_IAD_F1.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" absolute change accuracy gains drops negative baseline performance bar ACL results filetype:pdf",
+      "site:aclanthology.org/2025.acl-long \"Figure 1\" positive negative performance change baseline bars improvement drop"
+    ],
+    "notes": "核查同文任务分解，零线两侧确有相反方向的实测变化。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "AMORLIP: Efficient Language-Image Pretraining via Amortization",
+        "venue": "NeurIPS",
+        "year": 2025,
+        "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/445ff69ea52306c704fcd8a003b3d28b-Abstract-Conference.html",
+        "pdf": "https://papers.neurips.cc/paper_files/paper/2025/file/445ff69ea52306c704fcd8a003b3d28b-Paper-Conference.pdf",
+        "page": 7,
+        "figure": "Figure 2",
+        "image": "experiments/AMORLIP-p7.png",
+        "analysis": "experiments/AMORLIP-p7.md",
+        "crop_pt": [
+          106,
+          69,
+          507,
+          194
+        ],
+        "vector": "experiments/AMORLIP-p7.pdf",
+        "dpi": 400,
+        "caption": "experiments/AMORLIP-p7.caption.txt"
+      }
+    ]
+  }
+}

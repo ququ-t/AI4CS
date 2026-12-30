@@ -1,0 +1,31 @@
+# Paper-specific builds and unpublished inputs stay local.
+/figure-drawing-workflow/runs/
+/runs/
+/tmp/
+/.codex-build/
+/local/
+
+# Validation scripts use disposable directories.
+/figure-drawing-workflow/validation/*/
+
+# Local settings, environments and editor files.
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+node_modules/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.tmp

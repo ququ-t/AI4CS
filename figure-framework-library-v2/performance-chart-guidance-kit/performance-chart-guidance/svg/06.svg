@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="slope" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Slopegraph</title><desc>Example 06. Illustrative data only. Original physical size 207 × 92 pt. 斜率图。左右为两个状态，纵向同尺度，每条线跟踪一个对象。标注少量主要对象或全部端点。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-06-003">Accuracy (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-06-004">Same cohorts</text>
+<line x1="64.666667" x2="64.666667" y1="18" y2="100.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-06-005"/>
+<line x1="64.666667" x2="214.666667" y1="100.666667" y2="100.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-06-006"/>
+<text x="64.666667" y="111.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-06-007">Before</text>
+<text x="214.666667" y="111.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-06-008">After</text>
+<path d="M64.666667,40.546667 L214.666667,27.02" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-06-009"/>
+<circle cx="64.666667" cy="40.546667" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-010"/>
+<circle cx="214.666667" cy="27.02" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-011"/>
+<text x="56.666667" y="43.213333" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-06-012">A   80</text>
+<text x="222.666667" y="29.686667" text-anchor="start" fill="#007B72" font-size="6.5pt" font-weight="600" id="fig-06-013">89</text>
+<path d="M64.666667,57.08 L214.666667,72.106667" stroke="#BB4B29" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-06-014"/>
+<circle cx="64.666667" cy="57.08" r="2.4" fill="#BB4B29" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-015"/>
+<circle cx="214.666667" cy="72.106667" r="2.4" fill="#BB4B29" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-016"/>
+<text x="56.666667" y="59.746667" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-06-017">B   69</text>
+<text x="222.666667" y="74.773333" text-anchor="start" fill="#BB4B29" font-size="6.5pt" font-weight="600" id="fig-06-018">59</text>
+<path d="M64.666667,75.113333 L214.666667,43.553333" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-06-019"/>
+<circle cx="64.666667" cy="75.113333" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-020"/>
+<circle cx="214.666667" cy="43.553333" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-021"/>
+<text x="56.666667" y="77.78" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-06-022">C   57</text>
+<text x="222.666667" y="46.22" text-anchor="start" fill="#007B72" font-size="6.5pt" font-weight="600" id="fig-06-023">78</text>
+<path d="M64.666667,91.646667 L214.666667,84.133333" stroke="#007B72" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-06-024"/>
+<circle cx="64.666667" cy="91.646667" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-025"/>
+<circle cx="214.666667" cy="84.133333" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-06-026"/>
+<text x="56.666667" y="94.313333" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-06-027">D   46</text>
+<text x="222.666667" y="86.8" text-anchor="start" fill="#007B72" font-size="6.5pt" font-weight="600" id="fig-06-028">51</text>
+</svg>

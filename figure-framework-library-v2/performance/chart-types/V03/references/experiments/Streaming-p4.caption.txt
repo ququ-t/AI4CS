@@ -1,0 +1,1 @@
+Figure 2: Power breakdown of streaming 360o videos at 4K/60FPS on Pixel 2.

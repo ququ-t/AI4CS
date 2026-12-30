@@ -1,0 +1,55 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="paired_estimation" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Paired estimation plot</title><desc>Example 30. Illustrative data only. Original physical size 207 × 92 pt. 配对估计图。左侧连接成对观测，右侧显示配对差的汇总效应与区间。用配对 ID 对齐，以整对为单位重采样。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-30-003">Score (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-30-004">Δ (pp)   /   95% bootstrap CI</text>
+<line x1="36.666667" x2="110.666667" y1="90.666667" y2="90.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-30-005"/>
+<text x="31.333333" y="93.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-006">50</text>
+<line x1="36.666667" x2="110.666667" y1="58.666667" y2="58.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-30-007"/>
+<text x="31.333333" y="61.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-008">70</text>
+<line x1="36.666667" x2="110.666667" y1="26.666667" y2="26.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-30-009"/>
+<text x="31.333333" y="29.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-010">90</text>
+<line x1="36.666667" x2="36.666667" y1="18.666667" y2="98.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-30-011"/>
+<line x1="36.666667" x2="110.666667" y1="98.666667" y2="98.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-30-012"/>
+<text x="36.666667" y="109.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-013">Before</text>
+<text x="110.666667" y="109.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-014">After</text>
+<line x1="36.666667" x2="110.666667" y1="87.466667" y2="69.866667" stroke="#007B72" stroke-width="1.066667" id="fig-30-015"/>
+<circle cx="36.666667" cy="87.466667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-016"/>
+<circle cx="110.666667" cy="69.866667" r="2.2" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-30-017"/>
+<line x1="36.666667" x2="110.666667" y1="76.266667" y2="61.866667" stroke="#007B72" stroke-width="1.066667" id="fig-30-018"/>
+<circle cx="36.666667" cy="76.266667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-019"/>
+<circle cx="110.666667" cy="61.866667" r="2.2" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-30-020"/>
+<line x1="36.666667" x2="110.666667" y1="66.666667" y2="58.666667" stroke="#007B72" stroke-width="1.066667" id="fig-30-021"/>
+<circle cx="36.666667" cy="66.666667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-022"/>
+<circle cx="110.666667" cy="58.666667" r="2.2" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-30-023"/>
+<line x1="36.666667" x2="110.666667" y1="63.466667" y2="53.866667" stroke="#007B72" stroke-width="1.066667" id="fig-30-024"/>
+<circle cx="36.666667" cy="63.466667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-025"/>
+<circle cx="110.666667" cy="53.866667" r="2.2" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-30-026"/>
+<line x1="36.666667" x2="110.666667" y1="44.266667" y2="53.866667" stroke="#BB4B29" stroke-width="1.066667" id="fig-30-027"/>
+<circle cx="36.666667" cy="44.266667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-028"/>
+<circle cx="110.666667" cy="53.866667" r="2.2" fill="#BB4B29" stroke="none" stroke-width="0.666667" id="fig-30-029"/>
+<line x1="36.666667" x2="110.666667" y1="45.866667" y2="29.866667" stroke="#007B72" stroke-width="1.066667" id="fig-30-030"/>
+<circle cx="36.666667" cy="45.866667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-031"/>
+<circle cx="110.666667" cy="29.866667" r="2.2" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-30-032"/>
+<line x1="36.666667" x2="110.666667" y1="77.866667" y2="84.266667" stroke="#BB4B29" stroke-width="1.066667" id="fig-30-033"/>
+<circle cx="36.666667" cy="77.866667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-034"/>
+<circle cx="110.666667" cy="84.266667" r="2.2" fill="#BB4B29" stroke="none" stroke-width="0.666667" id="fig-30-035"/>
+<line x1="36.666667" x2="110.666667" y1="52.266667" y2="36.266667" stroke="#007B72" stroke-width="1.066667" id="fig-30-036"/>
+<circle cx="36.666667" cy="52.266667" r="2.2" fill="#4459A0" stroke="none" stroke-width="0.666667" id="fig-30-037"/>
+<circle cx="110.666667" cy="36.266667" r="2.2" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-30-038"/>
+<line x1="168" x2="262.666667" y1="86.666667" y2="86.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-30-039"/>
+<text x="162.666667" y="89.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-040">-5</text>
+<line x1="168" x2="262.666667" y1="66.666667" y2="66.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-30-041"/>
+<text x="162.666667" y="69.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-042">0</text>
+<line x1="168" x2="262.666667" y1="46.666667" y2="46.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-30-043"/>
+<text x="162.666667" y="49.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-044">5</text>
+<line x1="168" x2="262.666667" y1="26.666667" y2="26.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-30-045"/>
+<text x="162.666667" y="29.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-046">10</text>
+<line x1="168" x2="168" y1="18.666667" y2="98.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-30-047"/>
+<line x1="168" x2="262.666667" y1="98.666667" y2="98.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-30-048"/>
+<text x="214.386667" y="109.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-30-049">Mean change</text>
+<line x1="168" x2="262.666667" y1="66.666667" y2="66.666667" stroke="#6D8193" stroke-width="0.8" stroke-dasharray="2 2" id="fig-30-050"/>
+<path d="M214.386667,98.666667 L214.386667,97.86 L214.386667,97.053333 L214.386667,96.24 L214.386667,95.433333 L214.386667,94.626667 L214.386667,93.82 L214.386667,93.013333 L214.386667,92.2 L214.386667,91.393333 L214.386667,90.586667 L214.386667,89.78 L214.386667,88.966667 L214.386667,88.16 L214.386667,87.353333 L214.386667,86.546667 L214.386667,85.74 L214.386667,84.926667 L214.386667,84.12 L214.386667,83.313333 L214.38,82.506667 L214.373333,81.7 L214.366667,80.886667 L214.366667,80.08 L214.366667,79.273333 L214.36,78.466667 L214.34,77.653333 L214.3,76.846667 L214.246667,76.04 L214.146667,75.233333 L214.026667,74.426667 L213.906667,73.613333 L213.806667,72.806667 L213.72,72 L213.593333,71.193333 L213.4,70.386667 L213.146667,69.573333 L212.873333,68.766667 L212.593333,67.96 L212.266667,67.153333 L211.873333,66.346667 L211.42,65.533333 L210.953333,64.726667 L210.466667,63.92 L209.853333,63.113333 L208.966667,62.3 L207.82,61.493333 L206.54,60.686667 L205.293333,59.88 L204.2,59.073333 L203.273333,58.26 L202.386667,57.453333 L201.366667,56.646667 L200.013333,55.84 L198.2,55.033333 L195.993333,54.22 L193.78,53.413333 L191.966667,52.606667 L190.613333,51.8 L189.586667,50.986667 L188.786667,50.18 L188.14,49.373333 L187.453333,48.566667 L186.533333,47.76 L185.44,46.946667 L184.413333,46.14 L183.746667,45.333333 L183.693333,44.526667 L184.44,43.72 L185.86,42.906667 L187.493333,42.1 L188.84,41.293333 L189.646667,40.486667 L189.986667,39.68 L190.186667,38.866667 L190.706667,38.06 L191.92,37.253333 L193.94,36.446667 L196.58,35.633333 L199.393333,34.826667 L201.86,34.02 L203.753333,33.213333 L205.166667,32.406667 L206.3,31.593333 L207.36,30.786667 L208.506667,29.98 L209.76,29.173333 L211.02,28.366667 L212.12,27.553333 L212.973333,26.746667 L213.553333,25.94 L213.913333,25.133333 L214.126667,24.32 L214.253333,23.513333 L214.326667,22.706667 L214.36,21.9 L214.38,21.093333 L214.386667,20.28 L214.386667,19.473333 L214.386667,18.666667 L214.386667,18.666667 L214.386667,98.666667 Z" stroke="#007B72" stroke-width="0.666667" stroke-linecap="round" stroke-linejoin="round" fill="#bfdedc" opacity="1" id="fig-30-051"/>
+<line x1="214.386667" x2="214.386667" y1="64.166667" y2="30.666667" stroke="#162E43" stroke-width="1.333333" id="fig-30-052"/>
+<circle cx="214.386667" cy="46.166667" r="3.066667" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-30-053"/>
+<text x="221.72" y="48.833333" text-anchor="start" fill="#007B72" font-size="6.25pt" font-weight="600" id="fig-30-054">+5.1</text>
+</svg>

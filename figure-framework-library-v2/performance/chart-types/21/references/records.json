@@ -1,0 +1,91 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"performance\" different \"sparsity ratios\" accuracy compression benchmarks machine learning plot CVPR 2025",
+      "site:aclanthology.org \"Figure 1\" \"context length\" performance decline accuracy \"context lengths\" Figure 1 accuracy language models site:aclanthology.org/2025",
+      "site:aclanthology.org \"Figure 1: Performance\" \"as a function\" \"number of\" in-context examples accuracy context length decline 2025 \"Figure 1\" pdf",
+      "site:aclanthology.org \"Figure 1: Accuracy\" \"number of\" examples few-shot performance 2025 \"Figure 1:\" accuracy performance shot LLM filetype:pdf",
+      "\"Figure 1:\" \"retrieval performance\" \"different context lengths\" \"performance\" language model \"RULER\" site:aclanthology.org/2025.emnlp-main pdf",
+      "\"Figure 1:\" \"KV cache budget\" method accuracy \"compression\" site:aclanthology.org/2025.acl-long pdf performance different budgets",
+      "\"Figure 1\" \"Perplexity\" \"context length\" site:proceedings.neurips.cc 2024 context length perplexity position extrapolation extrapolation results",
+      "\"Figure 1\" \"accuracy\" \"noise level\" signal performance CVPR 2025 classification clean accuracy different corruption rates site:openaccess.thecvf.com/content/CVPR2025",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"varying\" \"noise rates\" \"label noise\" performance \"different noise rates\" results accuracy CIFAR noise model",
+      "site:aclanthology.org \"Figure 1: Accuracy\" \"different context lengths\" performance LLMs \"Figure 1\" site:aclanthology.org/2025.emnlp-main",
+      "site:aclanthology.org \"Figure 1: Accuracy\" model context lengths benchmark \"number of distractors\" 2025 Figure 1 performance drop",
+      "site:vldb.org \"Figure 1:\" throughput number of threads varying throughput threads number thread scale skew \"Figure 1:\" throughput 2025 filetype:pdf",
+      "site:openaccess.thecvf.com/content/CVPR2025/papers/ \"Figure 1.\" \"as a function of\" \"accuracy\" decrease accuracy increasing \"the number\" plot \"Figure 1.\" data",
+      "site:aclanthology.org \"Figure 1: The performance\" \"varying\" \"context\" first page LLM different number of documents \"Figure 1: The performance\" 2025 cases",
+      "\"Corrupted but Not Broken\" EMNLP 2025 ACL anthology site:aclanthology.org"
+    ],
+    "notes": "检索压缩率、上下文长度及预算响应。排除 STUN 的跨方法插值及只有分类轴的柱图。 同时核读既有缓存的 EMNLP 首页图 2，确认可用污染率响应。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Corrupted but Not Broken: Understanding and Mitigating the Negative Impacts of Corrupted Data in Visual Instruction Tuning",
+        "venue": "EMNLP",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.emnlp-main.1317/",
+        "pdf": "https://aclanthology.org/2025.emnlp-main.1317.pdf",
+        "page": 1,
+        "figure": "Figure 2 · 左侧主指标及右侧诊断",
+        "image": "teaser/21_2025_Corrupted_F2.png",
+        "analysis": "teaser/21_2025_Corrupted_F2.md",
+        "bbox_pt": [
+          300,
+          326,
+          528,
+          438
+        ],
+        "original_pdf_crop": "teaser/21_2025_Corrupted_F2.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:aclanthology.org \"sensitivity analysis\" \"hyperparameter\" figure 2025 accuracy results effects of lambda parameter",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"different\" Accuracy pruning ratio \"pruning ratios\" compression Figure 1 performance curves",
+      "site:openaccess.thecvf.com \"Figure 1. Learning curves\" learning curves shaded \"runs\" mean"
+    ],
+    "notes": "检查 ACL 上下文预算扫描与长文本测试。优先真实数值档位、独立参照线和明确单位。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks",
+        "venue": "ACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.acl-long.183/",
+        "pdf": "https://aclanthology.org/2025.acl-long.183.pdf",
+        "page": 8,
+        "figure": "Figure 4 · 检索预算扫描",
+        "image": "experiments/21_2025_LongBenchV2_F4.png",
+        "analysis": "experiments/21_2025_LongBenchV2_F4.md",
+        "bbox_pt": [
+          68,
+          303,
+          293,
+          453
+        ],
+        "original_pdf_crop": "experiments/21_2025_LongBenchV2_F4.pdf"
+      },
+      {
+        "match": "strict",
+        "title": "CaliMatch: Adaptive Calibration for Improving Safe Semi-supervised Learning",
+        "venue": "ICCV",
+        "year": 2025,
+        "url": "https://openaccess.thecvf.com/content/ICCV2025/html/Bae_CaliMatch_Adaptive_Calibration_for_Improving_Safe_Semi-supervised_Learning_ICCV_2025_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/ICCV2025/papers/Bae_CaliMatch_Adaptive_Calibration_for_Improving_Safe_Semi-supervised_Learning_ICCV_2025_paper.pdf",
+        "page": 7,
+        "figure": "Figure 3 · 阈值响应",
+        "image": "experiments/21_2025_CaliMatch_F3.png",
+        "analysis": "experiments/21_2025_CaliMatch_F3.md",
+        "bbox_pt": [
+          125,
+          256,
+          487,
+          363
+        ],
+        "original_pdf_crop": "experiments/21_2025_CaliMatch_F3.pdf"
+      }
+    ]
+  }
+}

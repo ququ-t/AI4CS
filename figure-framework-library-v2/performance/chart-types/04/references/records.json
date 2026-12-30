@@ -1,0 +1,66 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" bullet chart performance actual target benchmark visualization evaluation filetype:pdf",
+      "site:ieeevis.org \"bullet charts\" performance target measured actual visual analytics systems evaluation",
+      "\"bullet graphs\" measured performance benchmark IEEE VIS system visualization actual target results data",
+      "\"bullet chart\" performance benchmark model evaluation target results site:arxiv.org",
+      "site:dl.acm.org \"bullet chart\" target visualization metrics performance system prediction evaluation",
+      "site:arxiv.org \"bullet graph\" performance accuracy results visualization benchmarks performance target",
+      "site:pmc.ncbi.nlm.nih.gov \"bullet chart\" performance targets quality improvement quality metrics hospital",
+      "\"bullet chart\" comparative performance quality benchmark target dataset visualization evaluation paper filetype:pdf actual measured health quality",
+      "site:aclanthology.org/2025.acl-long bars lines performance \"dashed lines\" baseline Figure 1 accuracy comparison dataset evaluation bar chart filetype:pdf",
+      "site:openaccess.thecvf.com \"Figure 1\" bars \"dashed lines\" baseline accuracy upper bound performance bars classification methods filetype:pdf"
+    ],
+    "notes": "公开论文标题、评估图与可视分析系统首页检索。搜索命中大量操作指南或界面示意，没有核实测量条与目标短刻线同时存在。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" bullet chart performance actual target benchmark visualization evaluation evaluation experimental filetype:pdf",
+      "site:ieeevis.org \"bullet charts\" performance target measured actual visual analytics systems evaluation",
+      "\"bullet graphs\" measured performance benchmark IEEE VIS system visualization actual target results data",
+      "\"bullet chart\" performance benchmark model evaluation target results site:arxiv.org",
+      "site:dl.acm.org \"bullet chart\" target visualization metrics performance system prediction evaluation",
+      "site:arxiv.org \"bullet graph\" performance accuracy results visualization benchmarks performance target",
+      "site:pmc.ncbi.nlm.nih.gov \"bullet chart\" performance targets quality improvement quality metrics hospital",
+      "\"bullet chart\" comparative performance quality benchmark target dataset visualization evaluation paper filetype:pdf actual measured health quality",
+      "site:pmc.ncbi.nlm.nih.gov \"bullet graphs\" \"performance\" indicators graph hospital quality target achieved figure",
+      "site:pmc.ncbi.nlm.nih.gov \"bullet charts\" quality target actual figure proportion measured performance chart benchmark hospitals",
+      "filetype:pdf \"vertical ticks\" \"bars\" speedup performance baseline CPU algorithm benchmark time site:vldb.org OR site:usenix.org OR site:proceedings.mlr.press",
+      "filetype:pdf \"horizontal bars\" \"vertical lines\" performance bars baseline accuracy score method comparison site:aclanthology.org OR site:proceedings.mlr.press",
+      "filetype:pdf \"bars\" \"black ticks\" baseline \"accuracy\" model performance figure benchmark site:openaccess.thecvf.com OR site:aclanthology.org OR site:papers.neurips.cc",
+      "\"The horizontal bars\" \"vertical lines\" accuracy baseline model performance site:proceedings.mlr.press OR site:openaccess.thecvf.com OR site:aclanthology.org figure filetype:pdf",
+      "site:usenix.org \"horizontal lines\" \"bars\" \"baseline\" comparison figure latency performance speedup dashed lines filetype:pdf",
+      "site:pmc.ncbi.nlm.nih.gov \"bullet graph\" hospital target \"performance\" data research benchmark evaluation quality bullet graph performance indicators result",
+      "site:pmc.ncbi.nlm.nih.gov \"bullet chart\" evaluation machine learning drug efficacy performance comparisons bullet graphs in research data measured actual target reference value"
+    ],
+    "notes": "查 IEEE VIS、可视分析和开放期刊。临床风险界面是个体示例或分档色带，缺少实测方法表现与可核对目标线。普通阈值折线也不符。 DATScore 条图是跨行整段参照线并有局部截轴，另有误报率工作坊图，均不作核心案例。 扩展到成像方法评估期刊后，核实 p.13 的 Figure 6 是三条实测 RMSE 与共同目标的比较，p.12 可核三项数值。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Deep meta-learning framework with U-Net segmentation and optimization-based feature selection for breast cancer detection in MRI images",
+        "venue": "Quantitative Imaging in Medicine and Surgery",
+        "year": 2026,
+        "url": "https://qims.amegroups.org/article/view/156415/html",
+        "pdf": "https://pmc-oa-opendata.s3.amazonaws.com/PMC13458187.1/PMC13458187.1.pdf",
+        "page": 13,
+        "figure": "Figure 6",
+        "image": "experiments/MetaLearning-p13.png",
+        "analysis": "experiments/MetaLearning-p13.md",
+        "crop_pt": [
+          176,
+          507,
+          429,
+          665
+        ],
+        "vector": "experiments/MetaLearning-p13.pdf",
+        "dpi": 400,
+        "caption": "experiments/MetaLearning-p13.caption.txt",
+        "recommended": true,
+        "recommendation_reason": "主条从零伸到实测误差，共用目标线贯穿所有方法。读条端到目标的距离即可比较是否达标，灰色余段仅作背景。",
+        "recommended_view": "experiments/MetaLearning-p13.png"
+      }
+    ]
+  }
+}

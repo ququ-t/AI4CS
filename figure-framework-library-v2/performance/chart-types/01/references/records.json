@@ -1,0 +1,84 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" method benchmark datasets accuracy baseline performance grouped bars CVPR filetype:pdf",
+      "site:aclanthology.org/2025.acl-long \"Figure 1\" \"bars\" accuracy baseline across models"
+    ],
+    "notes": "首页检查不同预算与不同基准的并列柱，剔除纵轴起于 10 的短柱对比与共轴分段条。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "LongReD: Mitigating Short-Text Degradation of Long-Context Large Language Models via Restoration Distillation",
+        "venue": "ACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.acl-long.524/",
+        "pdf": "https://aclanthology.org/2025.acl-long.524.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/LongReD-p1.png",
+        "analysis": "teaser/LongReD-p1.md",
+        "crop_pt": [
+          300,
+          218,
+          535,
+          341
+        ],
+        "vector": "teaser/LongReD-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/LongReD-p1.caption.txt"
+      },
+      {
+        "match": "strict",
+        "title": "LLMind: Bio-inspired Training-free Adaptive Visual Representations for Vision-Language Models",
+        "venue": "CVPR",
+        "year": 2026,
+        "url": "https://openaccess.thecvf.com/content/CVPR2026/html/Debnath_LLMind_Bio-inspired_Training-free_Adaptive_Visual_Representations_for_Vision-Language_Models_CVPR_2026_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2026/papers/Debnath_LLMind_Bio-inspired_Training-free_Adaptive_Visual_Representations_for_Vision-Language_Models_CVPR_2026_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1(b)",
+        "image": "teaser/LLMind-p1.png",
+        "analysis": "teaser/LLMind-p1.md",
+        "crop_pt": [
+          55,
+          222,
+          559,
+          435
+        ],
+        "vector": "teaser/LLMind-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/LLMind-p1.caption.txt",
+        "companion": "teaser/LLMind-p1-detail.png"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" method benchmark datasets accuracy baseline performance grouped bars CVPR results filetype:pdf",
+      "site:aclanthology.org/2025.acl-long \"Figure 1\" \"bars\" accuracy baseline across models"
+    ],
+    "notes": "按图注核对同组方法角色和零基线。主干与提示联合分组，不把重复读数当方法。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Detecting (Un)answerability in Large Language Models with Linear Directions",
+        "venue": "EACL",
+        "year": 2026,
+        "url": "https://aclanthology.org/2026.eacl-long.29/",
+        "pdf": "https://aclanthology.org/2026.eacl-long.29.pdf",
+        "page": 6,
+        "figure": "Figure 4",
+        "image": "experiments/Answerability-p6.png",
+        "analysis": "experiments/Answerability-p6.md",
+        "crop_pt": [
+          302,
+          404,
+          529,
+          552
+        ],
+        "vector": "experiments/Answerability-p6.pdf",
+        "dpi": 400,
+        "caption": "experiments/Answerability-p6.caption.txt"
+      }
+    ]
+  }
+}

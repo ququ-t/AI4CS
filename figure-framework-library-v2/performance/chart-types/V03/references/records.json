@@ -1,0 +1,69 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" pie chart latency breakdown computation time inference profiling GPU filetype:pdf",
+      "site:usenix.org \"Figure 1\" \"pie chart\" inference time breakdown GPU overhead percentage latency",
+      "site:openaccess.thecvf.com \"Figure 1\" \"breakdown\" inference time proportion time consumption speed pie runtime modules filetype:pdf",
+      "site:usenix.org \"Figure 1: Breakdown\" time overhead pie chart runtime CPU performance filetype:pdf",
+      "site:openaccess.thecvf.com \"pie chart\" \"Figure 1\" time consumption proportions inference breakdown filetype:pdf"
+    ],
+    "notes": "首页运算占比中大量是 43 堆叠条，另有补充材料首页。只取主论文页内实际时间分解的扇区。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "FastMAC: Stochastic Spectral Sampling of Correspondence Graph",
+        "venue": "CVPR",
+        "year": 2024,
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Zhang_FastMAC_Stochastic_Spectral_Sampling_of_Correspondence_Graph_CVPR_2024_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_FastMAC_Stochastic_Spectral_Sampling_of_Correspondence_Graph_CVPR_2024_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1 右侧",
+        "image": "teaser/FastMAC-p1.png",
+        "analysis": "teaser/FastMAC-p1.md",
+        "crop_pt": [
+          49,
+          222,
+          546,
+          342
+        ],
+        "vector": "teaser/FastMAC-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/FastMAC-p1.caption.txt",
+        "companion": "teaser/FastMAC-p1-detail.png"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" pie chart latency breakdown computation time inference profiling GPU evaluation experimental filetype:pdf",
+      "site:usenix.org \"Figure 1\" \"pie chart\" inference time breakdown GPU overhead percentage latency",
+      "site:openaccess.thecvf.com \"Figure 1\" \"breakdown\" inference time proportion time consumption speed pie runtime modules filetype:pdf",
+      "site:usenix.org \"Figure 1: Breakdown\" time overhead pie chart runtime CPU performance filetype:pdf",
+      "site:openaccess.thecvf.com \"pie chart\" \"Figure 1\" time consumption proportions inference breakdown filetype:pdf"
+    ],
+    "notes": "查移动系统实测与估算开销分解。排除测试集样本构成、文献量与示意饼图。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Proactive Energy-Aware Adaptive Video Streaming on Mobile Devices",
+        "venue": "USENIX ATC",
+        "year": 2021,
+        "url": "https://www.usenix.org/conference/atc21/presentation/meng",
+        "pdf": "https://www.usenix.org/system/files/atc21-meng.pdf",
+        "page": 4,
+        "figure": "Figure 2",
+        "image": "experiments/Streaming-p4.png",
+        "analysis": "experiments/Streaming-p4.md",
+        "crop_pt": [
+          326,
+          195,
+          551,
+          281
+        ],
+        "vector": "experiments/Streaming-p4.pdf",
+        "dpi": 400,
+        "caption": "experiments/Streaming-p4.caption.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+Figure 2. Comparison results of different approaches across 22 scRNA-seq datasets. (a) Box plots of NMI scores on 22 datasets. (b) Box plots of AMI scores. (c) The Bubble plots of ARI scores for nine approaches on various datasets, where WPS PBMC refers to Well-paired-Seq PBMC.

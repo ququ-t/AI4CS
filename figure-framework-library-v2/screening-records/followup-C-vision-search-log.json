@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-08",
+  "scope": "补足C、D各新增2–3篇；本批只继续C，新增年份2025–2026",
+  "actual_page1_visual_reviews": 6,
+  "records": [
+    {
+      "paper": "SparseVILA",
+      "decision": "rejected",
+      "stage": "downloaded_rendered_page1_actually_viewed",
+      "first_page_visually_reviewed": true,
+      "pdf_url": "https://www.openaccess.thecvf.com/content/ICCV2025/papers/Khaki_SparseVILA_Decoupling_Visual_Sparsity_for_Efficient_VLM_Inference_ICCV_2025_paper.pdf",
+      "cached_pdf": null,
+      "reason": "首页为散点、雷达和柱状性能图，没有方法组织。"
+    },
+    {
+      "paper": "FasterCache",
+      "decision": "rejected",
+      "stage": "downloaded_rendered_page1_actually_viewed",
+      "first_page_visually_reviewed": true,
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/518046d86bbc41a0707727c38301ad8e-Paper-Conference.pdf",
+      "cached_pdf": null,
+      "reason": "首页为带延迟及LPIPS的案例对照，缺少针对设计或方法组织。"
+    },
+    {
+      "paper": "DyDiT",
+      "decision": "rejected",
+      "stage": "downloaded_rendered_page1_actually_viewed",
+      "first_page_visually_reviewed": true,
+      "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/a44a70acd5d0abc1a252ada9719dd06d-Paper-Conference.pdf",
+      "cached_pdf": null,
+      "reason": "正式PDF首页无图。"
+    },
+    {
+      "paper": "ETCTrack",
+      "decision": "rejected",
+      "stage": "downloaded_rendered_page1_actually_viewed",
+      "first_page_visually_reviewed": true,
+      "pdf_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_An_Efficient_Token_Compression_Framework_for_Visual_Object_Tracking_CVPR_2026_paper.pdf",
+      "cached_pdf": null,
+      "reason": "首页Figure1包含问题诊断和实验图表，但没有方法组织。"
+    },
+    {
+      "paper": "ELVA",
+      "decision": "accepted",
+      "stage": "page1_and_final_crop_actually_viewed",
+      "first_page_visually_reviewed": true,
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Li_Breaking_the_Encoder_Barrier_for_Seamless_Video-Language_Understanding_ICCV_2025_paper.pdf",
+      "cached_pdf": null,
+      "reason": "具体encoder瓶颈、encoder-free结构变化与帧数/FLOPs量化同在首页Figure1；交由独立审图并裁切。 独立复核及400dpi PNG/原生PDF验收通过。"
+    },
+    {
+      "paper": "HalTrapper",
+      "decision": "rejected",
+      "stage": "downloaded_rendered_page1_actually_viewed",
+      "first_page_visually_reviewed": true,
+      "pdf_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zheng_Why_LVLMs_Are_More_Prone_to_Hallucinations_in_Longer_Responses_ICCV_2025_paper.pdf",
+      "cached_pdf": null,
+      "reason": "虽有问题洞察与数值密度图，方法仅Induce/Detect/Suppress标签，缺少可读的具体方案组织。"
+    },
+    {
+      "paper": "TeaCache",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页只有四张性能曲线。"
+    },
+    {
+      "paper": "TaylorSeer",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页是特征和导数的PCA诊断，未同时展示方法与量化改善。"
+    },
+    {
+      "paper": "VisionZip",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页仅性能雷达和时间对比。"
+    },
+    {
+      "paper": "DivPrune",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页只有性能与FLOPs比例图。"
+    },
+    {
+      "paper": "PruneVid",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "ACL Findings，且Figure1在第2页。"
+    },
+    {
+      "paper": "SparseVLM",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "Figure1在第2页，且图中无实验量化。"
+    },
+    {
+      "paper": "ESCHER",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "方法与错误/正确案例齐全，但图内没有实验量化。"
+    },
+    {
+      "paper": "DOT-CBM",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "架构与热图对照，无图内实验量化。"
+    },
+    {
+      "paper": "Interpretable Generative Models through Post-hoc Concept Bottlenecks",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "架构与案例，无图内实验量化。"
+    },
+    {
+      "paper": "A Unified Model for Compressed Sensing MRI Across Undersampling Patterns",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "合适复合图在PDF第2页。"
+    },
+    {
+      "paper": "DiffFNO",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页方法对照与散点齐全但主线偏B，未强制收C。"
+    },
+    {
+      "paper": "ONLY",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页仅性能气泡图。"
+    },
+    {
+      "paper": "Octopus",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页是范式对照，无图内实验量化。"
+    },
+    {
+      "paper": "TruthPrInt",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "图位于第2页。"
+    },
+    {
+      "paper": "FarSight",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页仅幻觉问题实例，没有针对设计与量化结果。"
+    },
+    {
+      "paper": "RADIOv2.5",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "问题—原因—设计—雷达结构合适，但Figure1位于PDF第2页。"
+    },
+    {
+      "paper": "Rethinking Concept Bottleneck Models: From Pitfalls to Solutions",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页主要呈现问题，不含解决设计及改善结果。"
+    },
+    {
+      "paper": "Flow Map Distillation Without Data",
+      "decision": "not_selected",
+      "stage": "web_text_pre_screen_only",
+      "first_page_visually_reviewed": false,
+      "reason": "首页概念分布及公式解释，没有实验量化。"
+    }
+  ]
+}

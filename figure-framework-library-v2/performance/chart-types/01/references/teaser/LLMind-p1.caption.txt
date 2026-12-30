@@ -1,0 +1,1 @@
+Figure 1. (a) Illustration of the underlying principle of our Bio-inspired Adaptive Sampling Strategy (BASS). (b) Performance comparison at 5% and 3% pixel budgets using Qwen2.5-VL [5] across datasets. Project page: https://empactlab.github.io/LLMind-CVPR-2026/

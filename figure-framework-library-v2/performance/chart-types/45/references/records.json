@@ -1,0 +1,36 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"Sankey\" site:aclanthology.org 2025",
+      "\"Figure 1: Sankey diagram\" site:aclanthology.org/2025.acl-long",
+      "\"Figure 1: Sankey\" site:aclanthology.org after:2024-01-01"
+    ],
+    "notes": "搜索 ACL/EMNLP Sankey 首图及迁移流向。发现的候选往往为后页图、Findings 或没有数量边宽的任务关系图，未作首页使用。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "site:aclanthology.org \"Sankey diagram\" EMNLP 2025",
+      "\"Figure 1: Sankey diagram\" site:aclanthology.org/2025.acl-long",
+      "\"Figure 1: Sankey\" site:aclanthology.org after:2024-01-01"
+    ],
+    "notes": "EMNLP 主会 Figure 3 有检索分配及来源至去向的加权带。只取每个目标前四来源，不能反推余量。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Data-Efficient Hate Speech Detection via Cross-Lingual Nearest Neighbor Retrieval with Limited Labeled Data",
+        "venue": "EMNLP",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.emnlp-main.1507/",
+        "pdf": "https://aclanthology.org/2025.emnlp-main.1507.pdf",
+        "page": 9,
+        "figure": "Figure 3",
+        "image": "experiments/2025_EMNLP_CrossLingual_F3.png",
+        "analysis": "experiments/2025_EMNLP_CrossLingual_F3.md",
+        "recommended": true,
+        "recommendation_reason": "从左侧来源读到右侧目标，带宽表示本次分配量，颜色区分类别。图中每个目标只展示前四个来源，不能按全量守恒反推遗漏流量。",
+        "recommended_view": "experiments/2025_EMNLP_CrossLingual_F3.png"
+      }
+    ]
+  }
+}

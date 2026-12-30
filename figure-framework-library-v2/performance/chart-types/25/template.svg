@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="beeswarm" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Beeswarm plot</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 25. Illustrative data only. Original physical size 207 × 92 pt. 蜂群图。每点一个独立运行，数值轴保留原值，另一维只为避免重叠而排列。标明样本量和重复单位。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-25-003">Score (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-25-004">10 runs per method</text>
+<line x1="26.666667" x2="266" y1="100" y2="100" stroke="#C4CFD6" stroke-width="0.666667" id="fig-25-005"/>
+<text x="21.333333" y="102.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-25-006">40</text>
+<line x1="26.666667" x2="266" y1="72.666667" y2="72.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-25-007"/>
+<text x="21.333333" y="75.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-25-008">60</text>
+<line x1="26.666667" x2="266" y1="45.333333" y2="45.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-25-009"/>
+<text x="21.333333" y="48" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-25-010">80</text>
+<line x1="26.666667" x2="266" y1="18" y2="18" stroke="#C4CFD6" stroke-width="0.666667" id="fig-25-011"/>
+<text x="21.333333" y="20.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-25-012">100</text>
+<line x1="26.666667" x2="26.666667" y1="18" y2="100" stroke="#8FA4B3" stroke-width="0.666667" id="fig-25-013"/>
+<line x1="26.666667" x2="266" y1="100" y2="100" stroke="#8FA4B3" stroke-width="0.666667" id="fig-25-014"/>
+<text x="66.553333" y="110.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-25-015">Ref. 1</text>
+<text x="146.333333" y="110.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-25-016">Ref. 2</text>
+<text x="226.113333" y="110.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-25-017">New</text>
+<circle cx="66.553333" cy="83.946667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-018"/>
+<circle cx="61.22" cy="79.84" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-019"/>
+<circle cx="66.553333" cy="67.706667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-020"/>
+<circle cx="61.22" cy="67.453333" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-021"/>
+<circle cx="66.553333" cy="61.126667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-022"/>
+<circle cx="61.22" cy="60.78" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-023"/>
+<circle cx="71.886667" cy="59.313333" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-024"/>
+<circle cx="55.886667" cy="58.126667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-025"/>
+<circle cx="77.22" cy="57.753333" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-026"/>
+<circle cx="66.553333" cy="49.72" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-027"/>
+<circle cx="146.333333" cy="69.606667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-028"/>
+<circle cx="141" cy="69.02" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-029"/>
+<circle cx="151.666667" cy="68.726667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-030"/>
+<circle cx="135.666667" cy="67.693333" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-031"/>
+<circle cx="157" cy="67.626667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-032"/>
+<circle cx="130.333333" cy="66.666667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-033"/>
+<circle cx="146.333333" cy="63.96" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-034"/>
+<circle cx="141" cy="62.926667" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-035"/>
+<circle cx="151.666667" cy="62.82" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-036"/>
+<circle cx="135.666667" cy="61.62" r="2.433333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-25-037"/>
+<circle cx="226.113333" cy="52.306667" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-038"/>
+<circle cx="220.78" cy="50.713333" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-039"/>
+<circle cx="231.446667" cy="50.106667" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-040"/>
+<circle cx="215.446667" cy="49.84" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-041"/>
+<circle cx="226.113333" cy="47.006667" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-042"/>
+<circle cx="220.78" cy="45.493333" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-043"/>
+<circle cx="236.78" cy="45.313333" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-044"/>
+<circle cx="226.113333" cy="40.96" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-045"/>
+<circle cx="220.78" cy="38.4" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-046"/>
+<circle cx="231.446667" cy="36.993333" r="2.433333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-25-047"/>
+</svg>

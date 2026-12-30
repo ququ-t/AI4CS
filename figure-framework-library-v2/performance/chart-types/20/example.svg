@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="waterfall" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Waterfall chart</title><desc>Example 20. Illustrative data only. Original physical size 207 × 92 pt. 瀑布图。从起始值出发，每个浮动条表示相邻两个实测阶段的差，终值与增量总和核对。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-20-003">Success (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-20-004">Cumulative changes</text>
+<line x1="22.666667" x2="268" y1="100.666667" y2="100.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-20-005"/>
+<text x="17.333333" y="103.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-006">0</text>
+<line x1="22.666667" x2="268" y1="65.02" y2="65.02" stroke="#D9E3E8" stroke-width="0.666667" id="fig-20-007"/>
+<text x="17.333333" y="67.686667" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-008">40</text>
+<line x1="22.666667" x2="268" y1="29.366667" y2="29.366667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-20-009"/>
+<text x="17.333333" y="32.033333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-010">80</text>
+<line x1="22.666667" x2="22.666667" y1="16" y2="100.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-20-011"/>
+<line x1="22.666667" x2="268" y1="100.666667" y2="100.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-20-012"/>
+<text x="47.2" y="111.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-013">Start</text>
+<text x="96.266667" y="111.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-014">+ A</text>
+<text x="145.333333" y="111.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-015">+ B</text>
+<text x="194.4" y="111.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-016">+ C</text>
+<text x="243.466667" y="111.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-20-017">Final</text>
+<rect x="32.533333" y="65.02" width="29.333333" height="35.646667" fill="#4459A0" rx="0" opacity="1" id="fig-20-018"/>
+<line x1="61.866667" x2="81.6" y1="65.02" y2="65.02" stroke="#6D8193" stroke-width="0.733333" stroke-dasharray="2 1.333333" id="fig-20-019"/>
+<text x="47.2" y="61.02" text-anchor="middle" fill="#4459A0" font-size="6.3pt" font-weight="600" id="fig-20-020">40</text>
+<rect x="81.6" y="47.193333" width="29.333333" height="17.826667" fill="#007B72" rx="0" opacity="1" id="fig-20-021"/>
+<line x1="110.933333" x2="130.666667" y1="47.193333" y2="47.193333" stroke="#6D8193" stroke-width="0.733333" stroke-dasharray="2 1.333333" id="fig-20-022"/>
+<text x="96.266667" y="43.193333" text-anchor="middle" fill="#007B72" font-size="6.3pt" font-weight="600" id="fig-20-023">+20</text>
+<rect x="130.666667" y="47.193333" width="29.333333" height="7.126667" fill="#BB4B29" rx="0" opacity="1" id="fig-20-024"/>
+<line x1="160" x2="179.733333" y1="54.32" y2="54.32" stroke="#6D8193" stroke-width="0.733333" stroke-dasharray="2 1.333333" id="fig-20-025"/>
+<text x="145.333333" y="43.193333" text-anchor="middle" fill="#BB4B29" font-size="6.3pt" font-weight="600" id="fig-20-026">−8</text>
+<rect x="179.733333" y="30.26" width="29.333333" height="24.06" fill="#007B72" rx="0" opacity="1" id="fig-20-027"/>
+<line x1="209.066667" x2="228.8" y1="30.26" y2="30.26" stroke="#6D8193" stroke-width="0.733333" stroke-dasharray="2 1.333333" id="fig-20-028"/>
+<text x="194.4" y="26.26" text-anchor="middle" fill="#007B72" font-size="6.3pt" font-weight="600" id="fig-20-029">+27</text>
+<rect x="228.8" y="30.26" width="29.333333" height="70.406667" fill="#4459A0" rx="0" opacity="1" id="fig-20-030"/>
+<text x="243.466667" y="26.26" text-anchor="middle" fill="#4459A0" font-size="6.3pt" font-weight="600" id="fig-20-031">79</text>
+</svg>

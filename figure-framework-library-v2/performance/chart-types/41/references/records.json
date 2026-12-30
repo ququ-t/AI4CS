@@ -1,0 +1,36 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"risk-coverage\" coverage risk site:aclanthology.org filetype:pdf",
+      "\"Figure 1: Risk-coverage curves\" selective prediction site:openreview.net filetype:pdf",
+      "\"Figure 1\" \"risk coverage\" site:openaccess.thecvf.com selective classification -supplementary filetype:pdf",
+      "\"Figure 1\" \"risk-coverage\" selective site:proceedings.neurips.cc filetype:pdf -supplemental"
+    ],
+    "notes": "EMNLP 2025 中相关图是附录 Figure 11。另查 PMLR 和 OpenReview 的 Figure 1 候选，未获得可核对的首页定量曲线。NeurIPS 的 Selective Classification、Hierarchical Selective Classification 等首页无目标图。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"risk-coverage curves\" selective classification coverage site:proceedings.mlr.press filetype:pdf",
+      "\"Figure 1: Risk-coverage\" selective classification coverage site:proceedings.mlr.press filetype:pdf"
+    ],
+    "notes": "以正文含已接纳样本错误率定义及覆盖率校准说明的 ICML 图为准。转介比例对准确率的反向坐标图不混入。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "SelectiveNet: A Deep Neural Network with an Integrated Reject Option",
+        "venue": "ICML",
+        "year": 2019,
+        "url": "https://proceedings.mlr.press/v97/geifman19a.html",
+        "pdf": "https://proceedings.mlr.press/v97/geifman19a/geifman19a.pdf",
+        "page": 7,
+        "figure": "Figure 2(a)",
+        "image": "experiments/41_2019_SelectiveNet_F2a.png",
+        "analysis": "experiments/41_2019_SelectiveNet_F2a.md",
+        "recommended": true,
+        "recommendation_reason": "同一覆盖率下对比两种策略在保留样本上的错误率。点标明实际评价的覆盖档位，分母只含被接受的预测。",
+        "recommended_view": "experiments/41_2019_SelectiveNet_F2a.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"violin plot\" accuracy evaluation site:aclanthology.org filetype:pdf",
+      "\"Figure 1: Violin\" performance models distribution 2025 site:openreview.net filetype:pdf",
+      "\"Figure 1. Violin\" site:openaccess.thecvf.com distribution loss performance -supplementary filetype:pdf"
+    ],
+    "notes": "COLING 的 Figure 1 在第 6 页，ACL 2026 的词项小提琴图在附录，OpenReview 另有请求被拒绝，未记作首页。ICCV 另有命中 violin 的视频演奏图，非统计图。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" \"violin plots\" model scores performance distribution site:aclanthology.org filetype:pdf",
+      "\"Figure 1: Violin\" performance accuracy distribution site:aclanthology.org 2025 filetype:pdf"
+    ],
+    "notes": "选用四项指标与评分范围说明齐全的实验，另看 ACL 2023 基于 100 次随机重建的 Figure 4。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "How Well Can Large Language Models Reflect? A Human Evaluation of LLM-generated Reflections for Motivational Interviewing Dialogues",
+        "venue": "COLING",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.coling-main.135/",
+        "pdf": "https://aclanthology.org/2025.coling-main.135.pdf",
+        "page": 6,
+        "figure": "Figure 1 (top left)",
+        "image": "experiments/27_2025_Reflections_F1.png",
+        "analysis": "experiments/27_2025_Reflections_F1.md",
+        "recommended": true,
+        "recommendation_reason": "看左上分面。虚线分开模型组，镜像轮廓的宽度表示局部密度，内部短线和粗段保留中位数与四分位范围。平滑尾端不等于实际评分极值。",
+        "recommended_view": "experiments/27_2025_Reflections_F1_full.png"
+      }
+    ]
+  }
+}

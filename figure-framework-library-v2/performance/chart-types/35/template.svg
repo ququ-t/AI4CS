@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="strong_scaling" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Strong scaling</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 35. Illustrative data only. Original physical size 207 × 92 pt. 强扩展曲线。横轴为设备数，纵轴为单设备时间除以多设备时间。任务量和精度不变，增加理想线性加速参考。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-35-003">Speedup (×) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-35-004">Fixed work</text>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#C4CFD6" stroke-width="0.666667" id="fig-35-005"/>
+<text x="23.333333" y="95.333333" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-006">0</text>
+<line x1="28.666667" x2="264.666667" y1="56.333333" y2="56.333333" stroke="#C4CFD6" stroke-width="0.666667" id="fig-35-007"/>
+<text x="23.333333" y="59" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-008">4</text>
+<line x1="28.666667" x2="264.666667" y1="20" y2="20" stroke="#C4CFD6" stroke-width="0.666667" id="fig-35-009"/>
+<text x="23.333333" y="22.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-010">8</text>
+<line x1="28.666667" x2="28.666667" y1="20" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-35-011"/>
+<line x1="28.666667" x2="264.666667" y1="92.666667" y2="92.666667" stroke="#8FA4B3" stroke-width="0.666667" id="fig-35-012"/>
+<text x="28.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-013">1</text>
+<text x="62.38" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-014">2</text>
+<text x="129.806667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-015">4</text>
+<text x="197.24" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-016">6</text>
+<text x="264.666667" y="103.333333" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-017">8</text>
+<text x="146.666667" y="117.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="550" id="fig-35-018">Devices</text>
+<path d="M28.666667,83.586667 L264.666667,20" stroke="#526879" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-dasharray="3.333333 2.666667" id="fig-35-019"/>
+<path d="M28.666667,83.586667 L62.38,74.953333 L129.806667,58.606667 L197.24,48.886667 L264.666667,44.073333" stroke="#713E50" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-35-020"/>
+<circle cx="28.666667" cy="83.586667" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-35-021"/>
+<circle cx="62.38" cy="74.953333" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-35-022"/>
+<circle cx="129.806667" cy="58.606667" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-35-023"/>
+<circle cx="197.24" cy="48.886667" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-35-024"/>
+<circle cx="264.666667" cy="44.073333" r="2.4" fill="#713E50" stroke="#EFE2CE" stroke-width="0.666667" id="fig-35-025"/>
+<text x="173.64" y="34.986667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-35-026">Ideal</text>
+<text x="230.953333" y="60.873333" text-anchor="middle" fill="#713E50" font-size="8.0" font-weight="450" id="fig-35-027">Measured</text>
+</svg>

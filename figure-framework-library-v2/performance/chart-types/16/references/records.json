@@ -1,0 +1,59 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"Pareto frontier\" cost accuracy CVPR ICML LLM benchmark 2025 paper",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"Pareto front\" models latency trade-off points connected pareto frontier detection inference performance",
+      "site:aclanthology.org \"Figure 1:\" \"Pareto frontier\" cost quality points model accuracy \"Pareto-optimal\" performance models"
+    ],
+    "notes": "核对 WACV、NeurIPS 第一页。保留实测点与非支配边界共存的图。Kinetics 的首页只展示预算包络及若干参考轨迹，未按完整散点入账。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Which Transformer to Favor: A Comparative Analysis of Efficiency in Vision Transformers",
+        "venue": "WACV",
+        "year": 2025,
+        "url": "https://openaccess.thecvf.com/content/WACV2025/html/Nauen_Which_Transformer_to_Favor_A_Comparative_Analysis_of_Efficiency_in_WACV_2025_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/WACV2025/papers/Nauen_Which_Transformer_to_Favor_A_Comparative_Analysis_of_Efficiency_in_WACV_2025_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 全点集及两条前沿",
+        "image": "teaser/16_2025_ViTEfficiency_F1.png",
+        "analysis": "teaser/16_2025_ViTEfficiency_F1.md",
+        "bbox_pt": [
+          302,
+          282,
+          547,
+          514
+        ],
+        "original_pdf_crop": "teaser/16_2025_ViTEfficiency_F1.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:proceedings.mlr.press \"Pareto frontier\" model architecture search accuracy latency Figure 2024 experiments results"
+    ],
+    "notes": "核读 NeurIPS 投票子集的前沿、PVLDB 和多篇机器学习论文。仅把有非支配标志及明确候选池的点集作为核心。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Cost-aware LLM-based Online Dataset Annotation",
+        "venue": "NeurIPS",
+        "year": 2025,
+        "url": "https://papers.neurips.cc/paper_files/paper/2025/hash/054e9f9a286671ababa3213d6e59c1c2-Abstract-Conference.html",
+        "pdf": "https://papers.neurips.cc/paper_files/paper/2025/file/054e9f9a286671ababa3213d6e59c1c2-Paper-Conference.pdf",
+        "page": 8,
+        "figure": "Figure 1 · 左图",
+        "image": "experiments/16_2025_CaMVo_F1L.png",
+        "analysis": "experiments/16_2025_CaMVo_F1L.md",
+        "bbox_pt": [
+          104,
+          262,
+          306,
+          406
+        ],
+        "original_pdf_crop": "experiments/16_2025_CaMVo_F1L.pdf",
+        "full_image": "experiments/16_2025_CaMVo_F1L_full.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="mosaic" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Mosaic plot</title><desc>Example 44. Illustrative data only. Original physical size 207 × 92 pt. 马赛克图。列宽对应组总量占比，列内分段高度对应条件比例，矩形面积对应联合占比。总量必须有共同分母。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-44-003">Request mix</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-44-004">Width = group size</text>
+<rect x="20" y="21.333333" width="116.666667" height="56.586667" fill="#007B72" rx="0" opacity="1" id="fig-44-005"/>
+<rect x="20" y="78.586667" width="116.666667" height="17.413333" fill="#4459A0" rx="0" opacity="1" id="fig-44-006"/>
+<text x="79" y="52.626667" text-anchor="middle" fill="#FFFFFF" font-size="6.25pt" font-weight="600" id="fig-44-007">Hit 38</text>
+<text x="79" y="90.293333" text-anchor="middle" fill="#FFFFFF" font-size="6.2pt" font-weight="450" id="fig-44-008">Miss 12</text>
+<text x="79" y="109.333333" text-anchor="middle" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-44-009">A</text>
+<rect x="138" y="21.333333" width="69.466667" height="34.486667" fill="#007B72" rx="0" opacity="1" id="fig-44-010"/>
+<rect x="138" y="56.486667" width="69.466667" height="39.513333" fill="#4459A0" rx="0" opacity="1" id="fig-44-011"/>
+<text x="173.4" y="41.58" text-anchor="middle" fill="#FFFFFF" font-size="6.25pt" font-weight="600" id="fig-44-012">Hit 14</text>
+<text x="173.4" y="79.246667" text-anchor="middle" fill="#FFFFFF" font-size="6.2pt" font-weight="450" id="fig-44-013">Miss 16</text>
+<text x="173.4" y="109.333333" text-anchor="middle" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-44-014">B</text>
+<rect x="208.8" y="21.333333" width="45.866667" height="21.933333" fill="#007B72" rx="0" opacity="1" id="fig-44-015"/>
+<rect x="208.8" y="43.933333" width="45.866667" height="52.066667" fill="#4459A0" rx="0" opacity="1" id="fig-44-016"/>
+<text x="232.4" y="35.3" text-anchor="middle" fill="#FFFFFF" font-size="6.25pt" font-weight="600" id="fig-44-017">Hit 6</text>
+<text x="232.4" y="72.966667" text-anchor="middle" fill="#FFFFFF" font-size="6.2pt" font-weight="450" id="fig-44-018">Miss 14</text>
+<text x="232.4" y="109.333333" text-anchor="middle" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-44-019">C</text>
+</svg>

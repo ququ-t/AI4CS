@@ -1,0 +1,84 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" contour plot loss landscape deep learning models 3D landscape training ICLR",
+      "site:openaccess.thecvf.com/content/ \"Figure 1. The contour\" loss landscape contours loss surfaces (a) (b) learning neural network",
+      "\"Figure 1: Contour plots\" contours landscape training loss neural networks loss landscapes site:proceedings.neurips.cc",
+      "site:aclanthology.org \"Figure 1:\" \"contours\" parameters experiments curves performance model results figure analysis",
+      "\"Figure 1\" \"2D loss landscape\" contour \"Figure 1\" site:openreview.net training models 2d optimization contour loss",
+      "\"Figure 1\" \"contour\" parameter landscape \"Figure 1:\" site:proceedings.mlr.press loss contours objective function real training models deep neural network weights",
+      "site:openaccess.thecvf.com \"Figure 1\" \"contour plots\" visualization models loss landscapes noisy learning rate 2025"
+    ],
+    "notes": "检索权重截面、等损失边界和图像识别。排除仅有概念图或物体轮廓的候选。核对 ICML 首页双极小值之间的训练损失切片。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Essentially No Barriers in Neural Network Energy Landscape",
+        "venue": "ICML",
+        "year": 2018,
+        "url": "https://proceedings.mlr.press/v80/draxler18a.html",
+        "pdf": "https://proceedings.mlr.press/v80/draxler18a/draxler18a.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 左部等值带",
+        "image": "teaser/23_2018_Path_F1L.png",
+        "analysis": "teaser/23_2018_Path_F1L.md",
+        "bbox_pt": [
+          307,
+          312,
+          462.65,
+          458
+        ],
+        "original_pdf_crop": "teaser/23_2018_Path_F1L.pdf",
+        "full_image": "teaser/23_2018_Path_F1L_full.png"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:proceedings.neurips.cc loss landscape contours loss grid visualization loss surface neural experiments contour plot",
+      "site:openaccess.thecvf.com \"Figure 1. Loss landscapes\" contour losses neural weights flat optimizer Hessian SAM loss \"2D\""
+    ],
+    "notes": "核对 ACL 算力与效果等值图及 NeurIPS 网络损失实测图。前者带采样点，后者有原值标签并便于比较几何。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Inference Compute-Optimal Video Vision Language Models",
+        "venue": "ACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.acl-long.117/",
+        "pdf": "https://aclanthology.org/2025.acl-long.117.pdf",
+        "page": 5,
+        "figure": "Figure 1 · 三幅等性能线",
+        "image": "experiments/23_2025_ComputeVideo_F1.png",
+        "analysis": "experiments/23_2025_ComputeVideo_F1.md",
+        "bbox_pt": [
+          62,
+          64,
+          528,
+          212
+        ],
+        "original_pdf_crop": "experiments/23_2025_ComputeVideo_F1.pdf"
+      },
+      {
+        "match": "strict",
+        "title": "Visualizing the Loss Landscape of Neural Nets",
+        "venue": "NeurIPS",
+        "year": 2018,
+        "url": "https://proceedings.neurips.cc/paper_files/paper/2018/hash/a41b3bb3e6b050b6c9067c67f663b915-Abstract.html",
+        "pdf": "https://proceedings.neurips.cc/paper_files/paper/2018/file/a41b3bb3e6b050b6c9067c67f663b915-Paper.pdf",
+        "page": 7,
+        "figure": "Figure 5 · 六个截面",
+        "image": "experiments/23_2018_Landscape_F5.png",
+        "analysis": "experiments/23_2018_Landscape_F5.md",
+        "bbox_pt": [
+          126,
+          64,
+          474,
+          248
+        ],
+        "original_pdf_crop": "experiments/23_2018_Landscape_F5.pdf",
+        "detail_image": "experiments/23_2018_Landscape_F5_detail.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="dumbbell" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Dumbbell plot</title><desc>Example 03. Illustrative data only. Original physical size 207 × 92 pt. 哑铃图。每行一个条件，两个点是同一量纲下的基线和本文值，连线只连接该行的一对观测。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-03-003">Score (%) ↑</text>
+<rect x="185.333333" y="4.666667" width="5.333333" height="5.333333" fill="#4459A0" rx="0" opacity="1" id="fig-03-004"/>
+<circle cx="234.666667" cy="7.333333" r="2.866667" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-03-005"/>
+<text x="194" y="10" text-anchor="start" fill="#476076" font-size="6.2pt" font-weight="500" id="fig-03-006">Ref.</text>
+<text x="240.666667" y="10" text-anchor="start" fill="#476076" font-size="6.2pt" font-weight="500" id="fig-03-007">New</text>
+<line x1="49.333333" x2="49.333333" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-03-008"/>
+<text x="49.333333" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-03-009">30</text>
+<line x1="100.833333" x2="100.833333" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-03-010"/>
+<text x="100.833333" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-03-011">45</text>
+<line x1="152.333333" x2="152.333333" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-03-012"/>
+<text x="152.333333" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-03-013">60</text>
+<line x1="203.833333" x2="203.833333" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-03-014"/>
+<text x="203.833333" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-03-015">75</text>
+<line x1="255.333333" x2="255.333333" y1="18.666667" y2="100" stroke="#D9E3E8" stroke-width="0.666667" id="fig-03-016"/>
+<text x="255.333333" y="112" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-03-017">90</text>
+<text x="41.333333" y="31.5" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-03-018">Set 1</text>
+<text x="41.333333" y="51.833333" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-03-019">Set 2</text>
+<text x="41.333333" y="72.166667" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-03-020">Set 3</text>
+<text x="41.333333" y="92.5" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-03-021">Set 4</text>
+<line x1="90.533333" x2="166.066667" y1="28.833333" y2="28.833333" stroke="#94A5BC" stroke-width="2" id="fig-03-022"/>
+<rect x="87.533333" y="25.833333" width="6" height="6" fill="#4459A0" rx="0" opacity="1" id="fig-03-023"/>
+<circle cx="166.066667" cy="28.833333" r="3.466667" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-03-024"/>
+<line x1="128.3" x2="214.133333" y1="49.166667" y2="49.166667" stroke="#94A5BC" stroke-width="2" id="fig-03-025"/>
+<rect x="125.3" y="46.166667" width="6" height="6" fill="#4459A0" rx="0" opacity="1" id="fig-03-026"/>
+<circle cx="214.133333" cy="49.166667" r="3.466667" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-03-027"/>
+<line x1="172.933333" x2="148.9" y1="69.5" y2="69.5" stroke="#94A5BC" stroke-width="2" id="fig-03-028"/>
+<rect x="169.933333" y="66.5" width="6" height="6" fill="#4459A0" rx="0" opacity="1" id="fig-03-029"/>
+<circle cx="148.9" cy="69.5" r="3.466667" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-03-030"/>
+<line x1="193.533333" x2="231.3" y1="89.833333" y2="89.833333" stroke="#94A5BC" stroke-width="2" id="fig-03-031"/>
+<rect x="190.533333" y="86.833333" width="6" height="6" fill="#4459A0" rx="0" opacity="1" id="fig-03-032"/>
+<circle cx="231.3" cy="89.833333" r="3.466667" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-03-033"/>
+</svg>

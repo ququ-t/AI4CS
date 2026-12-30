@@ -1,0 +1,58 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"bubble area\" model parameters accuracy inference latency CVPR 2025",
+      "site:openaccess.thecvf.com \"area of each circle\" accuracy parameters FLOPs performance \"Figure\" models"
+    ],
+    "notes": "核对 CVPR 与 WACV 原图和尺寸图例。HCCNet 图注称面积与运算量成正比，但按图中 68.0G 与 33.5G 两个圆的直径比存在疑问，未作严格例。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "MambaOut: Do We Really Need Mamba for Vision?",
+        "venue": "CVPR",
+        "year": 2025,
+        "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yu_MambaOut_Do_We_Really_Need_Mamba_for_Vision_CVPR_2025_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1(b) · 右图",
+        "image": "teaser/17_2025_MambaOut_F1b.png",
+        "analysis": "teaser/17_2025_MambaOut_F1b.md",
+        "bbox_pt": [
+          317,
+          227,
+          554,
+          434
+        ],
+        "original_pdf_crop": "teaser/17_2025_MambaOut_F1b.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:openaccess.thecvf.com \"area of\" \"bubbles\" parameter accuracy comparison model figure results model sizes",
+      "site:aclanthology.org \"area of the bubbles\" \"Figure\" performance accuracy size model parameters"
+    ],
+    "notes": "沿模型规模、参数量和运算量检索到 CVPR 正文面积编码。仅将图文明示面积语义、给出多档大小图例的原图作为核心。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Gate-Shift Networks for Video Action Recognition",
+        "venue": "CVPR",
+        "year": 2020,
+        "url": "https://openaccess.thecvf.com/content_CVPR_2020/html/Sudhakaran_Gate-Shift_Networks_for_Video_Action_Recognition_CVPR_2020_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content_CVPR_2020/papers/Sudhakaran_Gate-Shift_Networks_for_Video_Action_Recognition_CVPR_2020_paper.pdf",
+        "page": 8,
+        "figure": "Figure 7 · 单图与点径图例",
+        "image": "experiments/17_2020_GSM_F7.png",
+        "analysis": "experiments/17_2020_GSM_F7.md",
+        "bbox_pt": [
+          46,
+          219,
+          295,
+          399
+        ],
+        "original_pdf_crop": "experiments/17_2020_GSM_F7.pdf"
+      }
+    ]
+  }
+}

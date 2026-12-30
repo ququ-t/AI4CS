@@ -1,0 +1,95 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" ablation study \"combinations\" checkbox module components performance bar plot deep learning CVPR",
+      "\"Figure 1\" \"ablation\" \"combinations\" scores checkmark visually check matrix bar scores site:aclanthology.org",
+      "\"Figure 1\" Performance \"ablation study\" \"ablation\" bar chart component contributions GPT accuracy matrix pdf site:openaccess.thecvf.com",
+      "\"combinations\" component \"ablation studies\" ablation matrix \"bars\" performance deep learning \"Figure 1\" paper \"bar\" research",
+      "site:openaccess.thecvf.com \"ablation\" matrix combinations tested with checkmarks components performance bars \"Figure 1\" impact of each component performance bar"
+    ],
+    "notes": "检索 CVF、ACL 首图中的组件组合、勾选矩阵与结果条。多为摘要后的框图、独立柱图或补充材料中的效果表，未见首页开关列与条形共行。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"ablation\" \"UpSet plot\" component combination performance bar plot accuracy neural network experiments",
+      "\"upset plot\" \"performance\" \"ablation\" combinations accuracy models site:arxiv.org",
+      "site:openaccess.thecvf.com \"ablation studies\" \"bar chart\" \"combinations\" network component combinations ablation study charts",
+      "\"Ablation\" \"bar plots\" accuracy \"combination\" component \"UpSet\" impact ablation combinations performance model filetype:pdf",
+      "\"Checkmarks\" \"bar chart\" model performance different combinations components ablation results loss accuracy model \"Figure\" \"Checkmarks\" model paper filetype:pdf",
+      "site:aclanthology.org 2026 OCP PP calibration LLAMA \"probe\" pruning 6114",
+      "\"UpSet plot\" \"accuracy\" \"combinations\" \"models\" bar model prediction performance skill neural networks classification \"feature combinations\" models upset plot PR AUC filetype:pdf",
+      "\"UpSet plot\" \"accuracy\" models \"accuracy\" \"combinations\" \"feature\" performance height plot bars combination model accuracy best model site:nature.com",
+      "\"UpSet plot\" AUC \"model performance\" combination of predictors \"AUC\" top bars performance site:pmc.ncbi.nlm.nih.gov",
+      "\"ablation\" \"upset plot\" performance contribution combination machine learning feature models combinations classification precision accuracy results accuracy combinations baseline",
+      "site:pmc.ncbi.nlm.nih.gov \"Upset\" \"AUC\" \"bars represent\" performance combinations models numerical bars AUC model performance top bar plot Upset",
+      "\"UpSet plots\" \"AUC values\" combinations \"top\" predictors models plot bars area under curve performances ablation combinations feature modalities model prediction candidate model",
+      "\"upset plot\" \"AUROC\" \"bar chart\" combination predictors \"performance\" variables site:arxiv.org accuracy feature importance modality combinations values prediction",
+      "\"UpSet plot\" \"R²\" \"performance\" combinations predictor variable performance feature subset selection performance metric bars site:mdpi.com"
+    ],
+    "notes": "检查 OCP 表 3、WACV 2025 图 4、CVPR 2026 TableMix 和 LOREAL 正文。数值表没有实测条，组合柱未提供开关矩阵。分别作相近案例。 跨学科检索另找到用 8 个输入开关和 ROC AUC 柱逐列对应的转置实证图，按图注核对其单位，排除纯集合计数。",
+    "items": [
+      {
+        "match": "related",
+        "title": "OCP: Outlier-Centric Probing for Dynamic Structured Pruning of LLMs",
+        "venue": "ACL",
+        "year": 2026,
+        "url": "https://aclanthology.org/2026.acl-long.276/",
+        "pdf": "https://aclanthology.org/2026.acl-long.276.pdf",
+        "page": 7,
+        "figure": "Table 3 · 两项组件开关",
+        "image": "experiments/19_2026_OCP_T3.png",
+        "analysis": "experiments/19_2026_OCP_T3.md",
+        "bbox_pt": [
+          69,
+          419,
+          293,
+          478
+        ],
+        "original_pdf_crop": "experiments/19_2026_OCP_T3.pdf"
+      },
+      {
+        "match": "related",
+        "title": "Distilling Aggregated Knowledge for Weakly-Supervised Video Anomaly Detection",
+        "venue": "WACV",
+        "year": 2025,
+        "url": "https://openaccess.thecvf.com/content/WACV2025/html/Dalvi_Distilling_Aggregated_Knowledge_for_Weakly-Supervised_Video_Anomaly_Detection_WACV_2025_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/WACV2025/papers/Dalvi_Distilling_Aggregated_Knowledge_for_Weakly-Supervised_Video_Anomaly_Detection_WACV_2025_paper.pdf",
+        "page": 7,
+        "figure": "Figure 4 · 特征组合效果",
+        "image": "experiments/19_2025_DAKD_F4.png",
+        "analysis": "experiments/19_2025_DAKD_F4.md",
+        "bbox_pt": [
+          47,
+          67,
+          292,
+          199
+        ],
+        "original_pdf_crop": "experiments/19_2025_DAKD_F4.pdf"
+      },
+      {
+        "match": "strict",
+        "title": "Combining mucosal microbiome and host multi-omics data shows prognostic potential in paediatric ulcerative colitis",
+        "venue": "Nature Communications",
+        "year": 2025,
+        "url": "https://www.nature.com/articles/s41467-025-62533-z",
+        "pdf": "https://www.nature.com/articles/s41467-025-62533-z.pdf",
+        "page": 10,
+        "figure": "Figure 6A · 输入开关与测得的 ROC AUC",
+        "image": "experiments/19_2025_DataCombination_F6A.png",
+        "analysis": "experiments/19_2025_DataCombination_F6A.md",
+        "bbox_pt": [
+          65,
+          46,
+          330,
+          334
+        ],
+        "original_pdf_crop": "experiments/19_2025_DataCombination_F6A.pdf",
+        "full_image": "experiments/19_2025_DataCombination_F6A_full.png",
+        "recommended": true,
+        "recommendation_reason": "下方开关矩阵每列是一种组件组合，与上方同列得分逐一对齐。只借鉴列对应，原图柱轴有截断，新稿应从零起柱或改用点位。",
+        "recommended_view": "experiments/19_2025_DataCombination_F6A.png"
+      }
+    ]
+  }
+}

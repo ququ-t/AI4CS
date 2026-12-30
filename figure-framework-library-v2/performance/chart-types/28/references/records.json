@@ -1,0 +1,36 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"raincloud plot\" distribution performance models scores machine learning filetype:pdf",
+      "\"Figure 1: Raincloud\" performance models distribution site:arxiv.org filetype:pdf",
+      "\"Exploring classification, clustering, and its limits\" Roshan Springer conference"
+    ],
+    "notes": "检索首页 raincloud、半小提琴及评分分布。实测 INLG 的准确率雨云在第 6 页，AACL 的逐域分布在附录，均未计首页。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"raincloud plots\" model performance accuracy experiment comparison filetype:pdf",
+      "\"Figure 1: Raincloud\" distribution scores site:aclanthology.org filetype:pdf",
+      "\"raincloud plot\" computer science time participants performance site:proceedings.mlr.press OR site:aclanthology.org OR site:openaccess.thecvf.com filetype:pdf"
+    ],
+    "notes": "新近 INLG 长文明确交代三层。另核读 IWANN 2019 Figure 5 误差分布，保留近期正式长文。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Can we use LLMs to generate data-driven patient narratives? A multi-method exploration in the oncology domain",
+        "venue": "INLG",
+        "year": 2026,
+        "url": "https://aclanthology.org/2026.inlg-long.13/",
+        "pdf": "https://aclanthology.org/2026.inlg-long.13.pdf",
+        "page": 6,
+        "figure": "Figure 2",
+        "image": "experiments/28_2026_Narratives_F2.png",
+        "analysis": "experiments/28_2026_Narratives_F2.md",
+        "recommended": true,
+        "recommendation_reason": "各行上侧的半密度、箱线和原始观测标记共用准确率横轴，可同时看分布形状、中心与离散程度。只在同一观测口径下对齐。",
+        "recommended_view": "experiments/28_2026_Narratives_F2.png"
+      }
+    ]
+  }
+}

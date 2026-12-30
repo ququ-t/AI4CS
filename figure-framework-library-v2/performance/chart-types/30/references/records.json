@@ -1,0 +1,36 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"paired\" \"Gardner-Altman\" scores performance experiment filetype:pdf",
+      "\"paired mean difference\" \"accuracy\" \"paired\" scores machine learning site:frontiersin.org filetype:pdf",
+      "\"paired mean difference\" accuracy high low \"bootstrap\" task accuracy site:frontiersin.org filetype:pdf"
+    ],
+    "notes": "按配对均差和 Gardner–Altman 搜索首页。Cambridge 期刊的 Figure 1 在物理第 13 页，Web 学习实验在第 8 页。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"paired\" \"Gardner-Altman\" \"accuracy\" performance filetype:pdf",
+      "\"Gardner-Altman\" scores \"paired\" filetype:pdf site:arxiv.org",
+      "\"Gardner-Altman\" reaction time paired differences experiment accuracy psychology site:link.springer.com"
+    ],
+    "notes": "优先保留有正确率、同一批测试者的成对原值及均差区间的实测图。未计只画成对均值的哑铃图。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Spacing, Feedback, and Testing Boost Vocabulary Learning in a Web Application",
+        "venue": "Frontiers in Psychology",
+        "year": 2021,
+        "url": "https://doi.org/10.3389/fpsyg.2021.757262",
+        "pdf": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2021.757262/pdf",
+        "page": 8,
+        "figure": "Figure 5A",
+        "image": "experiments/30_2021_Learning_F5A.png",
+        "analysis": "experiments/30_2021_Learning_F5A.md",
+        "recommended": true,
+        "recommendation_reason": "看 A 的上下两层。上层连接每个对象的一对结果，下层用独立差值轴显示均差、区间、重采样分布和零线。只读个体变化可选 06。",
+        "recommended_view": "experiments/30_2021_Learning_F5A.png"
+      }
+    ]
+  }
+}

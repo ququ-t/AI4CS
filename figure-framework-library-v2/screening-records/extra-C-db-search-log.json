@@ -1,0 +1,178 @@
+{
+  "task": "新增2025–2026正式主会首页C问题解决型原图，数据库优先",
+  "date": "2026-12-08",
+  "scope_note": "用户最新限定新增仅2025–2026；原有2024保留。正式收录只有SQLStorm，未将纯流程、纯图表、后页图或教程/演示充入C。",
+  "deduplication_sources": [
+    "figure-framework-library-v2/manifest.jsonl",
+    "screening-records/A-search-log.json",
+    "screening-records/B-search-log.json",
+    "screening-records/C-search-log.json",
+    "screening-records/D-search-log.json"
+  ],
+  "search_queries": [
+    "site:vldb.org/pvldb/vol18 \"Figure 1\" \"bottleneck\"",
+    "site:vldb.org/pvldb/vol19 \"Figure 1\" \"performance\"",
+    "\"SIGMOD\" \"2025\" \"Figure 1\" \"bottleneck\"",
+    "\"KDD 2025\" \"Figure 1\" \"motivation\"",
+    "site:vldb.org/pvldb/vol18 \"Figure 1\" \"our approach\"",
+    "\"PVLDB, 18\" \"Figure 1\" \"comparison\" \"speedup\"",
+    "\"KDD 2026\" \"Figure 1\" \"bottleneck\"",
+    "\"ICDE 2025\" \"Figure 1\" \"improvement\"",
+    "site:vldb.org/pvldb/vol18 \"Figure 1\" \"approaches\"",
+    "site:vldb.org/pvldb/vol19 \"Figure 1\" \"Overview\"",
+    "\"SQLStorm\" \"VLDB 2025\""
+  ],
+  "candidates": [
+    {
+      "paper_title": "SQLStorm: Taking Database Benchmarking into the LLM Era",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p4144-schmidt.pdf",
+      "decision": "accepted",
+      "reason": "首页完整图具体呈现模板生成覆盖多样性瓶颈、LLM+schema与可执行性过滤设计，以及不同执行计划和轨迹的实际量化改善。",
+      "screening_stage": "downloaded_rendered_first_page_and_final_crop",
+      "cached_pdf": null,
+      "first_page_image": null,
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "SunStorm: Geographically distributed transactions over Aurora-style systems",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p5555-nilangekar.pdf",
+      "decision": "excluded",
+      "reason": "首页Figure1只有吞吐与延迟性能对比，没有针对设计。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "cached_pdf": null,
+      "first_page_image": null,
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "Esc: An Early-Stopping Checker for Budget-aware Index Tuning",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p1278-wu.pdf",
+      "decision": "excluded",
+      "reason": "首页Figure1是成本驱动索引调优架构，没有量化改善或新早停设计。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "cached_pdf": null,
+      "first_page_image": null,
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "ZipFlow: a Compiler-based Framework to Unleash Compressed Data Movement for Modern GPUs",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p3888-yeo.pdf",
+      "decision": "excluded",
+      "reason": "首页只有正文，没有Figure1；正文对后页图的引用不能替代首页图。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "cached_pdf": null,
+      "first_page_image": null,
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "How to Write to SSDs",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p1469-lee.pdf",
+      "decision": "excluded",
+      "reason": "首页Figure1仅写放大分解和吞吐柱图，缺少可理解的针对机制。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "cached_pdf": null,
+      "first_page_image": null,
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "Enhancing Transaction Processing through Indirection Skipping",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p4104-otaki.pdf",
+      "decision": "excluded",
+      "reason": "首页Figure1有竞争点和跳过间接层的设计，但图内没有量化实验。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "cached_pdf": null,
+      "first_page_image": null,
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "SafeLoad: Efficient Admission Control Framework for Identifying Memory-Overloading Queries in Cloud Data Warehouses",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p713-li.pdf",
+      "decision": "excluded",
+      "reason": "首页Figure1有失败问题和查询分流设计、定性改善，但图内缺少清楚量化证据；摘要数字不搬入图内。",
+      "screening_stage": "downloaded_rendered_first_page",
+      "cached_pdf": null,
+      "first_page_image": null,
+      "first_page_visually_reviewed": true
+    },
+    {
+      "paper_title": "Accelerating Subgraph Matching through Fine-grained and Powerful Equivalences",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p3896-zheng.pdf",
+      "decision": "excluded",
+      "reason": "官方PDF检索的首页Figure1为query/data graph运行例；未构成问题-针对设计-量化改善复合图。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "Efficient Maintenance of 2-Hop Labeling Index on Dynamic Small-World Graphs",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p2005-zeng.pdf",
+      "decision": "excluded",
+      "reason": "官方PDF检索的首页Figure1是两个图结构例，无清楚量化改善。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "Selective Late Materialization",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p4616-liu.pdf",
+      "decision": "excluded",
+      "reason": "检索到的Figure1在PDF第二页，且是乱序探测问题示例；不满足首页完整复合图。",
+      "screening_stage": "official_pdf_web_page2_text"
+    },
+    {
+      "paper_title": "Data Management for Agentic Memory: Foundations, Systems, and Challenges",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p4888-li.pdf",
+      "decision": "excluded",
+      "reason": "教程/综述式分层框架，无图内量化改善；不作为主会研究论文C例。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "Demystifying and Improving Lazy Promotion in Cache Eviction",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p549-yang.pdf",
+      "decision": "excluded",
+      "reason": "官方PDF检索的Figure1为两张散点性能图，缺少可理解的针对设计。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "Large Language Models for Spatial Analysis Queries",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p5451-mokbel.pdf",
+      "decision": "excluded",
+      "reason": "Tutorial，图为研究分类概览，不是问题解决与量化证据复合图。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "Enter the Warp: Fast and Adaptive Data Transfer with XDBC",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p5315-gavriilidis.pdf",
+      "decision": "excluded",
+      "reason": "演示论文，首页图是异构拓扑/应用分类示意，缺少量化改善。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "BIRDIE: Natural Language-Driven Table Discovery Using Differentiable Search Index",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p2070-gao.pdf",
+      "decision": "excluded",
+      "reason": "首页Figure1是表发现查询与结果示例，缺少同图针对设计和量化改善。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "Opening The Black-Box: Explaining Learned Cost Models For Databases",
+      "pdf_url": "https://www.vldb.org/pvldb/vol18/p5255-heinrich.pdf",
+      "decision": "excluded",
+      "reason": "演示论文的首页例有预测误差与节点解释分数，但没有改善后的量化证据，不能把解释分数当实验改善。",
+      "screening_stage": "official_pdf_web_first_page_text"
+    },
+    {
+      "paper_title": "Terabyte-Scale Analytics in the Blink of an Eye",
+      "pdf_url": "https://www.vldb.org/pvldb/vol19/p141-sen.pdf",
+      "decision": "duplicate",
+      "reason": "已在现有正式库A类，本轮不重复收集。",
+      "screening_stage": "existing_manifest"
+    }
+  ],
+  "accepted_count": 1,
+  "downloaded_and_visually_reviewed_first_pages": 7,
+  "official_confirmation": {
+    "paper_title": "SQLStorm: Taking Database Benchmarking into the LLM Era",
+    "url": "https://vldb.org/2025/?program-schedule-2025=",
+    "session": "Research 44: Database Engine Performance and Manageability I",
+    "conference_year": 2025,
+    "publication_year": 2025,
+    "cached_page": "VLDB2025-main-conference-schedule.html"
+  },
+  "verification_note": "7份本地PDF已逐张实际查看首页；其余明确标注为官方PDF网页文字/图描述初筛，未虚称本地视觉检查。"
+}

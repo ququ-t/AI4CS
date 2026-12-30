@@ -1,0 +1,37 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"ROC curves\" detection site:openaccess.thecvf.com filetype:pdf",
+      "\"Figure 1: ROC\" detection site:aclanthology.org filetype:pdf",
+      "\"Figure 1\" \"ROC\" low FPR site:openaccess.thecvf.com/content/ICCV2025/papers OR site:openaccess.thecvf.com/content/CVPR2024/papers filetype:pdf",
+      "\"Figure 1\" \"ROC\" \"true positive rate\" site:proceedings.neurips.cc/paper_files filetype:pdf -supplemental",
+      "\"Figure 1.\" \"ROC curve\" face detection site:openaccess.thecvf.com -supplemental -supplementary filetype:pdf"
+    ],
+    "notes": "检索 CVPR、ICCV、PMLR、ACL 及 TACL。CVPR 稀有类首页是排序示意加汇总值，TACL 的 Figure 1 实际在第 7 页，两者均不计首页 ROC。补查 NeurIPS 相关 PDF，首页无对应曲线。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"ROC curves\" FPR TPR detection site:aclanthology.org filetype:pdf",
+      "\"Figure 1: ROC\" detection evaluation site:proceedings.mlr.press filetype:pdf"
+    ],
+    "notes": "EMNLP 2025 正文 Figure 2 明确横纵轴、正类及固定 TPR 比较。排除只有 AUROC 总分的候选。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Rule Discovery for Natural Language Inference Data Generation Using Out-of-Distribution Detection",
+        "venue": "EMNLP",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.emnlp-main.1319/",
+        "pdf": "https://aclanthology.org/2025.emnlp-main.1319.pdf",
+        "page": 6,
+        "figure": "Figure 2",
+        "image": "experiments/38_2025_RuleDiscovery_F2.png",
+        "analysis": "experiments/38_2025_RuleDiscovery_F2.md",
+        "recommended": true,
+        "recommendation_reason": "用假阳性率和真阳性率构成两轴，每条线对应一个评分策略的阈值扫描。对角虚线提供随机判别参照，先核定正类再比较。",
+        "recommended_view": "experiments/38_2025_RuleDiscovery_F2.png"
+      }
+    ]
+  }
+}

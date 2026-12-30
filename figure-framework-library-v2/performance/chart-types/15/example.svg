@@ -1,0 +1,42 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="parallel_coordinates" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Parallel coordinates</title><desc>Example 15. Illustrative data only. Original physical size 207 × 92 pt. 平行坐标图。每轴一个指标，同一配置的值连接成一条折线。各轴写范围与方向，突出少量配置，其余减淡。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-15-003">Normalized utility ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-15-004">0 – 1 on each axis</text>
+<line x1="29.333333" x2="29.333333" y1="20.666667" y2="96.666667" stroke="#94A5BC" stroke-width="1" id="fig-15-005"/>
+<text x="29.333333" y="110.666667" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-15-006">Quality</text>
+<text x="21.333333" y="23.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-15-007">1</text>
+<text x="21.333333" y="98.666667" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-15-008">0</text>
+<line x1="82" x2="82" y1="20.666667" y2="96.666667" stroke="#94A5BC" stroke-width="1" id="fig-15-009"/>
+<text x="82" y="110.666667" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-15-010">Speed</text>
+<line x1="134.666667" x2="134.666667" y1="20.666667" y2="96.666667" stroke="#94A5BC" stroke-width="1" id="fig-15-011"/>
+<text x="134.666667" y="110.666667" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-15-012">Memory</text>
+<line x1="187.333333" x2="187.333333" y1="20.666667" y2="96.666667" stroke="#94A5BC" stroke-width="1" id="fig-15-013"/>
+<text x="187.333333" y="110.666667" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-15-014">Stability</text>
+<line x1="240" x2="240" y1="20.666667" y2="96.666667" stroke="#94A5BC" stroke-width="1" id="fig-15-015"/>
+<text x="240" y="110.666667" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-15-016">Scale</text>
+<path d="M29.333333,58.666667 L82,29.026667 L134.666667,66.266667 L187.333333,41.186667 L240,42.706667" stroke="#94A5BC" stroke-width="1.066667" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-15-017"/>
+<circle cx="29.333333" cy="58.666667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-018"/>
+<circle cx="82" cy="29.026667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-019"/>
+<circle cx="134.666667" cy="66.266667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-020"/>
+<circle cx="187.333333" cy="41.186667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-021"/>
+<circle cx="240" cy="42.706667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-022"/>
+<path d="M29.333333,76.146667 L82,72.346667 L134.666667,42.706667 L187.333333,67.786667 L240,50.306667" stroke="#94A5BC" stroke-width="1.066667" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-15-023"/>
+<circle cx="29.333333" cy="76.146667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-024"/>
+<circle cx="82" cy="72.346667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-025"/>
+<circle cx="134.666667" cy="42.706667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-026"/>
+<circle cx="187.333333" cy="67.786667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-027"/>
+<circle cx="240" cy="50.306667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-028"/>
+<path d="M29.333333,43.466667 L82,70.066667 L134.666667,54.106667 L187.333333,37.386667 L240,66.266667" stroke="#94A5BC" stroke-width="1.066667" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-15-029"/>
+<circle cx="29.333333" cy="43.466667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-030"/>
+<circle cx="82" cy="70.066667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-031"/>
+<circle cx="134.666667" cy="54.106667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-032"/>
+<circle cx="187.333333" cy="37.386667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-033"/>
+<circle cx="240" cy="66.266667" r="2.133333" fill="#94A5BC" stroke="none" stroke-width="0.666667" id="fig-15-034"/>
+<path d="M29.333333,35.866667 L82,50.306667 L134.666667,30.546667 L187.333333,45.746667 L240,27.506667" stroke="#007B72" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-15-035"/>
+<circle cx="29.333333" cy="35.866667" r="2.133333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-15-036"/>
+<circle cx="82" cy="50.306667" r="2.133333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-15-037"/>
+<circle cx="134.666667" cy="30.546667" r="2.133333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-15-038"/>
+<circle cx="187.333333" cy="45.746667" r="2.133333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-15-039"/>
+<circle cx="240" cy="27.506667" r="2.133333" fill="#007B72" stroke="none" stroke-width="0.666667" id="fig-15-040"/>
+<text x="254.666667" y="29.333333" text-anchor="start" fill="#007B72" font-size="6pt" font-weight="600" id="fig-15-041">New</text>
+</svg>

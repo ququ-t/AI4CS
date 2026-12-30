@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="ABCD_01_layout" viewBox="0 0 504 288" width="504pt" height="288pt">
+  <rect id="canvas_background" width="504" height="288" fill="#FFFFFF"/>
+  <g id="panel_a">
+    <g id="a_group_header">
+      <text id="a_index" x="6" y="14.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(a)</text>
+      <text id="a_title" x="22" y="14.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Bottlenecks</text>
+    </g>
+    <rect x="6" y="23" width="110" height="159" rx="0" id="a_content" fill="#F5F8FA" stroke="#D3E0E5" stroke-width="0.6" stroke-linejoin="round" stroke-dasharray="2.4 1.8"/>
+  </g>
+  <g id="panel_b">
+    <g id="b_group_header">
+      <text id="b_index" x="124" y="14.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(b)</text>
+      <text id="b_title" x="140" y="14.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Core method</text>
+    </g>
+    <rect x="124" y="23" width="256" height="159" rx="0" id="b_content" fill="#F5F8FA" stroke="#D3E0E5" stroke-width="0.6" stroke-linejoin="round" stroke-dasharray="2.4 1.8"/>
+  </g>
+  <g id="panel_c">
+    <g id="c_group_header">
+      <text id="c_index" x="388" y="14.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(c)</text>
+      <text id="c_title" x="404" y="14.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Capabilities</text>
+    </g>
+    <rect x="388" y="23" width="110" height="159" rx="0" id="c_content" fill="#F5F8FA" stroke="#D3E0E5" stroke-width="0.6" stroke-linejoin="round" stroke-dasharray="2.4 1.8"/>
+  </g>
+  <g id="panel_d">
+    <g id="d_group_header">
+      <text id="d_index" x="6" y="202.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(d)</text>
+      <text id="d_title" x="22" y="202.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Experimental evidence</text>
+    </g>
+    <rect x="6" y="211" width="492" height="72" rx="0" id="d_content" fill="#F5F8FA" stroke="#D3E0E5" stroke-width="0.6" stroke-linejoin="round" stroke-dasharray="2.4 1.8"/>
+  </g>
+  <g id="panel_layout">
+    <g id="layout_group_rules">
+      <path d="M120 5 L120 181" id="sep_0" fill="none" stroke="#CBD9DF" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M384 5 L384 181" id="sep_1" fill="none" stroke="#CBD9DF" stroke-width="0.6" stroke-linejoin="round"/>
+      <path d="M6 187 L498 187" id="sep_evidence" fill="none" stroke="#96AEB9" stroke-width="0.72" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="numeric_matrix" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Numeric results table</title><desc>Illustrative data only. 纯数值矩阵／数值表格。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-V01-002">F1 and latency</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-V01-003">Bold = best in column</text>
+<line x1="5.333333" x2="270" y1="20" y2="20" stroke="#94A5BC" stroke-width="0.866667" id="fig-V01-004"/>
+<text x="10.666667" y="34.666667" text-anchor="start" fill="#476076" font-size="6.5pt" font-weight="570" id="fig-V01-005">Method</text>
+<text x="162" y="34.666667" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="570" id="fig-V01-006">F1 (%) ↑</text>
+<text x="258" y="34.666667" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="570" id="fig-V01-007">Latency (ms) ↓</text>
+<line x1="5.333333" x2="270" y1="41.333333" y2="41.333333" stroke="#D9E3E8" stroke-width="0.666667" id="fig-V01-008"/>
+<text x="10.666667" y="57.333333" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="530" id="fig-V01-009">Ref. A</text>
+<text x="162" y="57.333333" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-V01-010">78.2</text>
+<text x="258" y="57.333333" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-V01-011">39</text>
+<line x1="5.333333" x2="270" y1="64" y2="64" stroke="#D9E3E8" stroke-width="0.666667" id="fig-V01-012"/>
+<text x="10.666667" y="80" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="530" id="fig-V01-013">Ref. B</text>
+<text x="162" y="80" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-V01-014">80.1</text>
+<text x="258" y="80" text-anchor="end" fill="#007B72" font-size="6.5pt" font-weight="710" id="fig-V01-015">31</text>
+<line x1="5.333333" x2="270" y1="86.666667" y2="86.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-V01-016"/>
+<text x="10.666667" y="102.666667" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="530" id="fig-V01-017">New</text>
+<text x="162" y="102.666667" text-anchor="end" fill="#007B72" font-size="6.5pt" font-weight="710" id="fig-V01-018">81.3</text>
+<text x="258" y="102.666667" text-anchor="end" fill="#162E43" font-size="6.5pt" font-weight="450" id="fig-V01-019">35</text>
+<line x1="5.333333" x2="270" y1="112" y2="112" stroke="#94A5BC" stroke-width="0.866667" id="fig-V01-020"/>
+</svg>

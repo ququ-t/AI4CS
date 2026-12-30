@@ -1,0 +1,352 @@
+{
+  "objective": "补充C问题-针对性设计-改善型，2025–2026正式主会，PDF第1页同一整幅复合图含具体问题、方法设计、改善与实验量化",
+  "searched_on": "2026-12-08",
+  "previous_search_logs_read": [
+    "screening-records/C-search-log.json",
+    "screening-records/extra-C-ml-search-log.json"
+  ],
+  "candidate_count": 30,
+  "accepted_count": 0,
+  "first_page_locally_rendered_and_visually_reviewed_count": 1,
+  "review_note": "网页检索/解析预筛与本地下载渲染视觉核验分开记录。未核实正式会议归属的候选不视为主会论文。没有为满足数量而把纯结果或后页方法图纳入。根代理已确认SQLStorm与ELVA组成新增C两篇，新增D已有两篇，因而停止本轮扩展。",
+  "candidates": [
+    {
+      "paper_title": "Diffusion Transformers with Representation Autoencoders",
+      "conference": "ICLR",
+      "year": 2026,
+      "status": "excluded",
+      "review_stage": "downloaded_pdf_rendered_and_viewed",
+      "reason": "官方正式PDF已下载，渲染并实际查看第一页；首页Figure 1仅FID与年份/模型的结果散点图，RAE机制仅出现在caption及abstract。图内不含可读的局部问题和针对性设计，不满足C。",
+      "first_page_visually_reviewed": true,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/3c4141c12660ad3625eb4ae845e0a6f9-Paper-Conference.pdf",
+      "official_evidence_url": "https://proceedings.iclr.cc/paper_files/paper/2026/hash/3c4141c12660ad3625eb4ae845e0a6f9-Abstract-Conference.html",
+      "local_pdf": "RAE.pdf",
+      "page1_png": "RAE-page1.png"
+    },
+    {
+      "paper_title": "Representation Alignment for Generation: Training Diffusion Transformers Is Easier Than You Think",
+      "conference": "ICLR",
+      "year": 2025,
+      "status": "excluded",
+      "review_stage": "duplicate_check_and_failed_download",
+      "reason": "根代理确认已作为A类入库，不能重复纳入C。该轮下载IncompleteRead；未将失败下载计为实际视觉核验。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/d9e42b4d7163931f3689d6d6fbaa11d0-Paper-Conference.pdf"
+    },
+    {
+      "paper_title": "When Semantics Mislead Vision: Mitigating Large Multimodal Models Hallucinations in Scene Text Spotting and Understanding",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF网页解析的第一页为标题、作者、摘要和引言，无首页复合图；方法图在后文。未本地下载/视觉核验。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/hash/63b96ace3e28465aff61918e77de2a00-Abstract-Conference.html"
+    },
+    {
+      "paper_title": "Generate, but Verify: Reducing Hallucination in Vision-Language Models with Retrospective Resampling",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF网页解析第一页无图，REVERSE方法图不在第一页；未本地下载/视觉核验。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.neurips.cc/paper_files/paper/2025/file/5eff08bd064f0cdd92182cdf6fd06b99-Paper-Conference.pdf"
+    },
+    {
+      "paper_title": "Safety Mirage: How Spurious Correlations Undermine VLM Safety Fine-Tuning and Can Be Mitigated by Machine Unlearning",
+      "conference": "ICLR",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "网页索引的复合Figure 1位于第2页，即使含偏差诊断与改善bars也不满足首页限制；未本地下载/视觉核验。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"Safety Mirage\" \"Figure 1\" ICLR 2026"
+    },
+    {
+      "paper_title": "CoDiLA: Locally Coherent Parallel Decoding in Diffusion Language Models",
+      "conference": "ICML (claimed; not independently verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "第三方首页图索引显示独立解码不连贯及soft-conditioning/local AR修复示例，但Top1/Top3为预测标签，未见明确实验量化；官方主会归属尚未核实，不推进。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"CoDiLA\" \"Figure 1\" ICML 2026"
+    },
+    {
+      "paper_title": "ProSec: Fortifying Code LLMs with Proactive Security Alignment",
+      "conference": "ICML",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "网页PDF解析Figure 1为第3页方法流程，不符合第一页。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://openreview.net/attachment?id=Ym19zWky7W&name=pdf"
+    },
+    {
+      "paper_title": "KVP: Learning to Evict from Key-Value Cache",
+      "conference": "ICML (claimed; not independently verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "第三方索引呈现travel conversation与future-attention淘汰示例，未确认首页同图含实验量化及正式主会归属；不将未确认候选计为合格。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"KVP: Learning to Evict from Key-Value Cache\" \"Figure 1\""
+    },
+    {
+      "paper_title": "A Hidden Semantic Bottleneck in Conditional Embeddings of Diffusion Transformers",
+      "conference": "ICLR (claimed; official version not verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索到的under-review PDF Figure 1是cosine/nPR等诊断图，没有图内针对性修复方法；未本地下载/视觉核验。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://openreview.net/pdf/c8ce5c42b5f2f68a927d07bf7cd17314efc00eab.pdf"
+    },
+    {
+      "paper_title": "SageAttention3",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索的首页Figure 1为kernel TOPS、端到端时间与视频样例，未含FP4修复/设计机制。不以性能图与gallery代替C。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://openreview.net/pdf?id=JbJVWljk7r"
+    },
+    {
+      "paper_title": "SageAttention2",
+      "conference": "ICML",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索的Figure 1位于第2页，且主要为性能与视频样例；未本地下载/视觉核验。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"SageAttention2\" \"Figure 1\" ICML 2025"
+    },
+    {
+      "paper_title": "ToaSt: Token Channel Selection and Structured Pruning for Efficient ViT",
+      "conference": "ICML (claimed; not independently verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "作者机构博客将MHSA/FFN解耦、FFN冗余与方法总览分别放在Figure 1/2/3；尚无官方PDF证据证明第一页单张图兼具问题、设计、改善和量化，未推进。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://spectrabrain.ai/en/blog_tech/Research/icml2026"
+    },
+    {
+      "paper_title": "Spilled Energy in Large Language Models",
+      "conference": "ICLR",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF网页解析首页为真/假token例子；120/470等数字是问答内容，非实验量化，图内缺少可读设计机制。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/97dc07f1253ab33ee514f395a82fa7cc-Paper-Conference.pdf"
+    },
+    {
+      "paper_title": "Prophet",
+      "conference": "ICLR",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF网页索引Figure 1在第5页，为早期正确答案出现分布；不符合第一页要求。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2026/file/daadbff4d4ea884ca3d9d389a1dfc61c-Paper-Conference.pdf"
+    },
+    {
+      "paper_title": "Learn from Your Mistakes: Self-Correcting Masked Diffusion Models",
+      "conference": "ICML FoGen Workshop",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索归属为FoGen workshop，不是正式主会，排除。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"Learn from Your Mistakes\" \"Self-Correcting Masked Diffusion Models\""
+    },
+    {
+      "paper_title": "M-ORE: Modality-decoupled Online Recursive Editing",
+      "conference": "ICML submission; acceptance unverified",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "作者PDF含Submission Instructions，Figure 1在第2页；主会录用未核实且页码不符。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://fangmingliu.github.io/files/icml26-mllm.pdf"
+    },
+    {
+      "paper_title": "Alignment-Aware Model Adaptation via Feedback-Guided Optimization (AWARE)",
+      "conference": "ICML submission; acceptance unverified",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索信息为投稿稿件，Figure 1在第3页，不符合第一页；未核实正式主会。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"Alignment-Aware Model Adaptation\" \"Figure 1\""
+    },
+    {
+      "paper_title": "Robust Multi-bit Text Watermark with LLM-based Paraphrasers",
+      "conference": "ICML",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF检索Figure 1在第3页，为编码/解码pipeline，不符合第一页。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/xu25k/xu25k.pdf"
+    },
+    {
+      "paper_title": "Beyond Global Alignment: Fine-Grained Motion-Language Retrieval via Pyramidal Shapley-Taylor Learning",
+      "conference": "ICML (claimed; not independently verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索Figure 1在第3页，方法流程不符合首页要求；未本地下载/视觉核验。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"Pyramidal Shapley-Taylor Learning\" \"Figure 1\""
+    },
+    {
+      "paper_title": "Decentralized Instruction Tuning: Conflict-Aware Splitting and Weight Merging (MERIT)",
+      "conference": "ICML (claimed; not independently verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "作者机构博客显示Figure 1为centralized/decentralized pipeline；未有首页同图实验量化证据，不推进。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"Decentralized Instruction Tuning\" \"Figure 1\""
+    },
+    {
+      "paper_title": "DiCache: Let Diffusion Model Determine Its Own Cache",
+      "conference": "ICLR",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索到的under-review PDF Figure 1在第2页；虽含经验缓存对照与online probe，不符合第一页。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://openreview.net/pdf/4b90cada77dfcf274449d4c75f1b2f252272c364.pdf"
+    },
+    {
+      "paper_title": "NaviCache: Test-Time Self-Calibration Caching for Video Generation",
+      "conference": "ICML (claimed; not independently verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "作者仓库索引Figure 1为预测精度与方法特性对照，Figure 2才为overview；未确认正式首页有问题-设计-改善+量化同图，不推进。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://github.com/HelloZicky/NaviCache"
+    },
+    {
+      "paper_title": "MVR-cache: Optimizing Semantic Caching via Multi-Vector Retrieval and Learned ...",
+      "conference": "ICML (claimed; not independently verified)",
+      "year": 2026,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "第三方索引Figure 1为电影正负评论的cosine similarity反例，未确认图内修复设计与聚合性能；题目截断保留，不虚补正式信息。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"MVR-cache\" \"Figure 1\""
+    },
+    {
+      "paper_title": "CONDA",
+      "conference": "ICLR",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF检索Figure 1在第2页，feature/concept pipeline及source-target结果不符合第一页限制。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/df334022279996b07e0870a629c18857-Paper-Conference.pdf"
+    },
+    {
+      "paper_title": "InfoAlign",
+      "conference": "ICLR",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF检索Figure 1在第2页，为分子encoder和多decoder的概念方法图，不符合第一页。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/18610cbcd1da57854aa05ebdc5cd3168-Paper-Conference.pdf"
+    },
+    {
+      "paper_title": "One Token to Fool LLM-as-a-Judge",
+      "conference": "NeurIPS MATH-AI Workshop",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索明确为workshop，非主会；不纳入。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"One Token to Fool LLM-as-a-Judge\" NeurIPS 2025"
+    },
+    {
+      "paper_title": "DPCore: Dynamic Prompt Coreset for Continual Test-Time Adaptation",
+      "conference": "ICML TTA Workshop",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索明确为workshop，非主会；不纳入。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"DPCore\" ICML 2025"
+    },
+    {
+      "paper_title": "Understanding and Mitigating Numerical Sources of Nondeterminism in LLM Inference",
+      "conference": "NeurIPS",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "检索Figure 1为BF16精度变化和输出诊断，没有LayerCast针对性设计；未本地下载/视觉核验。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"Understanding and Mitigating Numerical Sources\" \"Figure 1\""
+    },
+    {
+      "paper_title": "FlatQuant: Flatness Matters for LLM Quantization",
+      "conference": "ICML",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "索引与论文解读显示Figure 1为权重/激活通道分布的平坦程度对照，方法overview在Figure 3；不以诊断图替代C。",
+      "first_page_visually_reviewed": false,
+      "search_query": "\"FlatQuant\" \"Figure 1\" ICML 2025"
+    },
+    {
+      "paper_title": "SpinQuant: LLM Quantization with Learned Rotations",
+      "conference": "ICLR",
+      "year": 2025,
+      "status": "not_advanced",
+      "review_stage": "web_prescreen",
+      "reason": "官方PDF索引及页码显示旋转方法Figure 1在第2页，不符合第一页。",
+      "first_page_visually_reviewed": false,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/e5b1c0d4866f72393c522c8a00eed4eb-Paper-Conference.pdf"
+    }
+  ],
+  "coordination_exclusions": [
+    {
+      "paper_title": "TeaCache",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    },
+    {
+      "paper_title": "TaylorSeer",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    },
+    {
+      "paper_title": "FasterCache",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    },
+    {
+      "paper_title": "DyDiT",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    },
+    {
+      "paper_title": "SparseVILA",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    },
+    {
+      "paper_title": "ETCTrack",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    },
+    {
+      "paper_title": "HalTrapper",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    },
+    {
+      "paper_title": "ELVA",
+      "reason": "由根代理或其他代理负责检索/核验，避免重复；本代理未据此声称独立实际view。"
+    }
+  ],
+  "output_manifest_rows": 0
+}

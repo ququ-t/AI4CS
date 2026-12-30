@@ -1,0 +1,39 @@
+[
+  {
+    "shortname": "UniMedVL",
+    "full_page_dpi": 400,
+    "png_size": [
+      2707,
+      1379
+    ],
+    "bbox_coordinate_system": "PDF points, 72 pt/in, top-left [left,top,right,bottom]",
+    "native_page_contents_preserved": true,
+    "cropped_pdf_pages": 1,
+    "official_html_cached": true,
+    "visual_review": "passed: final 400-dpi PNG and native cropped-PDF re-render both actually viewed",
+    "final_png_visually_reviewed": true,
+    "native_cropped_pdf_rerender_visually_reviewed": true,
+    "full_figure_all_panels_labels_axes_legends_retained": true,
+    "paper_title_authors_body_caption_excluded": true,
+    "content_modifications": "none; only original page rendering and rectangular crop",
+    "original_layout_note": "Original paper radar annotations overlap in places; retained unchanged."
+  },
+  {
+    "shortname": "SpatioLM",
+    "full_page_dpi": 400,
+    "png_size": [
+      2717,
+      1584
+    ],
+    "bbox_coordinate_system": "PDF points, 72 pt/in, top-left [left,top,right,bottom]",
+    "native_page_contents_preserved": true,
+    "cropped_pdf_pages": 1,
+    "official_html_cached": true,
+    "visual_review": "passed: final 400-dpi PNG and native cropped-PDF re-render both actually viewed",
+    "final_png_visually_reviewed": true,
+    "native_cropped_pdf_rerender_visually_reviewed": true,
+    "full_figure_all_panels_labels_axes_legends_retained": true,
+    "paper_title_authors_body_caption_excluded": true,
+    "content_modifications": "none; only original page rendering and rectangular crop"
+  }
+]

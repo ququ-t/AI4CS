@@ -1,0 +1,25 @@
+{
+  "primary_category": "A_system_overview",
+  "paper_title": "Fast3R: Towards 3D Reconstruction of 1000+ Images in One Forward Pass",
+  "conference": "CVPR",
+  "year": 2025,
+  "official_evidence_url": "https://openaccess.thecvf.com/content/CVPR2025/html/Yang_Fast3R_Towards_3D_Reconstruction_of_1000_Images_in_One_Forward_CVPR_2025_paper.html",
+  "pdf_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Fast3R_Towards_3D_Reconstruction_of_1000_Images_in_One_Forward_CVPR_2025_paper.pdf",
+  "pdf_page": 1,
+  "figure_number": 1,
+  "image_path": "reference-only/2025_CVPR_Fast3R_fig1.png",
+  "cropped_pdf_path": "reference-only/2025_CVPR_Fast3R_fig1.pdf",
+  "classification_reason": "无序无位姿多图作为共同输入，经单次前向联合处理，分支输出重建与相机位姿，旁侧FPS对照评价同一重建系统；主线是输入到联合输出的系统组织。",
+  "crop_coordinates": {
+    "unit": "pt",
+    "origin": "top-left",
+    "bbox": [
+      69,
+      223,
+      541,
+      402
+    ]
+  },
+  "status": "not_selected",
+  "exclusion_reason": "首页虽含联合输入、输出和FPS，但方法主体主要是简称黑箱，不能充分展开内部组成与协作；保留裁图备查，不计入四类正式数量。"
+}

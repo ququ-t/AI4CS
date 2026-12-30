@@ -1,0 +1,66 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"different beam sizes\" bleu speed latency trade off model throughput ACL trade-off",
+      "\"Figure 1\" \"Average Lagging\" BLEU \"latency\" site:aclanthology.org pdf simultaneous translation \"Figure 1\" quality latency curves",
+      "\"Figure 1\" \"speed-accuracy\" \"threshold\" trade-off early exit curve site:openaccess.thecvf.com",
+      "site:openaccess.thecvf.com \"different thresholds\" \"Figure 1.\" early exit speed accuracy curves trade-off networks \"top-1\" multiple points models",
+      "site:aclanthology.org \"Figure 1:\" \"trade-off\" \"early exit\" \"threshold\" accuracy speed-up \"Figure 1:\" 2024",
+      "site:openaccess.thecvf.com \"Figure 1\" \"different pruning ratios\" inference speed accuracy trade-off results speed accuracy \"Top-1\" model ratios",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"Each point\" accuracy trade-off \"varying\" \"threshold\" latency inference efficiency network thresholds"
+    ],
+    "notes": "核对 NAACL 首页质量与等待量轨迹及正文的档位定义。模型族不同、参数顺序不明的折线不收。 补查 ACL、CVF 早退阈值和剪枝率对运行代价的影响，未找到在首页可辨每条系列有序控制量、且两轴均为实测值的其他例图。 另可交叉查阅 34 的 PVLDB 2025 Oze 首页图 1。该图沿请求率扫描连接两项测量，第 11 页说明引用图 9(c) 并筛除长事务中止率达 1% 的档位。图面未逐点标明控制量与缺档，按吞吐时延专项收录，不在此重复计入。",
+    "items": [
+      {
+        "match": "related",
+        "title": "Anticipating Future with Large Language Model for Simultaneous Machine Translation",
+        "venue": "NAACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.naacl-long.286/",
+        "pdf": "https://aclanthology.org/2025.naacl-long.286.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 英中方向",
+        "image": "teaser/18_2025_TAF_F1.png",
+        "analysis": "teaser/18_2025_TAF_F1.md",
+        "bbox_pt": [
+          312,
+          211,
+          518,
+          354
+        ],
+        "original_pdf_crop": "teaser/18_2025_TAF_F1.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:aclanthology.org quality latency tradeoff different wait k BLEU Average lagging simultaneous translation results Figure 2025",
+      "\"Figure 1\" \"Average Lagging\" BLEU \"latency\" site:aclanthology.org pdf simultaneous translation \"Figure 1\" quality latency curves"
+    ],
+    "notes": "核读同时翻译论文第 4–6 页的策略参数与多方向结果。仅借鉴有真实有序控制量的轨迹。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Anticipating Future with Large Language Model for Simultaneous Machine Translation",
+        "venue": "NAACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.naacl-long.286/",
+        "pdf": "https://aclanthology.org/2025.naacl-long.286.pdf",
+        "page": 4,
+        "figure": "Figure 3 · 同策略档位轨迹",
+        "image": "experiments/18_2025_TAF_F3.png",
+        "analysis": "experiments/18_2025_TAF_F3.md",
+        "bbox_pt": [
+          68,
+          67,
+          521,
+          302
+        ],
+        "original_pdf_crop": "experiments/18_2025_TAF_F3.pdf",
+        "recommended": true,
+        "recommendation_reason": "四列任务共用图例，上下两排分别读两种效果。点由实测时延和效果定位，只有同一策略内真实有序的参数档位才相连。",
+        "recommended_view": "experiments/18_2025_TAF_F3.png"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "teaser": {
+    "queries": [
+      "CVPR 2025 Figure 1 inference latency accuracy comparison panels different backbones benchmarks opening figure",
+      "site:vldb.org \"How to Write to SSDs\" throughput official PDF",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"different\" Accuracy pruning ratio \"pruning ratios\" compression Figure 1 performance curves"
+    ],
+    "notes": "核对本地 PVLDB、CVF 和 NAACL 首页。优先纳入共享列序、双指标不同单位的实测图。另检查 WACV 图中同类方案跨两项资源轴的比较。 另外核查 WACV 2025 稀疏化实验，保留两组成本指标并排设计。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "How to Write to SSDs",
+        "venue": "PVLDB",
+        "year": 2026,
+        "url": "https://doi.org/10.14778/3801059.3801063",
+        "pdf": "https://www.vldb.org/pvldb/vol19/p1469-lee.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 左右两图",
+        "image": "teaser/13_2026_SSD_F1.png",
+        "analysis": "teaser/13_2026_SSD_F1.md",
+        "bbox_pt": [
+          310,
+          148,
+          563,
+          239
+        ],
+        "original_pdf_crop": "teaser/13_2026_SSD_F1.pdf",
+        "metadata_url": "https://api.crossref.org/works/10.14778/3801059.3801063"
+      },
+      {
+        "match": "strict",
+        "title": "Advancing Weight and Channel Sparsification with Enhanced Saliency",
+        "venue": "WACV",
+        "year": 2025,
+        "url": "https://openaccess.thecvf.com/content/WACV2025/html/Sun_Advancing_Weight_and_Channel_Sparsification_with_Enhanced_Saliency_WACV_2025_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/WACV2025/papers/Sun_Advancing_Weight_and_Channel_Sparsification_with_Enhanced_Saliency_WACV_2025_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 四个资源视角",
+        "image": "teaser/13_2025_Sparsity_F1.png",
+        "analysis": "teaser/13_2025_Sparsity_F1.md",
+        "bbox_pt": [
+          46,
+          186,
+          553,
+          318
+        ],
+        "original_pdf_crop": "teaser/13_2025_Sparsity_F1.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "ICML 2025 figure multi panel comparison performance accuracy time multiple benchmarks methods bar plot experiments"
+    ],
+    "notes": "检索分面及跨指标实验。网页中部分只提供幻灯片，未计。查到语言方向 × 指标和模型 × 指标两种实测场景，保留具有统一图例的论文图。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Anticipating Future with Large Language Model for Simultaneous Machine Translation",
+        "venue": "NAACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.naacl-long.286/",
+        "pdf": "https://aclanthology.org/2025.naacl-long.286.pdf",
+        "page": 5,
+        "figure": "Figure 4 · 双行三列",
+        "image": "experiments/13_2025_TAF_F4.png",
+        "analysis": "experiments/13_2025_TAF_F4.md",
+        "bbox_pt": [
+          86,
+          68,
+          510,
+          330
+        ],
+        "original_pdf_crop": "experiments/13_2025_TAF_F4.pdf"
+      }
+    ]
+  }
+}

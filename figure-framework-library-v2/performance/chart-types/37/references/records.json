@@ -1,0 +1,45 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"confusion matrices\" classification site:openaccess.thecvf.com filetype:pdf",
+      "\"Figure 1: Confusion matrix\" site:aclanthology.org classification filetype:pdf",
+      "\"Figure 1\" \"confusion matrix\" site:openaccess.thecvf.com/content/CVPR2025/papers OR site:openaccess.thecvf.com/content/CVPR2024/papers classification filetype:pdf"
+    ],
+    "notes": "CVPR 2025 首页左侧为真值与预测的混淆矩阵。另查 CVF 补充文件及只画模型间相似度的图，均未纳入。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Beyond Words: Augmenting Discriminative Richness via Diffusions in Unsupervised Prompt Learning",
+        "venue": "CVPR",
+        "year": 2025,
+        "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Ren_Beyond_Words_Augmenting_Discriminative_Richness_via_Diffusions_in_Unsupervised_Prompt_CVPR_2025_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2025/papers/Ren_Beyond_Words_Augmenting_Discriminative_Richness_via_Diffusions_in_Unsupervised_Prompt_CVPR_2025_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1 (left)",
+        "image": "teaser/37_2025_BeyondWords_F1L.png",
+        "analysis": "teaser/37_2025_BeyondWords_F1L.md"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"confusion matrices\" row normalized classification site:aclanthology.org filetype:pdf",
+      "\"Figure 1: Confusion\" site:openreview.net classification ICLR filetype:pdf"
+    ],
+    "notes": "本地 NAACL 2024 第 7 页与第 8 页正文互相印证。另检出 NAACL 的附录矩阵，未重复采集。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Adaptive-RAG: Learning to Adapt Retrieval-Augmented Large Language Models through Question Complexity",
+        "venue": "NAACL",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.naacl-long.389/",
+        "pdf": "https://aclanthology.org/2024.naacl-long.389.pdf",
+        "page": 7,
+        "figure": "Figure 3 (right)",
+        "image": "experiments/37_2024_AdaptiveRAG_F3R.png",
+        "analysis": "experiments/37_2024_AdaptiveRAG_F3R.md"
+      }
+    ]
+  }
+}

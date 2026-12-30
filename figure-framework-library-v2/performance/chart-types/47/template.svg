@@ -1,0 +1,21 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="flame" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>CPU flame graph</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 47. Illustrative data only. Original physical size 207 × 92 pt. 火焰图。纵向表示栈深，横向宽度映射调用栈样本数。相同父路径下合并相同帧，写明采样事件与频率。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-47-003">Sampled stacks</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-47-004">Width = sample count</text>
+<rect x="10.666667" y="96" width="253.333333" height="20.666667" fill="#3B1022" rx="1.133333" opacity="1" id="fig-47-005"/>
+<text x="137.333333" y="109.333333" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-006">main   100</text>
+<rect x="10.666667" y="73.333333" width="171.84" height="20.666667" fill="#526879" rx="1.133333" opacity="1" id="fig-47-007"/>
+<text x="96.586667" y="86.666667" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-008">serve   68</text>
+<rect x="183.84" y="73.333333" width="80.16" height="20.666667" fill="#526879" rx="1.133333" opacity="1" id="fig-47-009"/>
+<text x="223.92" y="86.666667" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-010">parse   32</text>
+<rect x="10.666667" y="50.666667" width="115.813333" height="20.666667" fill="#713E50" rx="1.133333" opacity="1" id="fig-47-011"/>
+<text x="68.573333" y="64" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-012">decode   46</text>
+<rect x="127.813333" y="50.666667" width="54.693333" height="20.666667" fill="#713E50" rx="1.133333" opacity="1" id="fig-47-013"/>
+<text x="155.16" y="64" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-014">copy   22</text>
+<rect x="183.84" y="50.666667" width="49.6" height="20.666667" fill="#713E50" rx="1.133333" opacity="1" id="fig-47-015"/>
+<text x="208.64" y="64" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-016">read   20</text>
+<rect x="10.666667" y="28" width="80.16" height="20.666667" fill="#2E4352" rx="1.133333" opacity="1" id="fig-47-017"/>
+<text x="50.746667" y="41.333333" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-018">kernel   32</text>
+<rect x="92.16" y="28" width="34.32" height="20.666667" fill="#2E4352" rx="1.133333" opacity="1" id="fig-47-019"/>
+<text x="109.32" y="41.333333" text-anchor="middle" fill="#EFE2CE" font-size="8.0" font-weight="550" id="fig-47-020">sync</text>
+</svg>

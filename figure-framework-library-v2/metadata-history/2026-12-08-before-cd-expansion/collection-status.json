@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-08",
+  "status": "partial_target_met_with_documented_gap",
+  "target_total": 20,
+  "selected_total": 18,
+  "target_per_category": 5,
+  "actual_counts": {
+    "A_system_overview": 5,
+    "B_method_comparison": 5,
+    "C_problem_solution": 5,
+    "D_capability_expansion": 3
+  },
+  "shortfalls": {
+    "A_system_overview": 0,
+    "B_method_comparison": 0,
+    "C_problem_solution": 0,
+    "D_capability_expansion": 2
+  },
+  "unfinished": "D类尚缺2篇同时满足主会、首页完整复合图、共享方法组织、独立应用展开及图内量化证据的论文。",
+  "search_evidence": "screening-records/D-search-log.json记录61个候选，其中26份PDF首页实际视觉检查；未用预筛代替视觉验收。其他分类记录独立保存，跨组转交不重复计入正式数量。",
+  "representative_exclusions": [
+    {
+      "paper": "OpenVLA",
+      "reason": "首页多机器人方法图内仅参数量/数据规模，缺少实验性能。"
+    },
+    {
+      "paper": "RDT-1B",
+      "reason": "复合Figure 1位于PDF第2页。"
+    },
+    {
+      "paper": "RoboMamba",
+      "reason": "正式PDF首页无图。"
+    },
+    {
+      "paper": "UniRestore",
+      "reason": "只有一个恢复输入输出，分类/分割主要以目的标签和指标出现，独立应用展开不足。"
+    },
+    {
+      "paper": "GIFNet",
+      "reason": "图内数字主要为计算量及验证任务数，不能充当各场景能力证据。"
+    },
+    {
+      "paper": "Fast3R",
+      "reason": "方法主体黑箱，内部组成与协作不足；已裁图保留reference-only，不计正式数量。"
+    }
+  ],
+  "source_cache": null,
+  "preservation_note": "旧figure-framework-library保持不变；本轮落选Fast3R裁图与来源保存在reference-only。",
+  "guide": "framework-guide.md",
+  "manifest": "manifest.jsonl",
+  "preview": "index.html",
+  "quality_checks": "validation-report.json"
+}

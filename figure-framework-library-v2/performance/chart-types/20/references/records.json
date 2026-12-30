@@ -1,0 +1,76 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"waterfall chart\" incremental contribution speedup improvements ablation performance model",
+      "\"Figure 1\" \"waterfall\" cumulative ablation performance speedup cost contributions model site:arxiv.org",
+      "\"Figure 1:\" waterfall chart cumulative ablation components optimizations gains improvements performance runtime \"Figure 1\" systems ISCA database query execution figure waterfall filetype:pdf"
+    ],
+    "notes": "用系统查询加速、阶段改进和组件增益查找。多次命中 Castle，但该图 1 位于 PDF 第 2 页，不能按首页计。未找到首尾与增量齐备的首页原图。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "\"waterfall plot\" incremental improvements accuracy performance improvements ablation steps cumulative performance neural network system",
+      "\"waterfall chart\" \"speedup\" gains site:usenix.org",
+      "site:aclanthology.org \"waterfall\" improvement \"waterfall\" metrics cumulative ablation performance",
+      "site:openaccess.thecvf.com \"waterfall plot\" \"improvement\" components \"ablation study\" model performance architecture increase accuracy contribution",
+      "site:arxiv.org \"Waterfall chart\" \"ablation study\" \"performance\" contributions accuracy cumulative components model performance improvements cumulative gains",
+      "site:arxiv.org \"waterfall\" \"incremental\" \"ablation\" improvements accuracy advancements \"performance\" gains \"waterfall chart\"",
+      "site:arxiv.org \"waterfall plot\" \"ablation\" individual improvements components \"incremental\" performance improvement models",
+      "site:aclanthology.org \"waterfall\" ablation results performance waterfall chart improvements gains scores F1",
+      "site:openaccess.thecvf.com \"waterfall chart\" incremental benefits improvement \"ablation\" module gains performance cumulative steps",
+      "\"waterfall chart\" energy savings improvements model performance \"baseline\" final power consumption engineering optimization energy efficiency site:mdpi.com",
+      "\"waterfall chart\" reduced computation time incremental improvements optimizations \"speedup\" \"performance\" HPC CPU runtime waterfall filetype:pdf",
+      "\"waterfall chart\" \"optimizations\" \"execution time\" \"performance\" reduction time optimizations kernel GPU conference filetype:pdf",
+      "site:usenix.org \"waterfall\" \"latency\" \"waterfall chart\" optimizations \"speedup\" performance savings incremental percent performance improvement",
+      "\"waterfall chart\" \"savings\" optimization energy performance data center energy efficiency optimizations \"baseline\" figure energy efficiency annual energy demand site:nature.com",
+      "site:vldb.org Quickstep waterfall query 10 benchmark in-memory database pdf Patel"
+    ],
+    "notes": "核读 ISCA 的逐查询路径和图注明示的 waterfall。变体以末段端点给终值，缺乏独立归零末柱。严格按 kit 的首尾归零判据保留为相近案例。 另外查到 Quickstep 正文逐步优化时间的严格瀑布图。第 2 页引言中呈现真实实验而非示意，已用 PVLDB 原版复核。",
+    "items": [
+      {
+        "match": "related",
+        "title": "Accelerating Database Analytic Query Workloads Using an Associative Processor",
+        "venue": "ISCA",
+        "year": 2022,
+        "url": "https://doi.org/10.1145/3470496.3527435",
+        "pdf": "https://www.csl.cornell.edu/~caminal/files/castleisca.pdf",
+        "page": 7,
+        "figure": "Figure 6 · 逐查询增量",
+        "image": "experiments/20_2022_Castle_F6.png",
+        "analysis": "experiments/20_2022_Castle_F6.md",
+        "bbox_pt": [
+          311,
+          88,
+          566,
+          219
+        ],
+        "original_pdf_crop": "experiments/20_2022_Castle_F6.pdf",
+        "metadata_url": "https://api.crossref.org/works/10.1145/3470496.3527435"
+      },
+      {
+        "match": "strict",
+        "title": "Quickstep: A Data Platform Based on the Scaling-Up Approach",
+        "venue": "PVLDB",
+        "year": 2018,
+        "url": "https://doi.org/10.14778/3184470.3184471",
+        "pdf": "https://www.vldb.org/pvldb/vol11/p663-patel.pdf",
+        "page": 2,
+        "figure": "Figure 2 · Q10 顺序优化",
+        "image": "experiments/20_2018_Quickstep_F2.png",
+        "analysis": "experiments/20_2018_Quickstep_F2.md",
+        "bbox_pt": [
+          54,
+          52,
+          300,
+          159
+        ],
+        "original_pdf_crop": "experiments/20_2018_Quickstep_F2.pdf",
+        "metadata_url": "https://api.crossref.org/works/10.14778/3184470.3184471",
+        "recommended": true,
+        "recommendation_reason": "起点和终点从零计总时长。中间浮柱逐步衔接依次启用优化后的总耗时，未按此顺序进行的独立消融不能累加。",
+        "recommended_view": "experiments/20_2018_Quickstep_F2.png"
+      }
+    ]
+  }
+}

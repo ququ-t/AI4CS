@@ -1,0 +1,87 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" Win Tie Loss GPT4 win rate preferences baseline alignment filetype:pdf",
+      "site:aclanthology.org/2025 \"Figure 1\" \"Win\" \"Tie\" \"Loss\" GPT-4 preferences rate",
+      "site:aclanthology.org \"Figure 1: Win\" tie lose LLM comparison win rates baseline filetype:pdf",
+      "site:papers.neurips.cc \"Figure 1: Win\" loss tie preference comparison LLM filetype:pdf"
+    ],
+    "notes": "按 open-ended preference 与三段条检索 ACL、EMNLP、NeurIPS，确认第一页有独立比较图。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "RLHF Can Speak Many Languages: Unlocking Multilingual Preference Optimization for LLMs",
+        "venue": "EMNLP",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.emnlp-main.729/",
+        "pdf": "https://aclanthology.org/2024.emnlp-main.729.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/RLHF-p1.png",
+        "analysis": "teaser/RLHF-p1.md",
+        "crop_pt": [
+          304,
+          216,
+          527,
+          375
+        ],
+        "vector": "teaser/RLHF-p1.pdf",
+        "dpi": 400,
+        "caption": "teaser/RLHF-p1.caption.txt"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" Win Tie Loss GPT4 win rate preferences baseline alignment evaluation experimental filetype:pdf",
+      "site:aclanthology.org/2025 \"Figure 1\" \"Win\" \"Tie\" \"Loss\" GPT-4 preferences rate",
+      "site:aclanthology.org \"Figure 1: Win\" tie lose LLM comparison win rates baseline filetype:pdf",
+      "site:papers.neurips.cc \"Figure 1: Win\" loss tie preference comparison LLM filetype:pdf"
+    ],
+    "notes": "保留不同任务并排和语言逐行两种。只有二分类胜率或不交代平局的堆叠不计。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Don’t Forget Your Reward Values: Language Model Alignment via Value-based Calibration",
+        "venue": "EMNLP",
+        "year": 2024,
+        "url": "https://aclanthology.org/2024.emnlp-main.976/",
+        "pdf": "https://aclanthology.org/2024.emnlp-main.976.pdf",
+        "page": 7,
+        "figure": "Figure 4",
+        "image": "experiments/VCB-p7.png",
+        "analysis": "experiments/VCB-p7.md",
+        "crop_pt": [
+          60,
+          52,
+          540,
+          222
+        ],
+        "vector": "experiments/VCB-p7.pdf",
+        "dpi": 400,
+        "caption": "experiments/VCB-p7.caption.txt"
+      },
+      {
+        "match": "strict",
+        "title": "Is Translation All You Need? A Study on Solving Multilingual Tasks with Large Language Models",
+        "venue": "NAACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.naacl-long.485/",
+        "pdf": "https://aclanthology.org/2025.naacl-long.485.pdf",
+        "page": 6,
+        "figure": "Figure 5 (a,b)",
+        "image": "experiments/Translation-p6.png",
+        "analysis": "experiments/Translation-p6.md",
+        "crop_pt": [
+          68,
+          68,
+          292,
+          394
+        ],
+        "vector": "experiments/Translation-p6.pdf",
+        "dpi": 400,
+        "caption": "experiments/Translation-p6.caption.txt"
+      }
+    ]
+  }
+}

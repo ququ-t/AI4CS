@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="grouped_bar" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Grouped bars</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 01. Illustrative data only. Original physical size 207 × 92 pt. 分组柱状图。每组一个条件，每根柱是一种方法，柱高对应同一单位的实测值。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-01-003">Score (%) ↑</text>
+<rect x="185.333333" y="4.666667" width="5.333333" height="5.333333" fill="#526879" rx="0" opacity="1" id="fig-01-004"/>
+<rect x="232" y="4.666667" width="5.333333" height="5.333333" fill="#713E50" rx="0" opacity="1" id="fig-01-005"/>
+<text x="194" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-01-006">Ref.</text>
+<text x="240.666667" y="10" text-anchor="start" fill="#2E4352" font-size="8.2666667" font-weight="500" id="fig-01-007">New</text>
+<line x1="26" x2="268" y1="100" y2="100" stroke="#C4CFD6" stroke-width="0.666667" id="fig-01-008"/>
+<text x="20.666667" y="102.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-01-009">0</text>
+<line x1="26" x2="268" y1="60" y2="60" stroke="#C4CFD6" stroke-width="0.666667" id="fig-01-010"/>
+<text x="20.666667" y="62.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-01-011">50</text>
+<line x1="26" x2="268" y1="20" y2="20" stroke="#C4CFD6" stroke-width="0.666667" id="fig-01-012"/>
+<text x="20.666667" y="22.666667" text-anchor="end" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-01-013">100</text>
+<line x1="26" x2="26" y1="20" y2="100" stroke="#8FA4B3" stroke-width="0.666667" id="fig-01-014"/>
+<line x1="26" x2="268" y1="100" y2="100" stroke="#8FA4B3" stroke-width="0.666667" id="fig-01-015"/>
+<text x="56.253333" y="110.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-01-016">Set 1</text>
+<text x="116.746667" y="110.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-01-017">Set 2</text>
+<text x="177.253333" y="110.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-01-018">Set 3</text>
+<text x="237.746667" y="110.666667" text-anchor="middle" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-01-019">Set 4</text>
+<rect x="41.586667" y="51.2" width="13.333333" height="48.8" fill="#526879" rx="0" opacity="1" id="fig-01-020"/>
+<text x="48.253333" y="47.866667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-021">61</text>
+<rect x="57.586667" y="37.6" width="13.333333" height="62.4" fill="#713E50" rx="0" opacity="1" id="fig-01-022"/>
+<text x="64.253333" y="34.266667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-023">78</text>
+<rect x="102.08" y="42.4" width="13.333333" height="57.6" fill="#526879" rx="0" opacity="1" id="fig-01-024"/>
+<text x="108.746667" y="39.066667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-025">72</text>
+<rect x="118.08" y="44.8" width="13.333333" height="55.2" fill="#713E50" rx="0" opacity="1" id="fig-01-026"/>
+<text x="124.746667" y="41.466667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-027">69</text>
+<rect x="162.586667" y="56" width="13.333333" height="44" fill="#526879" rx="0" opacity="1" id="fig-01-028"/>
+<text x="169.253333" y="52.666667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-029">55</text>
+<rect x="178.586667" y="46.4" width="13.333333" height="53.6" fill="#713E50" rx="0" opacity="1" id="fig-01-030"/>
+<text x="185.253333" y="43.066667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-031">67</text>
+<rect x="223.08" y="42.4" width="13.333333" height="57.6" fill="#526879" rx="0" opacity="1" id="fig-01-032"/>
+<text x="229.746667" y="39.066667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-033">72</text>
+<rect x="239.08" y="28.8" width="13.333333" height="71.2" fill="#713E50" rx="0" opacity="1" id="fig-01-034"/>
+<text x="245.746667" y="25.466667" text-anchor="middle" fill="#3B1022" font-size="7.8666667" font-weight="450" id="fig-01-035">89</text>
+</svg>

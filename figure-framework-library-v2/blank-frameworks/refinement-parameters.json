@@ -1,0 +1,50 @@
+{
+  "source_file": "teaser-frameworks.pptx",
+  "source_sha256": "42e5c9f97035065f59cf489e445c7a2440b4e446e0db17568c4788f2026ae2ea",
+  "output_file": "teaser-frameworks-refined.pptx",
+  "preview_dir": "refined-previews",
+  "adjustments": [
+    {
+      "slide": 1,
+      "top_shapes": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "bottom_shape": "A4",
+      "divider_down_px": 64,
+      "top_height_before": 260,
+      "top_height_after": 324,
+      "bottom_top_before": 324,
+      "bottom_top_after": 388,
+      "bottom_height_before": 436,
+      "bottom_height_after": 372
+    },
+    {
+      "slide": 2,
+      "top_shapes": [
+        "B1",
+        "B2"
+      ],
+      "bottom_shape": "B3",
+      "divider_down_px": 24,
+      "top_height_before": 308,
+      "top_height_after": 332,
+      "bottom_top_before": 372,
+      "bottom_top_after": 396,
+      "bottom_height_before": 388,
+      "bottom_height_after": 364
+    }
+  ],
+  "unchanged_slides": [
+    3,
+    4
+  ],
+  "invariant": "Preserve slide size/order, shape names/counts, x/width/top-row top, bottom edge, gutters, fill, line, and blank visible content. Update only A/B vertical coordinates and ratio notes.",
+  "previews": [
+    "A_system_overview.png",
+    "B_method_comparison.png",
+    "C_problem_solution.png",
+    "D_capability_expansion.png"
+  ]
+}

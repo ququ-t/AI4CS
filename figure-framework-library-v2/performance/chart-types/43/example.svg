@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="stacked" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Stacked bars</title><desc>Example 43. Illustrative data only. Original physical size 207 × 92 pt. 分段堆叠条。同一条中分段表示互斥的可加阶段，末端标总量。若只看比例，改为百分比堆叠并另报总量。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-43-003">Wall time (ms) ↓</text>
+<rect x="53.333333" y="20.666667" width="7.333333" height="7.333333" fill="#4459A0" rx="0" opacity="1" id="fig-43-004"/>
+<text x="64.666667" y="27.333333" text-anchor="start" fill="#476076" font-size="6pt" font-weight="450" id="fig-43-005">Read</text>
+<rect x="116.666667" y="20.666667" width="7.333333" height="7.333333" fill="#007B72" rx="0" opacity="1" id="fig-43-006"/>
+<text x="128" y="27.333333" text-anchor="start" fill="#476076" font-size="6pt" font-weight="450" id="fig-43-007">Compute</text>
+<rect x="199.333333" y="20.666667" width="7.333333" height="7.333333" fill="#DEA05A" rx="0" opacity="1" id="fig-43-008"/>
+<text x="210.666667" y="27.333333" text-anchor="start" fill="#476076" font-size="6pt" font-weight="450" id="fig-43-009">Write</text>
+<text x="42.666667" y="49.333333" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-43-010">Ref. 1</text>
+<rect x="50.666667" y="38.666667" width="53.733333" height="15.333333" fill="#4459A0" rx="0" opacity="1" id="fig-43-011"/>
+<rect x="104.4" y="38.666667" width="99.2" height="15.333333" fill="#007B72" rx="0" opacity="1" id="fig-43-012"/>
+<rect x="203.6" y="38.666667" width="37.2" height="15.333333" fill="#DEA05A" rx="0" opacity="1" id="fig-43-013"/>
+<text x="246.133333" y="49.333333" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="650" id="fig-43-014">92</text>
+<text x="42.666667" y="74.666667" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-43-015">Ref. 2</text>
+<rect x="50.666667" y="64" width="31" height="15.333333" fill="#4459A0" rx="0" opacity="1" id="fig-43-016"/>
+<rect x="81.666667" y="64" width="113.666667" height="15.333333" fill="#007B72" rx="0" opacity="1" id="fig-43-017"/>
+<rect x="195.333333" y="64" width="24.8" height="15.333333" fill="#DEA05A" rx="0" opacity="1" id="fig-43-018"/>
+<text x="225.466667" y="74.666667" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="650" id="fig-43-019">82</text>
+<text x="42.666667" y="100" text-anchor="end" fill="#476076" font-size="6.5pt" font-weight="450" id="fig-43-020">New</text>
+<rect x="50.666667" y="89.333333" width="26.866667" height="15.333333" fill="#4459A0" rx="0" opacity="1" id="fig-43-021"/>
+<rect x="77.533333" y="89.333333" width="59.933333" height="15.333333" fill="#007B72" rx="0" opacity="1" id="fig-43-022"/>
+<rect x="137.466667" y="89.333333" width="24.8" height="15.333333" fill="#DEA05A" rx="0" opacity="1" id="fig-43-023"/>
+<text x="167.6" y="100" text-anchor="start" fill="#162E43" font-size="6.5pt" font-weight="650" id="fig-43-024">54</text>
+</svg>

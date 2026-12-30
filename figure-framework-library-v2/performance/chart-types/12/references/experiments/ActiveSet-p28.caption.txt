@@ -1,0 +1,1 @@
+Figure 1: Performance profile of number of iterations for PDQP and SQOPT on 121 CUTEst QP problems.

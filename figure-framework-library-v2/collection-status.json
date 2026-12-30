@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-08",
+  "status": "target_met_C_and_D_each_added_2",
+  "target_total": 20,
+  "selected_total": 22,
+  "target_per_category": 5,
+  "actual_counts": {
+    "A_system_overview": 5,
+    "B_method_comparison": 5,
+    "C_problem_solution": 7,
+    "D_capability_expansion": 5
+  },
+  "shortfalls": {
+    "A_system_overview": 0,
+    "B_method_comparison": 0,
+    "C_problem_solution": 0,
+    "D_capability_expansion": 0
+  },
+  "unfinished": null,
+  "search_evidence": "初轮与本轮检索记录分别保存在screening-records；extra-*记录本轮候选及实际视觉核验阶段。正式清单只计通过官方归属、首页图组织与裁图检查的素材。",
+  "representative_exclusions": [
+    {
+      "paper": "OpenVLA",
+      "reason": "首页多机器人方法图内仅参数量/数据规模，缺少实验性能。"
+    },
+    {
+      "paper": "RDT-1B",
+      "reason": "复合Figure 1位于PDF第2页。"
+    },
+    {
+      "paper": "RoboMamba",
+      "reason": "正式PDF首页无图。"
+    },
+    {
+      "paper": "UniRestore",
+      "reason": "只有一个恢复输入输出，分类/分割主要以目的标签和指标出现，独立应用展开不足。"
+    },
+    {
+      "paper": "GIFNet",
+      "reason": "图内数字主要为计算量及验证任务数，不能充当各场景能力证据。"
+    },
+    {
+      "paper": "Fast3R",
+      "reason": "方法主体黑箱，内部组成与协作不足；已裁图保留reference-only，不计正式数量。"
+    }
+  ],
+  "source_cache": null,
+  "preservation_note": "原有21份PNG与21份裁切PDF和先前验收SHA-256一致；本次仅新增ELVA并更新索引，更新前元数据已备份。",
+  "guide": "framework-guide.md",
+  "manifest": "manifest.jsonl",
+  "preview": "index.html",
+  "quality_checks": "validation-report.json",
+  "latest_expansion": {
+    "date": "2026-12-08",
+    "requested_years": [
+      2025,
+      2026
+    ],
+    "added": 4,
+    "added_by_category": {
+      "C_problem_solution": 2,
+      "D_capability_expansion": 2
+    },
+    "papers": [
+      "Breaking the Encoder Barrier for Seamless Video-Language Understanding",
+      "SQLStorm: Taking Database Benchmarking into the LLM Era",
+      "SpatioLM: Towards General Physical Spatial Intelligence in Vision-Language Models",
+      "UniMedVL: Unifying Medical Multimodal Understanding and Generation through Observation-Knowledge-Analysis"
+    ],
+    "source_cache": null,
+    "previous_selected_total": 18,
+    "previous_metadata": "metadata-history/2026-12-08-before-cd-expansion",
+    "existing_18_png_and_pdf_hashes_unchanged": true,
+    "request_interpretation": "C和D分别新增2–3篇，新增年份仅2025–2026",
+    "status": "fulfilled_each_category_added_2",
+    "source_caches": [],
+    "followup_added_this_turn": 1,
+    "followup_previous_selected_total": 21,
+    "followup_previous_metadata": "metadata-history/2026-12-08-before-cd-per-category-followup",
+    "existing_21_png_and_pdf_hashes_unchanged": true
+  }
+}

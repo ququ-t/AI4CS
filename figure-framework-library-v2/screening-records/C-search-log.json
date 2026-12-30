@@ -1,0 +1,642 @@
+{
+  "category": "C_problem_solution",
+  "criteria": "2024–2026主会正式PDF第一页完整复合Figure1；图内有具体问题定位、可理解针对设计、改善状态与清楚量化实验；不得依赖摘要中的指标补足图内证据。",
+  "searched_at": "2026-12-08",
+  "candidate_count": 69,
+  "candidates": [
+    {
+      "paper_title": "SpatialSplat: Efficient Semantic 3D from Sparse Unposed Images",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sheng_SpatialSplat_Efficient_Semantic_3D_from_Sparse_Unposed_Images_ICCV_2025_paper.pdf",
+      "review_stage": "official_page_and_local_page1_and_final_crop",
+      "decision": "accepted",
+      "reason": "明确冗余定位、针对表示、同区域改善与四指标量化；正式页面和首页及最终裁图已查看。"
+    },
+    {
+      "paper_title": "MLP Can Be A Good Transformer Learner",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Lin_MLP_Can_Be_A_Good_Transformer_Learner_CVPR_2024_paper.pdf",
+      "review_stage": "official_page_and_local_page1_and_final_crop",
+      "decision": "accepted",
+      "reason": "按层熵诊断→attention并入MLP→准确率/参数/工作负载改善。"
+    },
+    {
+      "paper_title": "Decouple to Reconstruct: High Quality UHD Restoration via Active Feature Disentanglement and Reversible Fusion",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_Decouple_to_Reconstruct_High_Quality_UHD_Restoration_via_Active_Feature_ICCV_2025_paper.pdf",
+      "review_stage": "official_page_and_local_page1_and_final_crop",
+      "decision": "accepted",
+      "reason": "背景信息丢失及高频残留定位→主动丢弃及可逆融合→图像、频谱及PSNR/参数量化。"
+    },
+    {
+      "paper_title": "Growing a Twig to Accelerate Large Vision-Language Models",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Shao_Growing_a_Twig_to_Accelerate_Large_Vision-Language_Models_ICCV_2025_paper.pdf",
+      "review_stage": "official_page_and_local_page1_and_final_crop",
+      "decision": "accepted",
+      "reason": "主审独立查看通过：同一实例中FastV剪掉相关区域，twig-guided token pruning与self-speculative decoding具体设计对应精度与速度；两组量化柱图。不得声称为机制因果消融。"
+    },
+    {
+      "paper_title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Sain_Sketch_Down_the_FLOPs_Towards_Efficient_Networks_for_Human_Sketch_CVPR_2025_paper.pdf",
+      "review_stage": "official_page_and_local_page1",
+      "decision": "transferred_to_B",
+      "reason": "主审独立查看认为图面主线是同任务高分辨率大模型与canvas选择低分辨率小模型两条路线对照；已交B组，C不重复纳入。"
+    },
+    {
+      "paper_title": "Rethinking Discrete Tokens: Treating Them as Conditions for Continuous Autoregressive Image Synthesis",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zheng_Rethinking_Discrete_Tokens_Treating_Them_as_Conditions_for_Continuous_Autoregressive_ICCV_2025_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "三种表示的离散/连续含义示意和rFID/gFID；偏方案比较，缺少显式失败状态标注，C未纳入。"
+    },
+    {
+      "paper_title": "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_Cross-Architecture_Distillation_Made_Simple_with_Redundancy_Suppression_ICCV_2025_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "transferred_to_B",
+      "reason": "OFA与RSD结构并列及三组准确率/参数；主线是方案对照，已交B组去重。"
+    },
+    {
+      "paper_title": "METEOR: Multi-Encoder Collaborative Token Pruning for Efficient Vision Language Models",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_METEOR_Multi-Encoder_Collaborative_Token_Pruning_for_Efficient_Vision_Language_Models_ICCV_2025_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "transferred_to_A",
+      "reason": "多编码器三级剪枝流程+精度FLOPs曲线，主线为系统，未明确展示问题状态；已交A组去重。"
+    },
+    {
+      "paper_title": "SketchFusion: Learning Universal Sketch Features through Fusing Foundation Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Koley_SketchFusion_Learning_Universal_Sketch_Features_through_Fusing_Foundation_Models_CVPR_2025_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "referred_to_D",
+      "reason": "PCA/傅里叶特征诊断与四任务量化；图内缺少融合设计，已供D组独立复核而C不纳入。"
+    },
+    {
+      "paper_title": "Multi-Modal Hallucination Control by Visual Information Grounding",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Favero_Multi-Modal_Hallucination_Control_by_Visual_Information_Grounding_CVPR_2024_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "图内有概率修正原理与fridge/toaster案例，但柱无数值刻度且无实验量化改善；不以示意概率充实验证据。"
+    },
+    {
+      "paper_title": "MESA: Matching Everything by Segmenting Anything",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zhang_MESA_Matching_Everything_by_Segmenting_Anything_CVPR_2024_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "有SAM分割/区域匹配和错误连线改善，首页图内没有明确量化实验。"
+    },
+    {
+      "paper_title": "Active Prompt Learning in Vision Language Models",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Bang_Active_Prompt_Learning_in_Vision_Language_Models_CVPR_2024_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "已查看正式首页，无图；Figure1在第2页，不能收。"
+    },
+    {
+      "paper_title": "Two Losses, One Goal: Balancing Conflict Gradients for Semi-supervised Semantic Segmentation",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Sun_Two_Losses_One_Goal_Balancing_Conflict_Gradients_for_Semi-supervised_Semantic_ICCV_2025_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "已查看正式首页，无图；不能以第2页Figure1替代。"
+    },
+    {
+      "paper_title": "DeepCache: Accelerating Diffusion Models for Free",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Ma_DeepCache_Accelerating_Diffusion_Models_for_Free_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页Figure1为生成图像比较及加速倍数，缺少针对设计。"
+    },
+    {
+      "paper_title": "VisionZip: Longer is Better but Not Necessary in Vision Language Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_VisionZip_Longer_is_Better_but_Not_Necessary_in_Vision_Language_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页图为性能、token数量及时间统计，方法不在同图。"
+    },
+    {
+      "paper_title": "FastVLM: Efficient Vision Encoding for Vision Language Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Vasu_FastVLM_Efficient_Vision_Encoding_for_Vision_Language_Models_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页主要精度与TTFT散点和尺寸标注，没有方法结构。"
+    },
+    {
+      "paper_title": "Hybrid Concept Bottleneck Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_Hybrid_Concept_Bottleneck_Models_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "概念库分类流程无实验量化区域。"
+    },
+    {
+      "paper_title": "Comprehensive Information Bottleneck for Unveiling Universal Attribution to Interpret Vision Transformers",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Hong_Comprehensive_Information_Bottleneck_for_Unveiling_Universal_Attribution_to_Interpret_Vision_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "层归因图、相似度和层分布用于诊断问题，图内未形成针对设计与改善全链。"
+    },
+    {
+      "paper_title": "Can't Slow Me Down: Learning Robust and Hardware-Adaptive Object Detectors against Latency Attacks for Edge Devices",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_Cant_Slow_Me_Down_Learning_Robust_and_Hardware-Adaptive_Object_Detectors_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "原图/攻击/防御检测案例，图内无清楚量化实验证据和可理解作用机制。"
+    },
+    {
+      "paper_title": "Discovering Fine-Grained Visual-Concept Relations by Disentangled Optimal Transport Concept Bottleneck Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xie_Discovering_Fine-Grained_Visual-Concept_Relations_by_Disentangled_Optimal_Transport_Concept_Bottleneck_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "结构与归因图完整，但图内无量化实验。"
+    },
+    {
+      "paper_title": "A Stitch in Time Saves Nine: Small VLM is a Precise Guidance for Accelerating Large VLMs",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Zhao_A_Stitch_in_Time_Saves_Nine_Small_VLM_is_a_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "Figure1出现在第2页，首页没有复合teaser。"
+    },
+    {
+      "paper_title": "PVC: Progressive Visual Token Compression for Unified Image and Video Processing in Large Vision-Language Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_PVC_Progressive_Visual_Token_Compression_for_Unified_Image_and_Video_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "压缩流程对照无量化区域。"
+    },
+    {
+      "paper_title": "Keyframe-oriented Vision Token Pruning: Enhancing Efficiency of Large Vision Language Models on Long-Form Video Processing",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Liu_Keyframe-oriented_Vision_Token_Pruning_Enhancing_Efficiency_of_Large_Vision_Language_ICCV_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页纯平均精度与FLOPs散点，缺少方法。"
+    },
+    {
+      "paper_title": "Partial Forward Blocking: A Novel Data Pruning Paradigm for Lossless Training Acceleration",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wu_Partial_Forward_Blocking_A_Novel_Data_Pruning_Paradigm_for_Lossless_ICCV_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "三条流程对照，没有图内量化实验。"
+    },
+    {
+      "paper_title": "DivPrune: Diversity-based Visual Token Pruning for Large Multimodal Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Alvar_DivPrune_Diversity-based_Visual_Token_Pruning_for_Large_Multimodal_Models_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页纯性能与FLOPs曲线，没有方法示意。"
+    },
+    {
+      "paper_title": "FALCON: Resolving Visual Redundancy and Fragmentation in High-resolution Multimodal Large Language Models via Visual Registers",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Zhang_FALCON_Resolving_Visual_Redundancy_and_Fragmentation_in_High-resolution_Multimodal_Large_ICCV_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "问题与ReCompact/ReAtten设计可读，但布尔勾叉不能替代量化实验证据。"
+    },
+    {
+      "paper_title": "Self-Evolving Visual Concept Library using Vision-Language Critics",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Sehgal_Self-Evolving_Visual_Concept_Library_using_Vision-Language_Critics_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "甜点分类失败修复及反馈设计，无量化实验。"
+    },
+    {
+      "paper_title": "Speedy-Splat: Fast 3D Gaussian Splatting with Sparse Pixels and Sparse Primitives",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Hanson_Speedy-Splat_Fast_3D_Gaussian_Splatting_with_Sparse_Pixels_and_Sparse_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "结果图含FPS、PSNR、Gaussians，但缺少针对机制。"
+    },
+    {
+      "paper_title": "Emulating Self-attention with Convolution for Efficient Image Super-Resolution",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Lee_Emulating_Self-attention_with_Convolution_for_Efficient_Image_Super-Resolution_ICCV_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页气泡图比较延迟/PSNR/内存，未展示机制。"
+    },
+    {
+      "paper_title": "Faster and Better 3D Splatting via Group Training",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Wang_Faster_and_Better_3D_Splatting_via_Group_Training_ICCV_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "训练曲线与局部恢复效果，未展示group training具体改变。"
+    },
+    {
+      "paper_title": "Reconstruction vs. Generation: Taming Optimization Dilemma in Latent Diffusion Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yao_Reconstruction_vs._Generation_Taming_Optimization_Dilemma_in_Latent_Diffusion_Models_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页展示维度增大时重建/生成冲突和FID，但提出的解决方法未入图。"
+    },
+    {
+      "paper_title": "Self-Supervised Multi-Object Tracking with Path Consistency",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Lu_Self-Supervised_Multi-Object_Tracking_with_Path_Consistency_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "观察路径一致性示意，无量化实验证据。"
+    },
+    {
+      "paper_title": "Evidential Active Recognition: Intelligent and Prudent Open-World Embodied Perception",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Fan_Evidential_Active_Recognition_Intelligent_and_Prudent_Open-World_Embodied_Perception_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "错误reward与未知类认识的实例，图内无实验量化。"
+    },
+    {
+      "paper_title": "Adapting to Length Shift: FlexiLength Network for Trajectory Prediction",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xu_Adapting_to_Length_Shift_FlexiLength_Network_for_Trajectory_Prediction_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页为观察长度偏移诊断柱图，未展示提出设计。"
+    },
+    {
+      "paper_title": "Vision-and-Language Navigation via Causal Learning",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Wang_Vision-and-Language_Navigation_via_Causal_Learning_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "因果流程有方法但无图内量化实验。"
+    },
+    {
+      "paper_title": "Separation of Powers: On Segregating Knowledge from Observation in LLM-enabled Knowledge-based Visual Question Answering",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Yang_Separation_of_Powers_On_Segregating_Knowledge_from_Observation_in_LLM-enabled_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "问答注意力与caption前后案例，有结构但无量化实验。"
+    },
+    {
+      "paper_title": "OTE: Exploring Accurate Scene Text Recognition Using One Token",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Xu_OTE_Exploring_Accurate_Scene_Text_Recognition_Using_One_Token_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "两种token编码/解码结构示意，无量化实验。"
+    },
+    {
+      "paper_title": "Adapt or Perish: Adaptive Sparse Transformer with Attentive Feature Refinement for Image Restoration",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zhou_Adapt_or_Perish_Adaptive_Sparse_Transformer_with_Attentive_Feature_Refinement_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "dense/sparse、冗余/紧凑机制清楚，但无量化区域。"
+    },
+    {
+      "paper_title": "FlexUOD: The Answer to Real-world Unsupervised Image Outlier Detection",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Liu_FlexUOD_The_Answer_to_Real-world_Unsupervised_Image_Outlier_Detection_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "污染因子与跨数据集AUC图，缺少方法设计。"
+    },
+    {
+      "paper_title": "Active Event-based Stereo Vision",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Li_Active_Event-based_Stereo_Vision_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "系统硬件输入到深度图流程，无量化区域。"
+    },
+    {
+      "paper_title": "MotiF: Making Text Count in Image Animation with Motion Focal Loss",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Wang_MotiF_Making_Text_Count_in_Image_Animation_with_Motion_Focal_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "条件泄漏和reweighting及结果案例均在，但没有图内实验量化。"
+    },
+    {
+      "paper_title": "Missing Target-Relevant Information Prediction with World Model for Accurate Zero-Shot Composed Image Retrieval",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Tang_Missing_Target-Relevant_Information_Prediction_with_World_Model_for_Accurate_Zero-Shot_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "缺失信息和prediction机制及案例，无清楚量化实验。"
+    },
+    {
+      "paper_title": "DiffVSR: Revealing an Effective Recipe for Taming Robust Video Super-Resolution Against Complex Degradations",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Li_DiffVSR_Revealing_an_Effective_Recipe_for_Taming_Robust_Video_Super-Resolution_ICCV_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "不同退化的结果对比画廊，无方法机制和实验量化区域。"
+    },
+    {
+      "paper_title": "Detector-Free Structure from Motion",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/He_Detector-Free_Structure_from_Motion_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "检测失败与detector-free替代及重建状态完整，但无量化实验证据。"
+    },
+    {
+      "paper_title": "Incremental Residual Concept Bottleneck Models",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Shang_Incremental_Residual_Concept_Bottleneck_Models_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "仅概念缺失问题示意，没有方法改善及量化闭环。"
+    },
+    {
+      "paper_title": "MotionBench: Benchmarking and Improving Fine-grained Video Motion Understanding for Vision Language Models",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Hong_MotionBench_Benchmarking_and_Improving_Fine-grained_Video_Motion_Understanding_for_Vision_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "问题案例与数据规模，不是提出方法的量化实验闭环。"
+    },
+    {
+      "paper_title": "Faster Parameter-Efficient Tuning with Token Redundancy Reduction",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Kim_Faster_Parameter-Efficient_Tuning_with_Token_Redundancy_Reduction_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "纯精度-时间与精度-内存散点，方法不在图内。"
+    },
+    {
+      "paper_title": "EEdit: Rethinking the Spatial and Temporal Redundancy for Efficient Image Editing",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Yan_EEdit__Rethinking_the_Spatial_and_Temporal_Redundancy_for_Efficient_ICCV_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "编辑画廊和效率柱图，缺少编辑加速作用机制。"
+    },
+    {
+      "paper_title": "COAP: Memory-Efficient Training with Correlation-Aware Gradient Projection",
+      "conference": "CVPR",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2025/papers/Xiao_COAP_Memory-Efficient_Training_with_Correlation-Aware_Gradient_Projection_CVPR_2025_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "性能增益-训练时间对比，缺少梯度投影机制。"
+    },
+    {
+      "paper_title": "BEM: Balanced and Entropy-based Mix for Long-Tailed Semi-Supervised Learning",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Zheng_BEM_Balanced_and_Entropy-based_Mix_for_Long-Tailed_Semi-Supervised_Learning_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "类别熵/数量失衡与准确率增益柱图，未表现混合算法如何解决问题。"
+    },
+    {
+      "paper_title": "Unified Entropy Optimization for Open-Set Test-Time Adaptation",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Gao_Unified_Entropy_Optimization_for_Open-Set_Test-Time_Adaptation_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "AUROC柱图只有前后性能，没有熵优化机制。"
+    },
+    {
+      "paper_title": "Synthesize Diagnose and Optimize: Towards Fine-Grained Vision-Language Understanding",
+      "conference": "CVPR",
+      "year": 2024,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2024/papers/Peng_Synthesize_Diagnose_and_Optimize_Towards_Fine-Grained_Vision-Language_Understanding_CVPR_2024_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "实例与匹配分数前后变化，但没有针对设计。"
+    },
+    {
+      "paper_title": "LLaVA-Mini: Efficient Image and Video Large Multimodal Models with One Vision Token",
+      "conference": "ICLR",
+      "year": 2025,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/8400a2ec9ba85bfdb41eb2a584c0876d-Abstract-Conference.html",
+      "review_stage": "official_page_and_local_page1",
+      "decision": "excluded",
+      "reason": "正式论文首页无图；不能以第2页或其他版本替代首页图。"
+    },
+    {
+      "paper_title": "Mini-Monkey: Alleviating the Semantic Sawtooth Effect for Lightweight MLLMs via Complementary Image Pyramid",
+      "conference": "ICLR",
+      "year": 2025,
+      "source_url": "https://proceedings.iclr.cc/paper_files/paper/2025/hash/d52b3500a00748169dd4dad80fb75357-Abstract-Conference.html",
+      "review_stage": "official_page_and_pdf_text",
+      "decision": "excluded",
+      "reason": "正式PDF Figure1在第2页，且图内仅有裁图策略和语义歧义示例，缺少实验量化。"
+    },
+    {
+      "paper_title": "An Image is Worth 1/2 Tokens After Layer 2: Plug-and-Play Inference Acceleration for Large Vision-Language Models",
+      "conference": "ECCV",
+      "year": 2024,
+      "source_url": "https://www.ecva.net/papers/eccv_2024/papers_ECCV/html/10478_ECCV_2024_paper.php",
+      "review_stage": "official_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页Figure1为效率性能权衡，方法作用机制不在同图。"
+    },
+    {
+      "paper_title": "Live Interactive Training for Video Segmentation",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Yang_Live_Interactive_Training_for_Video_Segmentation_CVPR_2026_paper.pdf",
+      "review_stage": "official_page_and_local_page1_and_final_crop",
+      "decision": "accepted",
+      "reason": "No Learning与反复漏卡牌定位问题；用户反馈经LIT LoRA学习后用于未来帧；完整效果与用户修正/时间柱图。图内14到5与64.3%一致；原caption写4，与图内不一致，记录但不改动原图。"
+    },
+    {
+      "paper_title": "S2C2Seg: Semantic-Spatial Consistency and Category Optimization for Open-Vocabulary Segmentation",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Qing_S2C2Seg_Semantic-Spatial_Consistency_and_Category_Optimization_for_Open-Vocabulary_Segmentation_CVPR_2026_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "首页虽有失效例/分割改善及mIoU柱图，方法只在caption中说明；图内没有选择与语义引导操作。"
+    },
+    {
+      "paper_title": "Breaking the Regional Perception Bottleneck of Multimodal Large Language Models via External Reasoning Framework",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhang_Breaking_the_Regional_Perception_Bottleneck_of_Multimodal_Large_Language_Models_CVPR_2026_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "机制与同例错误定位改善完整，但图内没有量化实验。"
+    },
+    {
+      "paper_title": "Flow Map Distillation Without Data",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tong_Flow_Map_Distillation_Without_Data_CVPR_2026_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "teacher-data分布失配与data-free原理、数学目标均有，但无实验量化区域。"
+    },
+    {
+      "paper_title": "An Efficient Token Compression Framework for Visual Object Tracking",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Wu_An_Efficient_Token_Compression_Framework_for_Visual_Object_Tracking_CVPR_2026_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "excluded",
+      "reason": "首页为四张统计图，诊断、消融及性能数字齐备，但缺少compress-then-interact实际方法示意。"
+    },
+    {
+      "paper_title": "TimeFormer: Capturing Temporal Relationships of Deformable 3D Gaussians for Robust Reconstruction",
+      "conference": "ICCV",
+      "year": 2025,
+      "source_url": "https://openaccess.thecvf.com/content/ICCV2025/papers/Jiang_TimeFormer_Capturing_Temporal_Relationships_of_Deformable_3D_Gaussians_for_Robust_ICCV_2025_paper.pdf",
+      "review_stage": "local_page1_visual",
+      "decision": "not_selected",
+      "reason": "结果局部比较和时序attention示意及PSNR有，问题机制不如入选者明确；作为方法+结果备选，C已找到5个更适合的结构。"
+    },
+    {
+      "paper_title": "Rethinking Concept Bottleneck Models: From Pitfalls to Solutions",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Tapli_Rethinking_Concept_Bottleneck_Models_From_Pitfalls_to_Solutions_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页主要概念无关、线性和准确率差距四问题诊断，没有针对设计及改善全链。"
+    },
+    {
+      "paper_title": "SeD-UD: An Influence-Driven and Hierarchically-Decoupled Information Bottleneck for Multimodal Intent Recognition",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Li_SeD-UD_An_Influence-Driven_and_Hierarchically-Decoupled_Information_Bottleneck_for_Multimodal_Intent_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "传统与adaptive瓶颈示意有方法，无图内量化实验。"
+    },
+    {
+      "paper_title": "MeanFlow Transformers with Representation Autoencoders",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Hu_MeanFlow_Transformers_with_Representation_Autoencoders_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "图含decoder成本瓶颈和方案数值，但正式Figure1位于第2页，不符合首页限制。"
+    },
+    {
+      "paper_title": "CoRiM: Conflict-driven Risk Minimization for Dynamic Multimodal Fusion",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zou_CoRiM_Conflict-driven_Risk_Minimization_for_Dynamic_Multimodal_Fusion_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页仅冲突强度与融合增益统计，缺少提出的方法结构。"
+    },
+    {
+      "paper_title": "LEAD: Minimizing Learner-Expert Asymmetry in End-to-End Driving",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Nguyen_LEAD_Minimizing_Learner-Expert_Asymmetry_in_End-to-End_Driving_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "三个具体驾驶问题及针对干预，首页图内缺少量化实验证据。"
+    },
+    {
+      "paper_title": "On Token's Dilemma: Dynamic MoE with Drift-Aware Token Assignment for Continual Learning of Large Vision Language Models",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Zhao_On_Tokens_Dilemma_Dynamic_MoE_with_Drift-Aware_Token_Assignment_for_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页为CoIN性能雷达图，没有路由漂移诊断及针对机制。"
+    },
+    {
+      "paper_title": "Language-Free Generative Editing from One Visual Example",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Elezabi_Language-Free_Generative_Editing_from_One_Visual_Example_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "文本视觉不对齐和vision conditioning原理明确，但无图内量化实验。"
+    },
+    {
+      "paper_title": "Blink: Dynamic Visual Token Resolution for Enhanced Multimodal Understanding",
+      "conference": "CVPR",
+      "year": 2026,
+      "source_url": "https://openaccess.thecvf.com/content/CVPR2026/papers/Feng_Blink_Dynamic_Visual_Token_Resolution_for_Enhanced_Multimodal_Understanding_CVPR_2026_paper.pdf",
+      "review_stage": "official_pdf_search_excerpt",
+      "decision": "excluded",
+      "reason": "首页为post-hoc与逐层动态视觉机制图，没有实验量化区域。"
+    }
+  ],
+  "notes": [
+    "search_excerpt表示已实际检索官方PDF片段，未声称已下载或视觉查看。",
+    "accepted的正式页面已缓存，首页及400dpi最终PNG逐张查看。",
+    "跨组交接只计一个主类，不在C正式目录重复保存。"
+  ],
+  "decision_counts": {
+    "accepted": 5,
+    "transferred_to_B": 2,
+    "excluded": 59,
+    "transferred_to_A": 1,
+    "referred_to_D": 1,
+    "not_selected": 1
+  }
+}

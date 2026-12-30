@@ -1,0 +1,36 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="bubble_matrix" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Bubble matrix</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 09. Illustrative data only. Original physical size 207 × 92 pt. 气泡矩阵。横纵坐标定位数据集和方法，点面积映射非负数值，例如加速倍数。面积图例与正文使用同一比例。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-09-003">Speedup (×) ↑</text>
+<circle cx="156.666667" cy="10" r="4.8" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-004"/>
+<text x="168.666667" y="12.666667" text-anchor="start" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-09-005">1×</text>
+<circle cx="198.666667" cy="10" r="6.786667" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-006"/>
+<text x="210.666667" y="12.666667" text-anchor="start" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-09-007">2×</text>
+<circle cx="240.666667" cy="10" r="9.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-008"/>
+<text x="252.666667" y="12.666667" text-anchor="start" fill="#2E4352" font-size="8.0" font-weight="450" id="fig-09-009">4×</text>
+<text x="40.666667" y="49.333333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-010">Ref. 1</text>
+<line x1="52" x2="263.333333" y1="46.666667" y2="46.666667" stroke="#EFE2CE" stroke-width="0.866667" id="fig-09-011"/>
+<text x="70" y="28.666667" text-anchor="middle" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-012">D1</text>
+<circle cx="70" cy="46.666667" r="4.8" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-013"/>
+<text x="113.333333" y="28.666667" text-anchor="middle" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-014">D2</text>
+<circle cx="113.333333" cy="46.666667" r="5.473333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-015"/>
+<text x="156.666667" y="28.666667" text-anchor="middle" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-016">D3</text>
+<circle cx="156.666667" cy="46.666667" r="5.473333" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-017"/>
+<text x="200" y="28.666667" text-anchor="middle" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-018">D4</text>
+<circle cx="200" cy="46.666667" r="6.26" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-019"/>
+<text x="243.333333" y="28.666667" text-anchor="middle" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-020">D5</text>
+<circle cx="243.333333" cy="46.666667" r="7.28" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-021"/>
+<text x="40.666667" y="75.333333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-022">Ref. 2</text>
+<line x1="52" x2="263.333333" y1="72.666667" y2="72.666667" stroke="#EFE2CE" stroke-width="0.866667" id="fig-09-023"/>
+<circle cx="70" cy="72.666667" r="6.786667" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-024"/>
+<circle cx="113.333333" cy="72.666667" r="6.26" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-025"/>
+<circle cx="156.666667" cy="72.666667" r="7.74" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-026"/>
+<circle cx="200" cy="72.666667" r="7.28" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-027"/>
+<circle cx="243.333333" cy="72.666667" r="9.36" fill="#526879" stroke="none" stroke-width="0.666667" id="fig-09-028"/>
+<text x="40.666667" y="101.333333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-09-029">New</text>
+<line x1="52" x2="263.333333" y1="98.666667" y2="98.666667" stroke="#EFE2CE" stroke-width="0.866667" id="fig-09-030"/>
+<circle cx="70" cy="98.666667" r="8.313333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-031"/>
+<circle cx="113.333333" cy="98.666667" r="8.173333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-032"/>
+<circle cx="156.666667" cy="98.666667" r="9.6" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-033"/>
+<circle cx="200" cy="98.666667" r="7.886667" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-034"/>
+<circle cx="243.333333" cy="98.666667" r="8.453333" fill="#713E50" stroke="none" stroke-width="0.666667" id="fig-09-035"/>
+</svg>

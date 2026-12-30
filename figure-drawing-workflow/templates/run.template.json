@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "paper": {
+    "id": "__PAPER_ID__",
+    "draft": null,
+    "supplements": []
+  },
+  "library_path": null,
+  "output_dir": ".",
+  "design_path": "design.md",
+  "current_version": "v1",
+  "stage": "understanding",
+  "canvas": {
+    "width_pt": null,
+    "height_pt": null,
+    "paper_width_mm": null,
+    "expected_slides": 1
+  },
+  "style": {
+    "font_family": "Arial",
+    "min_font_pt": 5.0,
+    "max_font_pt": 8.0,
+    "font_sizes_pt": {
+      "caption": 13.58,
+      "method": 12.10,
+      "keyValue": 12.12,
+      "module": 11.58,
+      "node": 11.40,
+      "group": 11.30,
+      "takeaway": 11.80,
+      "operation": 10.40,
+      "label": 10.28,
+      "detail": 10.02,
+      "ratio": 10.94,
+      "category": 11.80,
+      "legend": 11.50,
+      "value": 11.10,
+      "tick": 10.30
+    }
+  },
+  "framework": {
+    "selection_sha256": null,
+    "basis_sha256": null,
+    "category": null,
+    "variant": null,
+    "scheme_paths": [],
+    "reference_paths": []
+  },
+  "panels": [
+    {
+      "id": "a",
+      "purpose": "problem",
+      "version": "v1",
+      "source_files": [],
+      "pptx_path": null,
+      "preview_paths": [],
+      "caption_path": null,
+      "render_receipt_path": null,
+      "check_report_path": null,
+      "review_report_path": null,
+      "user_confirmation": {
+        "status": "pending",
+        "version": null,
+        "pptx_sha256": null,
+        "caption_sha256": null,
+        "feedback": null,
+        "recorded_at": null
+      }
+    },
+    {
+      "id": "b",
+      "purpose": "method",
+      "version": "v1",
+      "source_files": [],
+      "pptx_path": null,
+      "preview_paths": [],
+      "caption_path": null,
+      "render_receipt_path": null,
+      "check_report_path": null,
+      "review_report_path": null,
+      "user_confirmation": {
+        "status": "pending",
+        "version": null,
+        "pptx_sha256": null,
+        "caption_sha256": null,
+        "feedback": null,
+        "recorded_at": null
+      }
+    },
+    {
+      "id": "c",
+      "purpose": "capabilities",
+      "version": "v1",
+      "source_files": [],
+      "pptx_path": null,
+      "preview_paths": [],
+      "caption_path": null,
+      "render_receipt_path": null,
+      "check_report_path": null,
+      "review_report_path": null,
+      "user_confirmation": {
+        "status": "pending",
+        "version": null,
+        "pptx_sha256": null,
+        "caption_sha256": null,
+        "feedback": null,
+        "recorded_at": null
+      }
+    },
+    {
+      "id": "d",
+      "purpose": "results",
+      "version": "v1",
+      "source_files": [],
+      "pptx_path": null,
+      "preview_paths": [],
+      "caption_path": null,
+      "render_receipt_path": null,
+      "check_report_path": null,
+      "review_report_path": null,
+      "user_confirmation": {
+        "status": "pending",
+        "version": null,
+        "pptx_sha256": null,
+        "caption_sha256": null,
+        "feedback": null,
+        "recorded_at": null
+      }
+    }
+  ],
+  "final": {
+    "id": "final",
+    "purpose": "complete single-slide teaser (a-d)",
+    "version": "v1",
+    "source_files": [],
+    "pptx_path": null,
+    "preview_paths": [],
+    "caption_path": null,
+    "render_receipt_path": null,
+    "check_report_path": null,
+    "review_report_path": null,
+    "user_confirmation": {
+      "status": "pending",
+      "version": null,
+      "pptx_sha256": null,
+      "caption_sha256": null,
+      "feedback": null,
+      "recorded_at": null
+    }
+  },
+  "unresolved_issues": [],
+  "drawing": {
+    "contributions": {},
+    "method_steps": [],
+    "icons": [],
+    "performance": {
+      "baseline": null,
+      "local_panels": [],
+      "groups": [],
+      "shortfall": null
+    },
+    "text_plan": {
+      "a": {
+        "role": null,
+        "title": null,
+        "parent_title": null,
+        "submodules": {},
+        "labels": [],
+        "explanation": null,
+        "takeaway": null,
+        "placement": null,
+        "grouping": null,
+        "source": null,
+        "paired": null
+      },
+      "b": {
+        "role": null,
+        "title": null,
+        "parent_title": null,
+        "submodules": {},
+        "labels": [],
+        "explanation": null,
+        "takeaway": null,
+        "placement": null,
+        "grouping": null,
+        "source": null,
+        "paired": null
+      },
+      "c": {
+        "role": null,
+        "title": null,
+        "parent_title": null,
+        "submodules": {},
+        "labels": [],
+        "explanation": null,
+        "takeaway": null,
+        "placement": null,
+        "grouping": null,
+        "source": null,
+        "paired": null
+      },
+      "d": {
+        "role": null,
+        "title": null,
+        "parent_title": null,
+        "submodules": {},
+        "labels": [],
+        "explanation": null,
+        "takeaway": null,
+        "placement": null,
+        "grouping": null,
+        "source": null,
+        "paired": null
+      }
+    }
+  }
+}

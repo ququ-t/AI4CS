@@ -1,0 +1,391 @@
+[
+  {
+    "project": "PEAR / RURL",
+    "version": "PPTX v5",
+    "role": "宽幅主参考",
+    "source_png": "figure1-teaser_figure/pear-pptx-teaser-v5/PEAR_RURL_Real_Robots_Figure1_Teaser_v5.png",
+    "source_sha256": "874abf861a2554f775966b2256afb29aeb28ea9f17f7055bce695a714fd07f24",
+    "source_size_px": [
+      3984,
+      2316
+    ],
+    "source_size_pt": [
+      478.125,
+      278.0
+    ],
+    "source_aspect": 1.71987,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/pear-pptx-teaser-v5/PEAR_RURL_Real_Robots_Figure1_Teaser_v5.pptx",
+    "editable_source_sha256": "f572a0d944f482ec6c9b958edd142d2a339002decd6d0a9890ff81f43bda9bd4",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。照片为可替换的位图。数据标记为形状，未发现绑定工作表的图表。",
+    "slide_number": 1,
+    "group": null,
+    "group_xywh_pt": null,
+    "native_objects": {
+      "shapes": 457,
+      "text_shapes": 89,
+      "custom_geometries": 206,
+      "pictures": 2,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "source_slide_objects": {
+      "shapes": 457,
+      "text_shapes": 89,
+      "custom_geometries": 206,
+      "pictures": 2,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/pear-pptx-teaser-v5/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/paper2611-pptx-teaser-v5/render03/validated/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/paper2611-pptx-teaser-v5/render03/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/pear-pptx-teaser-v5/a_work/draw.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/a_work/scenes.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/draw_bcd.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/scenes.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/native_helpers.mjs",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/merge_render.ps1",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/reproduce.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/pear-pptx-teaser-v5/teaser_audit.md",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/teaser_data.json",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/native_audit.json",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/README.md",
+      "figure1-teaser_figure/pear-pptx-teaser-v5/assets/fig7_Im2.jpg",
+      "figure1-teaser_figure/pear-pptx-teaser-v4/PEAR_RURL_Real_Robots_Figure1_Teaser_v4.pptx"
+    ],
+    "source_layout_cut": "完整 PNG，字节复制。",
+    "source_groups_xywh_pt": {
+      "Panel_a": [
+        5.0,
+        5.0,
+        105.0,
+        177.0
+      ],
+      "Panel_b": [
+        115.0,
+        5.0,
+        246.0,
+        180.0
+      ],
+      "Panel_c": [
+        366.0,
+        5.0,
+        107.0,
+        174.0
+      ],
+      "Panel_d": [
+        5.0,
+        187.0,
+        468.0,
+        89.0
+      ]
+    },
+    "id": "pear_v5",
+    "file": "pear_v5.png",
+    "panel": "abcd",
+    "source_id": "pear_v5",
+    "purpose": "双失败场景引出训练与部署，右侧能力环区分方法，底部三组成功率对应不同问题。适合方法解释占主位的论文。",
+    "extraction": "original_png",
+    "crop_xyxy_px": null,
+    "size_px": [
+      3984,
+      2316
+    ],
+    "white_margins_ltrb_px": [
+      41,
+      66,
+      42,
+      25
+    ],
+    "pixel_match": true,
+    "sha256": "874abf861a2554f775966b2256afb29aeb28ea9f17f7055bce695a714fd07f24",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_abcd_R01",
+    "partition": "abcd",
+    "subfigure": "整图",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/references/pear_v5.png",
+    "region_key": "pear_v5",
+    "source_origin": "local_history",
+    "scope": "complete_figure",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "source_layout": "(a)(b)(c) / (d)",
+    "children": [
+      "pear_v5_a",
+      "pear_v5_b",
+      "pear_v5_c",
+      "pear_v5_d"
+    ]
+  },
+  {
+    "project": "DPara",
+    "version": "PPTX wide v5",
+    "role": "宽幅主参考",
+    "source_png": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v5.png",
+    "source_sha256": "a49b67caa65b34d982b7db5ff1dfef46cd187776cbe26dfbc7edc4afa567239c",
+    "source_size_px": [
+      3300,
+      1886
+    ],
+    "source_size_pt": [
+      448.0,
+      256.0
+    ],
+    "source_aspect": 1.75,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v5.pptx",
+    "editable_source_sha256": "9ee469563d51194800fe7871716bb9f97c30c2eaad422032ee97435efd455e78",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。数据标记为形状，未发现绑定工作表的图表。",
+    "slide_number": 1,
+    "group": null,
+    "group_xywh_pt": null,
+    "native_objects": {
+      "shapes": 312,
+      "text_shapes": 84,
+      "custom_geometries": 96,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 16
+    },
+    "source_slide_objects": {
+      "shapes": 312,
+      "text_shapes": 84,
+      "custom_geometries": 96,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 16
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/dpara-pptx-wide-v5/validated/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/dpara-pptx-wide-v5/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/a_work/draw_a.mjs",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/draw_bcd.mjs",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/native_helpers.mjs",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/source/merge_render.ps1",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/edit_legend.py",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/render.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v4.pptx",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/teaser_audit.md",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/teaser_audit.md",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/teaser_data.json",
+      "figure1-teaser_figure/dpara-pptx-wide-teaser-v5/edit_manifest.json"
+    ],
+    "source_layout_cut": "完整 PNG，字节复制。",
+    "source_groups_xywh_pt": {
+      "Panel_a": [
+        5.0,
+        5.0,
+        105.0,
+        111.0
+      ],
+      "Panel_b": [
+        116.0,
+        5.0,
+        218.0,
+        122.0
+      ],
+      "Panel_c": [
+        340.0,
+        5.0,
+        104.0,
+        121.0
+      ],
+      "Panel_d": [
+        5.0,
+        128.0,
+        439.0,
+        126.0
+      ],
+      "Panel_layout": [
+        0.0,
+        0.0,
+        448.0,
+        127.01
+      ]
+    },
+    "id": "dpara_wide_v5",
+    "file": "dpara_wide_v5.png",
+    "panel": "abcd",
+    "source_id": "dpara_wide_v5",
+    "purpose": "上排压缩到约半高，留出两行多条件实验带。适合同时呈现主指标和次变量的论文。",
+    "extraction": "original_png",
+    "crop_xyxy_px": null,
+    "size_px": [
+      3300,
+      1886
+    ],
+    "white_margins_ltrb_px": [
+      36,
+      52,
+      36,
+      23
+    ],
+    "pixel_match": true,
+    "sha256": "a49b67caa65b34d982b7db5ff1dfef46cd187776cbe26dfbc7edc4afa567239c",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_abcd_R02",
+    "partition": "abcd",
+    "subfigure": "整图",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/references/dpara_wide_v5.png",
+    "region_key": "dpara_wide_v5",
+    "source_origin": "local_history",
+    "scope": "complete_figure",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "legend_source": "dpara_wide_v5_d.png",
+    "predecessor_pptx": "figure1-teaser_figure/dpara-pptx-wide-teaser-v4/DPara_Parallel_Speculative_Decoding_Figure1_Teaser_v4.pptx",
+    "source_layout": "(a)(b)(c) / (d)",
+    "children": [
+      "dpara_wide_v5_a",
+      "dpara_wide_v5_b",
+      "dpara_wide_v5_c",
+      "dpara_wide_v5_d"
+    ]
+  },
+  {
+    "project": "Ancient Language",
+    "version": "2026-12-09 / v1",
+    "role": "较高的同构变体",
+    "source_png": "figure1-teaser_figure/five-papers-20261209-v1/ancient/teaser_figure.png",
+    "source_sha256": "ac19053981d39439c2be0821db6920bf61400dbee1f08e6a151135cf5db3b04d",
+    "source_size_px": [
+      4252,
+      3358
+    ],
+    "source_size_pt": [
+      510.25,
+      403.0
+    ],
+    "source_aspect": 1.26613,
+    "editable_source_found": true,
+    "editable_source": "figure1-teaser_figure/five-papers-20261209-v1/ancient/Ancient_Language_Role_Interaction_Figure1_Teaser_v1.pptx",
+    "editable_source_sha256": "d80bb6360a120d2f3fcf4bb256d96ba18272579af018ad21fdc5b9c9c7aa5958",
+    "format": "PPTX",
+    "editability": "可编辑原生形状与文字。数据标记为形状，未发现绑定工作表的图表。",
+    "slide_number": 1,
+    "group": null,
+    "group_xywh_pt": null,
+    "native_objects": {
+      "shapes": 140,
+      "text_shapes": 51,
+      "custom_geometries": 64,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "source_slide_objects": {
+      "shapes": 140,
+      "text_shapes": 51,
+      "custom_geometries": 64,
+      "pictures": 0,
+      "connectors": 0,
+      "graphic_frames": 0,
+      "annular_cells": 9
+    },
+    "native_chart_parts": 0,
+    "source_pptx_sha256_matches_render_report": true,
+    "render_report": "figure1-teaser_figure/five-papers-20261209-v1/ancient/powerpoint_render_report.json",
+    "historical_run": "codex_workplace/five-teasers-20261209/ancient/render03/final/teaser_figure.pptx",
+    "historical_render": "codex_workplace/five-teasers-20261209/ancient/render03/preview/teaser_figure.png",
+    "historical_render_rgb_matches": true,
+    "scripts": [
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/draw.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/native_helpers.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/finalize.mjs",
+      "figure1-teaser_figure/five-papers-20261209-v1/process_figures.ps1",
+      "figure1-teaser_figure/five-papers-20261209-v1/reproduce.ps1"
+    ],
+    "evidence": [
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/teaser_audit.md",
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/teaser_data.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/ancient/native_audit.json",
+      "figure1-teaser_figure/five-papers-20261209-v1/README.md"
+    ],
+    "source_layout_cut": "完整 PNG，字节复制。",
+    "source_groups_xywh_pt": {
+      "Panel_a": [
+        8.0,
+        8.0,
+        118.0,
+        221.0
+      ],
+      "Panel_b": [
+        138.0,
+        8.0,
+        220.0,
+        231.0
+      ],
+      "Panel_c": [
+        370.0,
+        8.0,
+        132.0,
+        226.0
+      ],
+      "Panel_d": [
+        8.0,
+        253.0,
+        494.0,
+        139.0
+      ]
+    },
+    "id": "ancient_v1",
+    "file": "ancient_v1.png",
+    "panel": "abcd",
+    "source_id": "ancient_v1",
+    "purpose": "保留上三下通栏的较高版。双通路检索与开发集混合结果对应，适合观察证据层级，勿照搬整图高度。",
+    "extraction": "original_png",
+    "crop_xyxy_px": null,
+    "size_px": [
+      4252,
+      3358
+    ],
+    "white_margins_ltrb_px": [
+      66,
+      104,
+      142,
+      103
+    ],
+    "pixel_match": true,
+    "sha256": "ac19053981d39439c2be0821db6920bf61400dbee1f08e6a151135cf5db3b04d",
+    "same_version_svg_in_delivery_dir": false,
+    "ref_id": "ABCD_abcd_R03",
+    "partition": "abcd",
+    "subfigure": "整图",
+    "png_path": "composite-frameworks/ABCD_composite_teaser/references/ancient_v1.png",
+    "region_key": "ancient_v1",
+    "source_origin": "local_history",
+    "scope": "complete_figure",
+    "crop_coordinate_system": "原 PNG 左上为原点。像素框 [left, top, right, bottom] 排除右边和下边。null 代表整文件。",
+    "source_path_base": "AI4CS/",
+    "verified_crops": "与来源像素逐点比对，另用缩略图目视检查边界。",
+    "source_layout": "(a)(b)(c) / (d)",
+    "children": [
+      "ancient_v1_a",
+      "ancient_v1_b",
+      "ancient_v1_c",
+      "ancient_v1_d"
+    ]
+  }
+]

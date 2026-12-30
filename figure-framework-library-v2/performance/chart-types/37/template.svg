@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="confusion" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Confusion matrix</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 37. Illustrative data only. Original physical size 207 × 92 pt. 混淆矩阵。行表示真实类别，列表示预测类别，格内写计数或归一化比例。示意图按行归一化。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-37-003">True ↓    Predicted →</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-37-004">Row share (%)</text>
+<text x="84.113333" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-37-005">A</text>
+<text x="148.333333" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-37-006">B</text>
+<text x="212.553333" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-37-007">C</text>
+<text x="45.333333" y="44" text-anchor="end" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-37-008">A</text>
+<rect x="52.666667" y="27.333333" width="62.886667" height="28" fill="#3B1022" rx="1.2" opacity="1" id="fig-37-009"/>
+<text x="84.113333" y="44.28" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-37-010">86</text>
+<rect x="116.886667" y="27.333333" width="62.886667" height="28" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-37-011"/>
+<text x="148.333333" y="44.28" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-37-012">9</text>
+<rect x="181.113333" y="27.333333" width="62.886667" height="28" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-37-013"/>
+<text x="212.553333" y="44.28" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-37-014">5</text>
+<text x="45.333333" y="73.333333" text-anchor="end" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-37-015">B</text>
+<rect x="52.666667" y="56.666667" width="62.886667" height="28" fill="#C997A3" rx="1.2" opacity="1" id="fig-37-016"/>
+<text x="84.113333" y="73.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-37-017">17</text>
+<rect x="116.886667" y="56.666667" width="62.886667" height="28" fill="#713E50" rx="1.2" opacity="1" id="fig-37-018"/>
+<text x="148.333333" y="73.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-37-019">72</text>
+<rect x="181.113333" y="56.666667" width="62.886667" height="28" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-37-020"/>
+<text x="212.553333" y="73.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-37-021">11</text>
+<text x="45.333333" y="102.666667" text-anchor="end" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-37-022">C</text>
+<rect x="52.666667" y="86" width="62.886667" height="28" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-37-023"/>
+<text x="84.113333" y="102.946667" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-37-024">2</text>
+<rect x="116.886667" y="86" width="62.886667" height="28" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-37-025"/>
+<text x="148.333333" y="102.946667" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-37-026">8</text>
+<rect x="181.113333" y="86" width="62.886667" height="28" fill="#3B1022" rx="1.2" opacity="1" id="fig-37-027"/>
+<text x="212.553333" y="102.946667" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-37-028">90</text>
+</svg>

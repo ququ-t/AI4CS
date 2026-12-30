@@ -1,0 +1,50 @@
+[
+  {
+    "id": "UniDD",
+    "native_page_content_preserved": true,
+    "png_size": [
+      2651,
+      924
+    ],
+    "pdf_page_size": [
+      477,
+      166
+    ],
+    "review_status": "passed_final_png_visual_review",
+    "notes": "All figure panels, labels, legends and measured values retained; title/authors/body/caption excluded; no recoloring/redrawing.",
+    "native_cropped_pdf_rendered_and_visually_reviewed": true,
+    "native_pdf_review_sheet": null
+  },
+  {
+    "id": "LamRA",
+    "native_page_content_preserved": true,
+    "png_size": [
+      2751,
+      1118
+    ],
+    "pdf_page_size": [
+      495,
+      201
+    ],
+    "review_status": "passed_final_png_visual_review",
+    "notes": "All figure panels, labels, legends and measured values retained; title/authors/body/caption excluded; no recoloring/redrawing.",
+    "native_cropped_pdf_rendered_and_visually_reviewed": true,
+    "native_pdf_review_sheet": null
+  },
+  {
+    "id": "CUE",
+    "native_page_content_preserved": true,
+    "png_size": [
+      1262,
+      1228
+    ],
+    "pdf_page_size": [
+      227,
+      221
+    ],
+    "review_status": "passed_final_png_visual_review",
+    "notes": "All figure panels, labels, legends and measured values retained; title/authors/body/caption excluded; no recoloring/redrawing.",
+    "native_cropped_pdf_rendered_and_visually_reviewed": true,
+    "native_pdf_review_sheet": null
+  }
+]

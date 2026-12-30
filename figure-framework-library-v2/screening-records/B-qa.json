@@ -1,0 +1,157 @@
+[
+  {
+    "paper_title": "REPA-E: Unlocking VAE for End-to-End Tuning of Latent Diffusion Transformers",
+    "png_size": [
+      2762,
+      918
+    ],
+    "png_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "pdf_pages": 1,
+    "pdf_mediabox": [
+      57.0,
+      372.0,
+      554.0,
+      537.0
+    ],
+    "pdf_cropbox": [
+      57.0,
+      372.0,
+      554.0,
+      537.0
+    ],
+    "original_page_content_stream_preserved": true,
+    "content_stream_sha256": "4dc329fe4901cdc5c1f78c9467751dda0a295af8794a0159018dd12f9b9ee88a",
+    "page1_visual_reviewed": true,
+    "final_png_visual_reviewed": true,
+    "crop_has_caption": false,
+    "cropped_pdf_render_visual_reviewed": true,
+    "visual_review_result": "完整机制、图例、坐标和数值均保留；未含标题、正文或caption；无观察到的截字或裁断。"
+  },
+  {
+    "paper_title": "Cross-Architecture Distillation Made Simple with Redundancy Suppression",
+    "png_size": [
+      1334,
+      1017
+    ],
+    "png_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "pdf_pages": 1,
+    "pdf_mediabox": [
+      316.0,
+      398.0,
+      556.0,
+      581.0
+    ],
+    "pdf_cropbox": [
+      316.0,
+      398.0,
+      556.0,
+      581.0
+    ],
+    "original_page_content_stream_preserved": true,
+    "content_stream_sha256": "452a6c0190e42b552d777734942a55e68082fb73d687c762f4a39fa630003cd3",
+    "page1_visual_reviewed": true,
+    "final_png_visual_reviewed": true,
+    "crop_has_caption": false,
+    "cropped_pdf_render_visual_reviewed": true,
+    "visual_review_result": "完整机制、图例、坐标和数值均保留；未含标题、正文或caption；无观察到的截字或裁断。"
+  },
+  {
+    "paper_title": "MambaOut: Do We Really Need Mamba for Vision?",
+    "png_size": [
+      2762,
+      1151
+    ],
+    "png_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "pdf_pages": 1,
+    "pdf_mediabox": [
+      57.0,
+      358.0,
+      554.0,
+      565.0
+    ],
+    "pdf_cropbox": [
+      57.0,
+      358.0,
+      554.0,
+      565.0
+    ],
+    "original_page_content_stream_preserved": true,
+    "content_stream_sha256": "3d16af07bc25a809878cd67fc3cd06537d7066c0c373f8a6f675f0eedd350774",
+    "page1_visual_reviewed": true,
+    "final_png_visual_reviewed": true,
+    "crop_has_caption": false,
+    "cropped_pdf_render_visual_reviewed": true,
+    "visual_review_result": "完整机制、图例、坐标和数值均保留；未含标题、正文或caption；无观察到的截字或裁断。"
+  },
+  {
+    "paper_title": "Rewrite the Stars",
+    "png_size": [
+      1368,
+      823
+    ],
+    "png_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "pdf_pages": 1,
+    "pdf_mediabox": [
+      307.0,
+      440.0,
+      553.0,
+      588.0
+    ],
+    "pdf_cropbox": [
+      307.0,
+      440.0,
+      553.0,
+      588.0
+    ],
+    "original_page_content_stream_preserved": true,
+    "content_stream_sha256": "b345c53276aeb3526f3cf35e87c920ad53e07dc0d6380828dc6923b7776bc5f6",
+    "page1_visual_reviewed": true,
+    "final_png_visual_reviewed": true,
+    "crop_has_caption": false,
+    "cropped_pdf_render_visual_reviewed": true,
+    "visual_review_result": "完整机制、图例、坐标和数值均保留；未含标题、正文或caption；无观察到的截字或裁断。"
+  },
+  {
+    "paper_title": "Sketch Down the FLOPs: Towards Efficient Networks for Human Sketch",
+    "png_size": [
+      1329,
+      590
+    ],
+    "png_dpi": [
+      399.9992,
+      399.9992
+    ],
+    "pdf_pages": 1,
+    "pdf_mediabox": [
+      316.0,
+      457.0,
+      555.0,
+      563.0
+    ],
+    "pdf_cropbox": [
+      316.0,
+      457.0,
+      555.0,
+      563.0
+    ],
+    "original_page_content_stream_preserved": true,
+    "content_stream_sha256": "ac523d1ce2c04fc6c6db4b2591809ab2ff5755da024f8df4190d46b2e6e01521",
+    "page1_visual_reviewed": true,
+    "final_png_visual_reviewed": true,
+    "crop_has_caption": false,
+    "cropped_pdf_render_visual_reviewed": true,
+    "visual_review_result": "完整机制、图例、坐标和数值均保留；未含标题、正文或caption；无观察到的截字或裁断。"
+  }
+]

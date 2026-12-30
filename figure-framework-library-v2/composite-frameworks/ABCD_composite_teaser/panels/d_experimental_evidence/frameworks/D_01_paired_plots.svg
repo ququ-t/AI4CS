@@ -1,0 +1,48 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" id="D_01_paired_plots" viewBox="0 0 502 100" width="502pt" height="100pt">
+  <rect id="canvas_background" width="502" height="100" fill="#FFFFFF"/>
+  <g id="panel_d">
+    <g id="d_group_header">
+      <text id="d_index" x="5" y="14.8712" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="9.8" font-weight="700" text-anchor="start">(d)</text>
+      <text id="d_title" x="21" y="14.8024" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="9.6" font-weight="700" text-anchor="start">Experimental evidence</text>
+    </g>
+    <g id="d_group_shared_key">
+      <text id="d_metric" x="149" y="14.3208" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8.2" font-weight="700" text-anchor="start">[Metric · unit · direction]</text>
+      <circle cx="309" cy="11.5" r="2.9" id="d_proposed_swatch" fill="#8FD3C0" stroke="#006F68" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="d_proposed_title" x="315" y="14.252" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="start">Proposed</text>
+      <circle cx="370" cy="11.5" r="2.9" id="d_baseline_a_swatch" fill="#AEC4D6" stroke="#445E70" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="d_baseline_a_title" x="376" y="14.252" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="start">Baseline A</text>
+      <circle cx="436" cy="11.5" r="2.9" id="d_baseline_b_swatch" fill="#D1DDE4" stroke="#445E70" stroke-width="0.6" stroke-linejoin="round"/>
+      <text id="d_baseline_b_title" x="442" y="14.252" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="8" font-weight="700" text-anchor="start">Baseline B</text>
+    </g>
+    <g id="d_group_plot_0">
+      <text id="d_plot_0_facet" x="5" y="32.424" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="700" text-anchor="start">[Condition A]</text>
+      <text id="d_plot_0_delta" x="238" y="32.2864" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="8.1" font-weight="700" text-anchor="end">[Change]</text>
+      <path d="M11 43 L238 43" id="d_plot_0_grid_0" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M11 55 L238 55" id="d_plot_0_grid_1" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M11 67 L238 67" id="d_plot_0_grid_2" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M11 42 L11 79 L238 79" id="d_plot_0_axes" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <path d="M48.83331 79 L48.83331 81" id="d_plot_0_tick_0" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_0_category_0" x="48.83331" y="90.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category A</text>
+      <path d="M124.5 79 L124.5 81" id="d_plot_0_tick_1" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_0_category_1" x="124.5" y="90.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category B</text>
+      <path d="M200.16669 79 L200.16669 81" id="d_plot_0_tick_2" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_0_category_2" x="200.16669" y="90.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category C</text>
+    </g>
+    <g id="d_group_plot_1">
+      <text id="d_plot_1_facet" x="260" y="32.424" fill="#172F46" font-family="Arial, Liberation Sans, sans-serif" font-size="8.5" font-weight="700" text-anchor="start">[Condition B]</text>
+      <text id="d_plot_1_delta" x="493" y="32.2864" fill="#006F68" font-family="Arial, Liberation Sans, sans-serif" font-size="8.1" font-weight="700" text-anchor="end">[Change]</text>
+      <path d="M266 43 L493 43" id="d_plot_1_grid_0" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M266 55 L493 55" id="d_plot_1_grid_1" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M266 67 L493 67" id="d_plot_1_grid_2" fill="none" stroke="#DDE6EB" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M266 42 L266 79 L493 79" id="d_plot_1_axes" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <path d="M303.83331 79 L303.83331 81" id="d_plot_1_tick_0" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_1_category_0" x="303.83331" y="90.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category A</text>
+      <path d="M379.5 79 L379.5 81" id="d_plot_1_tick_1" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_1_category_1" x="379.5" y="90.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category B</text>
+      <path d="M455.16669 79 L455.16669 81" id="d_plot_1_tick_2" fill="none" stroke="#8DA3B0" stroke-width="0.7" stroke-linejoin="round"/>
+      <text id="d_plot_1_category_2" x="455.16669" y="90.1488" fill="#445E70" font-family="Arial, Liberation Sans, sans-serif" font-size="7.7" font-weight="400" text-anchor="middle">Category C</text>
+    </g>
+    <path d="M251 27 L251 91" id="d_plot_separator" fill="none" stroke="#CBD9DF" stroke-width="0.65" stroke-linejoin="round"/>
+  </g>
+</svg>

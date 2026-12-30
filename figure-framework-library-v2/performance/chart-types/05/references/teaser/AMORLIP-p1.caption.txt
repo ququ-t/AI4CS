@@ -1,0 +1,1 @@
+Figure 1: AMORLIP consistently delivers performance gain over CLIP across various tasks. The bar plot represents the absolute per- formance improvements (%) over CLIP [51] in ImageNet classification, retrieval, and overall across the 38 DataComp tasks [23].

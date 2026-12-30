@@ -1,0 +1,71 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" parity plot true predicted MAE test set prediction materials ML filetype:pdf",
+      "site:proceedings.mlr.press \"diagonal\" \"Each point\" dataset method accuracy comparison y=x Figure 1 datasets",
+      "site:proceedings.mlr.press \"Figure 1. Each point\" diagonal dataset classification accuracy better comparison tasks filetype:pdf",
+      "site:aclanthology.org \"Figure 1\" \"diagonal line\" accuracy performance each dot model dataset each dot filetype:pdf",
+      "site:aclanthology.org \"Figure 1: Scatter plot\" points above the diagonal line performance BLEU each point below diagonal",
+      "site:proceedings.mlr.press \"above the diagonal\" accuracy each point Figure 1. method datasets diagonal y = x",
+      "site:openaccess.thecvf.com \"above the diagonal\" methods Figure 1 dot accuracy classification categories below diagonal",
+      "SAT solver runtimes 'Figure 1: Scatter plot' below diagonal solving time runtime SAT solver plot speedup seconds PDF",
+      "\"Figure 1: Scatter plot\" \"above\" diagonal BLEU baseline systems performance site:aclanthology.org/2025",
+      "site:openaccess.thecvf.com \"Figure 1.\" \"diagonal line\" ours performance each dot point baseline 'above the' accuracy classification 2025",
+      "site:aclanthology.org \"Figure 1: Comparison\" \"dashed line\" y=x scatter plot model performance above diagonal tasks accuracy"
+    ],
+    "notes": "检索 PMLR、ACL 等首页与预测性能图。首页若为两个不同指标的散点或一致线缺失不取。 补查 ACL、CVF、PMLR 及本地全文首页矢量对象。ICML 2023 图 1 使用同一模型的两次准确率，核对页 4 训练与评价协议及六幅图等值线横纵跨度。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Accuracy on the Curve: On the Nonlinear Correlation of ML Performance Between Data Subpopulations",
+        "venue": "ICML",
+        "year": 2023,
+        "url": "https://proceedings.mlr.press/v202/liang23d.html",
+        "pdf": "https://proceedings.mlr.press/v202/liang23d/liang23d.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 六个配对散点分面",
+        "image": "teaser/11_2023_AccuracyOnCurve_F1.png",
+        "analysis": "teaser/11_2023_AccuracyOnCurve_F1.md",
+        "bbox_pt": [
+          305,
+          289,
+          543,
+          478
+        ],
+        "original_pdf_crop": "teaser/11_2023_AccuracyOnCurve_F1.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"Figure\" parity plot true predicted MAE test set prediction materials ML results filetype:pdf",
+      "site:proceedings.mlr.press \"diagonal\" \"Each point\" dataset method accuracy comparison y=x Figure 1 datasets",
+      "site:proceedings.mlr.press \"Figure 1. Each point\" diagonal dataset classification accuracy better comparison tasks filetype:pdf",
+      "site:aclanthology.org \"Figure 1\" \"diagonal line\" accuracy performance each dot model dataset each dot filetype:pdf"
+    ],
+    "notes": "核实 UCR 对照图坐标同量、虚线等值，排除普通回归拟合线与异量双轴图。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Soft-DTW: a Differentiable Loss Function for Time-Series",
+        "venue": "ICML",
+        "year": 2017,
+        "url": "https://proceedings.mlr.press/v70/cuturi17a.html",
+        "pdf": "https://proceedings.mlr.press/v70/cuturi17a/cuturi17a.pdf",
+        "page": 8,
+        "figure": "Figure 7",
+        "image": "experiments/SoftDTW-p8.png",
+        "analysis": "experiments/SoftDTW-p8.md",
+        "crop_pt": [
+          55,
+          258,
+          289,
+          382
+        ],
+        "vector": "experiments/SoftDTW-p8.pdf",
+        "dpi": 400,
+        "caption": "experiments/SoftDTW-p8.caption.txt"
+      }
+    ]
+  }
+}

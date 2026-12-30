@@ -1,0 +1,53 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"SLO Attainment\" request rate 2025 filetype:pdf",
+      "site:proceedings.mlsys.org \"Figure 1\" \"SLO attainment\" query rate request rate after:2024-01-01",
+      "site:proceedings.mlsys.org \"Figure 1\" \"SLO attainment\" load after:2024-01-01",
+      "\"Figure 1\" \"SLO Attainment\" \"Request Rate\" site:vldb.org/pvldb/vol19 OR site:openreview.net 2025 2026",
+      "\"Figure 1\" \"SLO Attainment\" system \"RPS\" serving site:proceedings.neurips.cc 2025"
+    ],
+    "notes": "SOLA 第 1 页在一个请求速率下给出两项延迟分布和联合达标比例。仅保留作相近参考。DistServe 的正式 PDF 有封页，Figure 1 在第 2 页且纵轴为时延。",
+    "items": [
+      {
+        "match": "related",
+        "title": "SOLA: Optimizing SLO Attainment for Large Language Model Serving with State-Aware Scheduling",
+        "venue": "MLSys",
+        "year": 2025,
+        "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/bc82dbfbfa43232be85b8d9838f49c3e-Abstract-Conference.html",
+        "pdf": "https://proceedings.mlsys.org/paper_files/paper/2025/file/bc82dbfbfa43232be85b8d9838f49c3e-Paper-Conference.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/2025_MLSys_SOLA_F1.png",
+        "analysis": "teaser/2025_MLSys_SOLA_F1.md"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:usenix.org/system/files \"SLO Attainment\" request rate OSDI 2025",
+      "site:proceedings.mlsys.org \"Figure 1\" \"SLO attainment\" query rate request rate after:2024-01-01",
+      "site:proceedings.mlsys.org \"Figure 1\" \"SLO attainment\" load after:2024-01-01",
+      "\"Figure 1\" \"SLO Attainment\" \"Request Rate\" site:vldb.org/pvldb/vol19 OR site:openreview.net 2025 2026",
+      "\"Figure 1\" \"SLO Attainment\" system \"RPS\" serving site:proceedings.neurips.cc 2025"
+    ],
+    "notes": "SOLA 第 9 页报告随请求率变化的达标比例，依赖表 3 中逐条件双门限。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "SOLA: Optimizing SLO Attainment for Large Language Model Serving with State-Aware Scheduling",
+        "venue": "MLSys",
+        "year": 2025,
+        "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/bc82dbfbfa43232be85b8d9838f49c3e-Abstract-Conference.html",
+        "pdf": "https://proceedings.mlsys.org/paper_files/paper/2025/file/bc82dbfbfa43232be85b8d9838f49c3e-Paper-Conference.pdf",
+        "page": 9,
+        "figure": "Figure 7",
+        "image": "experiments/2025_MLSys_SOLA_F7.png",
+        "analysis": "experiments/2025_MLSys_SOLA_F7.md",
+        "recommended": true,
+        "recommendation_reason": "横轴是每秒请求数，纵轴是联合达标比例。上下两排分别使用紧、松门限，列分工作负载，方法图例只占一行。",
+        "recommended_view": "experiments/2025_MLSys_SOLA_F7.png"
+      }
+    ]
+  }
+}

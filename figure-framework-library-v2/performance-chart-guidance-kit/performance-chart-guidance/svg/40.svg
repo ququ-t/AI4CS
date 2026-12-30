@@ -1,0 +1,37 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="calibration" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Reliability diagram</title><desc>Example 40. Illustrative data only. Original physical size 207 × 92 pt. 可靠性图／校准曲线。将预测概率分箱，横轴为箱内平均预测概率，纵轴为真实正例率。等值对角线表示完美校准。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-40-003">Observed fraction</text>
+<line x1="178" x2="190" y1="7.333333" y2="7.333333" stroke="#4459A0" stroke-width="1.666667" stroke-dasharray="3.333333 1.333333" id="fig-40-004"/>
+<line x1="224.666667" x2="236.666667" y1="7.333333" y2="7.333333" stroke="#007B72" stroke-width="1.666667" id="fig-40-005"/>
+<text x="194" y="10" text-anchor="start" fill="#476076" font-size="6.2pt" font-weight="500" id="fig-40-006">Ref.</text>
+<text x="240.666667" y="10" text-anchor="start" fill="#476076" font-size="6.2pt" font-weight="500" id="fig-40-007">New</text>
+<line x1="28" x2="260" y1="92.666667" y2="92.666667" stroke="#D9E3E8" stroke-width="0.666667" id="fig-40-008"/>
+<text x="22.666667" y="95.333333" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-009">0</text>
+<line x1="28" x2="260" y1="56" y2="56" stroke="#D9E3E8" stroke-width="0.666667" id="fig-40-010"/>
+<text x="22.666667" y="58.666667" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-011">0.5</text>
+<line x1="28" x2="260" y1="19.333333" y2="19.333333" stroke="#D9E3E8" stroke-width="0.666667" id="fig-40-012"/>
+<text x="22.666667" y="22" text-anchor="end" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-013">1</text>
+<line x1="28" x2="28" y1="19.333333" y2="92.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-40-014"/>
+<line x1="28" x2="260" y1="92.666667" y2="92.666667" stroke="#94A5BC" stroke-width="0.666667" id="fig-40-015"/>
+<text x="28" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-016">0</text>
+<text x="86" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-017">0.25</text>
+<text x="144" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-018">0.5</text>
+<text x="202" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-019">0.75</text>
+<text x="260" y="103.333333" text-anchor="middle" fill="#476076" font-size="6pt" font-weight="450" id="fig-40-020">1</text>
+<text x="144" y="117.333333" text-anchor="middle" fill="#476076" font-size="6.25pt" font-weight="550" id="fig-40-021">Predicted probability</text>
+<line x1="28" x2="260" y1="92.666667" y2="19.333333" stroke="#6D8193" stroke-width="0.866667" stroke-dasharray="2.666667 2" id="fig-40-022"/>
+<path d="M52.04,80.933333 L87.466667,75.86 L125.553333,49.266667 L165.34,51.646667 L203.306667,35.466667 L236.786667,31.98" stroke="#4459A0" stroke-width="1.466667" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" stroke-dasharray="3.333333 1.333333" id="fig-40-023"/>
+<circle cx="52.04" cy="80.933333" r="2.4" fill="#4459A0" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-024"/>
+<circle cx="87.466667" cy="75.86" r="2.4" fill="#4459A0" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-025"/>
+<circle cx="125.553333" cy="49.266667" r="2.4" fill="#4459A0" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-026"/>
+<circle cx="165.34" cy="51.646667" r="2.4" fill="#4459A0" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-027"/>
+<circle cx="203.306667" cy="35.466667" r="2.4" fill="#4459A0" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-028"/>
+<circle cx="236.786667" cy="31.98" r="2.4" fill="#4459A0" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-029"/>
+<path d="M51.626667,90.96 L86.9,72.5 L126.026667,56.893333 L165.12,50.966667 L203.62,25.446667 L233.906667,23.3" stroke="#007B72" stroke-width="1.466667" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="1" id="fig-40-030"/>
+<circle cx="51.626667" cy="90.96" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-031"/>
+<circle cx="86.9" cy="72.5" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-032"/>
+<circle cx="126.026667" cy="56.893333" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-033"/>
+<circle cx="165.12" cy="50.966667" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-034"/>
+<circle cx="203.62" cy="25.446667" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-035"/>
+<circle cx="233.906667" cy="23.3" r="2.4" fill="#007B72" stroke="#FFFFFF" stroke-width="0.666667" id="fig-40-036"/>
+</svg>

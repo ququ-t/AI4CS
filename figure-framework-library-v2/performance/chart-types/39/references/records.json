@@ -1,0 +1,44 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"precision-recall curves\" site:openaccess.thecvf.com filetype:pdf",
+      "\"precision recall curves\" task site:aclanthology.org/2025.emnlp-main filetype:pdf"
+    ],
+    "notes": "EMNLP 2022 首页单栏有完整 PR 图。2025 年另一篇首页展示任务表现及损坏样例，PR 本体在正文。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Detecting Label Errors by using Pre-Trained Language Models",
+        "venue": "EMNLP",
+        "year": 2022,
+        "url": "https://aclanthology.org/2022.emnlp-main.618/",
+        "pdf": "https://aclanthology.org/2022.emnlp-main.618.pdf",
+        "page": 1,
+        "figure": "Figure 1",
+        "image": "teaser/39_2022_LabelErrors_F1.png",
+        "analysis": "teaser/39_2022_LabelErrors_F1.md"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "\"precision-recall curves\" detection site:aclanthology.org filetype:pdf",
+      "\"Figure 1: precision-recall\" site:aclanthology.org 2024 model PR curves filetype:pdf"
+    ],
+    "notes": "选 EMNLP 2025 Figure 5，对照第 3 页正类定义和第 19 页的阈值协议，避免将干净样本与错误样本混淆。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "Corrupted but Not Broken: Understanding and Mitigating the Negative Impacts of Corrupted Data in Visual Instruction Tuning",
+        "venue": "EMNLP",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.emnlp-main.1317/",
+        "pdf": "https://aclanthology.org/2025.emnlp-main.1317.pdf",
+        "page": 5,
+        "figure": "Figure 5(a)",
+        "image": "experiments/39_2025_Corrupted_F5a.png",
+        "analysis": "experiments/39_2025_Corrupted_F5a.md"
+      }
+    ]
+  }
+}

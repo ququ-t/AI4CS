@@ -1,0 +1,82 @@
+{
+  "date": "2026-12-08",
+  "requested_years": [
+    2025,
+    2026
+  ],
+  "actual_page1_visual_reviews": 5,
+  "records": [
+    {
+      "paper_shortname": "GraphKV",
+      "venue_candidate": "EMNLP",
+      "year_candidate": 2025,
+      "screening_stage": "pdf_page1_visually_reviewed",
+      "reason": "首页展示缓存重复问题与图选择机制，但图中边权数字是示意，并无实验量化结果。",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.1112.pdf",
+      "selected": false
+    },
+    {
+      "paper_shortname": "SpargeAttn",
+      "venue_candidate": "ICML",
+      "year_candidate": 2025,
+      "screening_stage": "pdf_page1_visually_reviewed",
+      "reason": "首页展示视频输出与延迟数字，未展示可理解的方法或方案组织。",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/zhang25ch/zhang25ch.pdf",
+      "selected": false
+    },
+    {
+      "paper_shortname": "LeanAttention",
+      "venue_candidate": "MLSys",
+      "year_candidate": 2025,
+      "screening_stage": "pdf_page1_visually_reviewed",
+      "reason": "正式PDF首页没有teaser。",
+      "pdf_url": "https://proceedings.mlsys.org/paper_files/paper/2025/file/16ec6494e9b5a4138de7238761d715b4-Paper-Conference.pdf",
+      "selected": false
+    },
+    {
+      "paper_shortname": "TokenSelect",
+      "venue_candidate": "EMNLP",
+      "year_candidate": 2025,
+      "screening_stage": "pdf_page1_visually_reviewed",
+      "reason": "首页三种注意力选择方式和召回率主要承担路线对照，B主线明显；未为扩充C强制改类。",
+      "pdf_url": "https://aclanthology.org/2025.emnlp-main.1079.pdf",
+      "selected": false
+    },
+    {
+      "paper_shortname": "HashAttention",
+      "venue_candidate": "ICML",
+      "year_candidate": 2025,
+      "screening_stage": "pdf_page1_visually_reviewed",
+      "reason": "首页只有性能散点图，缺少方法组织。",
+      "pdf_url": "https://raw.githubusercontent.com/mlresearch/v267/main/assets/desai25a/desai25a.pdf",
+      "selected": false
+    },
+    {
+      "paper_shortname": "FlashAttention3",
+      "venue_candidate": "NeurIPS",
+      "year_candidate": 2024,
+      "screening_stage": "year_excluded_not_visually_reviewed",
+      "reason": "在年份限制前下载；新要求仅2025–2026，因此排除，未计首页视觉核验。",
+      "pdf_url": "https://proceedings.neurips.cc/paper_files/paper/2024/file/7ede97c3e082c6df10a8d6103a2eebd2-Paper-Conference.pdf",
+      "selected": false
+    },
+    {
+      "paper_shortname": "FlashDecodingPP",
+      "venue_candidate": "MLSys",
+      "year_candidate": 2024,
+      "screening_stage": "year_excluded_not_visually_reviewed",
+      "reason": "在年份限制前下载；新要求仅2025–2026，因此排除，未计首页视觉核验。",
+      "pdf_url": "https://proceedings.mlsys.org/paper_files/paper/2024/file/5321b1dabcd2be188d796c21b733e8c7-Paper-Conference.pdf",
+      "selected": false
+    },
+    {
+      "paper_shortname": "VMoBA",
+      "venue_candidate": "ICLR",
+      "year_candidate": 2026,
+      "screening_stage": "download_failed_not_visually_reviewed",
+      "reason": "OpenReview PDF获取返回403；未获取或核验图，不计完成。",
+      "pdf_url": "https://openreview.net/pdf?id=oQaRElUdmh",
+      "selected": false
+    }
+  ]
+}

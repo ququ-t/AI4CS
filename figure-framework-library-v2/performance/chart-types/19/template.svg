@@ -1,0 +1,34 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="ablation_matrix" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Ablation matrix + bars</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 19. Illustrative data only. Original physical size 207 × 92 pt. 开关矩阵与结果条。一行一个实测配置，点阵编码组件启用状态，同一行右侧对齐实测结果条。借鉴组合矩阵布局，条长表示性能。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-19-003">Active modules</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-19-004">Score (%) ↑</text>
+<text x="20" y="26.666667" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="450" id="fig-19-005">A</text>
+<text x="47.333333" y="26.666667" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="450" id="fig-19-006">B</text>
+<text x="74.666667" y="26.666667" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="450" id="fig-19-007">C</text>
+<circle cx="20" cy="38.666667" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-008"/>
+<circle cx="47.333333" cy="38.666667" r="3.666667" fill="#EFE2CE" stroke="#8FA4B3" stroke-width="0.833333" id="fig-19-009"/>
+<circle cx="74.666667" cy="38.666667" r="3.666667" fill="#EFE2CE" stroke="#8FA4B3" stroke-width="0.833333" id="fig-19-010"/>
+<rect x="100" y="34.666667" width="81.6" height="8" fill="#526879" rx="0" opacity="1" id="fig-19-011"/>
+<text x="187.6" y="41.333333" text-anchor="start" fill="#3B1022" font-size="8.4666667" font-weight="550" id="fig-19-012">48</text>
+<circle cx="20" cy="56" r="3.666667" fill="#EFE2CE" stroke="#8FA4B3" stroke-width="0.833333" id="fig-19-013"/>
+<circle cx="47.333333" cy="56" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-014"/>
+<circle cx="74.666667" cy="56" r="3.666667" fill="#EFE2CE" stroke="#8FA4B3" stroke-width="0.833333" id="fig-19-015"/>
+<rect x="100" y="52" width="86.7" height="8" fill="#526879" rx="0" opacity="1" id="fig-19-016"/>
+<text x="192.7" y="58.666667" text-anchor="start" fill="#3B1022" font-size="8.4666667" font-weight="550" id="fig-19-017">51</text>
+<circle cx="20" cy="73.333333" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-018"/>
+<circle cx="47.333333" cy="73.333333" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-019"/>
+<circle cx="74.666667" cy="73.333333" r="3.666667" fill="#EFE2CE" stroke="#8FA4B3" stroke-width="0.833333" id="fig-19-020"/>
+<rect x="100" y="69.333333" width="113.9" height="8" fill="#526879" rx="0" opacity="1" id="fig-19-021"/>
+<text x="219.9" y="76" text-anchor="start" fill="#3B1022" font-size="8.4666667" font-weight="550" id="fig-19-022">67</text>
+<circle cx="20" cy="90.666667" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-023"/>
+<circle cx="47.333333" cy="90.666667" r="3.666667" fill="#EFE2CE" stroke="#8FA4B3" stroke-width="0.833333" id="fig-19-024"/>
+<circle cx="74.666667" cy="90.666667" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-025"/>
+<rect x="100" y="86.666667" width="120.7" height="8" fill="#526879" rx="0" opacity="1" id="fig-19-026"/>
+<text x="226.7" y="93.333333" text-anchor="start" fill="#3B1022" font-size="8.4666667" font-weight="550" id="fig-19-027">71</text>
+<circle cx="20" cy="108" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-028"/>
+<circle cx="47.333333" cy="108" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-029"/>
+<circle cx="74.666667" cy="108" r="3.666667" fill="#713E50" stroke="none" stroke-width="0.833333" id="fig-19-030"/>
+<rect x="100" y="104" width="139.4" height="8" fill="#713E50" rx="0" opacity="1" id="fig-19-031"/>
+<text x="245.4" y="110.666667" text-anchor="start" fill="#3B1022" font-size="8.4666667" font-weight="550" id="fig-19-032">82</text>
+<line x1="100" x2="100" y1="33.333333" y2="115.333333" stroke="#526879" stroke-width="0.666667" id="fig-19-033"/>
+</svg>

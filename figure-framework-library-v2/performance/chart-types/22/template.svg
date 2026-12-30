@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="parameter_grid" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Parameter grid</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 22. Illustrative data only. Original physical size 207 × 92 pt. 双参数热力图。横纵轴分别为两组实测参数，颜色表示对应结果。等距格可标作离散档位，保留缺失组合。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-22-003">Accuracy (%) ↑</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-22-004">Rows  k    /    Columns  λ</text>
+<text x="66.2" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-005">0</text>
+<text x="110.6" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-006">0.1</text>
+<text x="155" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-007">0.2</text>
+<text x="199.4" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-008">0.3</text>
+<text x="243.8" y="21.333333" text-anchor="middle" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-009">0.4</text>
+<text x="37.333333" y="40.333333" text-anchor="end" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-010">4</text>
+<rect x="44.666667" y="27.333333" width="43.066667" height="20.666667" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-22-011"/>
+<text x="66.2" y="40.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-012">52</text>
+<rect x="89.066667" y="27.333333" width="43.066667" height="20.666667" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-22-013"/>
+<text x="110.6" y="40.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-014">59</text>
+<rect x="133.466667" y="27.333333" width="43.066667" height="20.666667" fill="#C997A3" rx="1.2" opacity="1" id="fig-22-015"/>
+<text x="155" y="40.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-016">68</text>
+<rect x="177.866667" y="27.333333" width="43.066667" height="20.666667" fill="#C997A3" rx="1.2" opacity="1" id="fig-22-017"/>
+<text x="199.4" y="40.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-018">69</text>
+<rect x="222.266667" y="27.333333" width="43.066667" height="20.666667" fill="#C997A3" rx="1.2" opacity="1" id="fig-22-019"/>
+<text x="243.8" y="40.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-020">60</text>
+<text x="37.333333" y="62.333333" text-anchor="end" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-021">8</text>
+<rect x="44.666667" y="49.333333" width="43.066667" height="20.666667" fill="#C997A3" rx="1.2" opacity="1" id="fig-22-022"/>
+<text x="66.2" y="62.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-023">62</text>
+<rect x="89.066667" y="49.333333" width="43.066667" height="20.666667" fill="#713E50" rx="1.2" opacity="1" id="fig-22-024"/>
+<text x="110.6" y="62.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-025">74</text>
+<rect x="133.466667" y="49.333333" width="43.066667" height="20.666667" fill="#3B1022" rx="1.2" opacity="1" id="fig-22-026"/>
+<text x="155" y="62.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-027">85</text>
+<rect x="177.866667" y="49.333333" width="43.066667" height="20.666667" fill="#3B1022" rx="1.2" opacity="1" id="fig-22-028"/>
+<text x="199.4" y="62.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-029">86</text>
+<rect x="222.266667" y="49.333333" width="43.066667" height="20.666667" fill="#713E50" rx="1.2" opacity="1" id="fig-22-030"/>
+<text x="243.8" y="62.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-031">70</text>
+<text x="37.333333" y="84.333333" text-anchor="end" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-032">16</text>
+<rect x="44.666667" y="71.333333" width="43.066667" height="20.666667" fill="#C997A3" rx="1.2" opacity="1" id="fig-22-033"/>
+<text x="66.2" y="84.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-034">63</text>
+<rect x="89.066667" y="71.333333" width="43.066667" height="20.666667" fill="#3B1022" rx="1.2" opacity="1" id="fig-22-035"/>
+<text x="110.6" y="84.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-036">81</text>
+<rect x="133.466667" y="71.333333" width="43.066667" height="20.666667" fill="#3B1022" rx="1.2" opacity="1" id="fig-22-037"/>
+<text x="155" y="84.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-038">90</text>
+<rect x="177.866667" y="71.333333" width="43.066667" height="20.666667" fill="#3B1022" rx="1.2" opacity="1" id="fig-22-039"/>
+<text x="199.4" y="84.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-040">83</text>
+<rect x="222.266667" y="71.333333" width="43.066667" height="20.666667" fill="#C997A3" rx="1.2" opacity="1" id="fig-22-041"/>
+<text x="243.8" y="84.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-042">65</text>
+<text x="37.333333" y="106.333333" text-anchor="end" fill="#2E4352" font-size="8.3333333" font-weight="450" id="fig-22-043">32</text>
+<rect x="44.666667" y="93.333333" width="43.066667" height="20.666667" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-22-044"/>
+<text x="66.2" y="106.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-045">57</text>
+<rect x="89.066667" y="93.333333" width="43.066667" height="20.666667" fill="#C997A3" rx="1.2" opacity="1" id="fig-22-046"/>
+<text x="110.6" y="106.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-047">64</text>
+<rect x="133.466667" y="93.333333" width="43.066667" height="20.666667" fill="#713E50" rx="1.2" opacity="1" id="fig-22-048"/>
+<text x="155" y="106.613333" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="580" id="fig-22-049">71</text>
+<rect x="177.866667" y="93.333333" width="43.066667" height="20.666667" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-22-050"/>
+<text x="199.4" y="106.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-051">59</text>
+<rect x="222.266667" y="93.333333" width="43.066667" height="20.666667" fill="#E9D5DB" rx="1.2" opacity="1" id="fig-22-052"/>
+<text x="243.8" y="106.613333" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="580" id="fig-22-053">51</text>
+</svg>

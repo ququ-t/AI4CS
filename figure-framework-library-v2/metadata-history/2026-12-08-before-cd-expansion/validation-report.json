@@ -1,0 +1,337 @@
+{
+  "checked_on": "2026-12-08",
+  "selected_unique_papers": 18,
+  "counts": {
+    "A_system_overview": 5,
+    "B_method_comparison": 5,
+    "C_problem_solution": 5,
+    "D_capability_expansion": 3
+  },
+  "guide_exists_and_utf8_readable": true,
+  "files": [
+    {
+      "image_path": "raw-teaser-figure/A_system_overview/2024_CVPR_EfficientSAM_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/A_system_overview/2024_CVPR_EfficientSAM_fig1.pdf",
+      "png_pixels": [
+        1345,
+        1062
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "325e47b81b8ce71a7d32adcdf1f5be37258123650fddacc23a3d1bb10e728043",
+      "pdf_sha256": "5fcdb812f9d357fe29bc93b67ea36be897bf1ebd46c959a473f6498766df7846",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/A_system_overview/2026_VLDB_TerabyteScale_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/A_system_overview/2026_VLDB_TerabyteScale_fig1.pdf",
+      "png_pixels": [
+        1145,
+        562
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "420c67462db0f64810f2c6de501d19c814f423d4c4ed3476f197cc67677496a5",
+      "pdf_sha256": "9f91aa36eee69569318cf7815bf42fd90127f028488b5c67c447d1c8d29c50df",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/A_system_overview/2025_ICLR_REPA_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/A_system_overview/2025_ICLR_REPA_fig1.pdf",
+      "png_pixels": [
+        1812,
+        690
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "4293f62cfe06c0a435bad4bbc7f484012bade3ea7bd283c083f9d1d1430698c2",
+      "pdf_sha256": "829f4892f0ca8a608581a7f39dc7ea7955cdddbbe40d411214c8d3929b23218d",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/A_system_overview/2025_ICCV_METEOR_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/A_system_overview/2025_ICCV_METEOR_fig1.pdf",
+      "png_pixels": [
+        1312,
+        773
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "dedf3559eb3cd641fd8c0572439f9a8dfc0f8a7a2c2c5906adf35c54021b4be8",
+      "pdf_sha256": "ccfe30cbe0e70ceee0a65f02fb7aa658331b0cc6f96f29de822101458faf21c7",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/A_system_overview/2024_CVPR_BiMTPD_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/A_system_overview/2024_CVPR_BiMTPD_fig1.pdf",
+      "png_pixels": [
+        1339,
+        573
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "33ffa7bbe02a5e851d66aa4ad649d07e6010e8cd90acd76374681ec3da623dc8",
+      "pdf_sha256": "edf2e394f314b14657ca92aab15ecd37166b476b491533ac30a0cb07b92b7f91",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/B_method_comparison/2025_ICCV_REPA-E_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/B_method_comparison/2025_ICCV_REPA-E_fig1.pdf",
+      "png_pixels": [
+        2762,
+        918
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "c1c049aa64ced290c78e9f50a66f807ee9d3152ce52101123e4fc004d06e3863",
+      "pdf_sha256": "031117d217a9be07d3c7754ea07b18b9cb3db633344346f0bd9da02fa3d3f02a",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/B_method_comparison/2025_ICCV_RSD_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/B_method_comparison/2025_ICCV_RSD_fig1.pdf",
+      "png_pixels": [
+        1334,
+        1017
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "5ad5a71979d4bf933663fa992dc71c219d169e26db1062c1744f41cda9f91452",
+      "pdf_sha256": "73c1dea6c97386bd592764f9e4be6dca034ca852041bf01dbd5e6c54dd826055",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/B_method_comparison/2025_CVPR_MambaOut_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/B_method_comparison/2025_CVPR_MambaOut_fig1.pdf",
+      "png_pixels": [
+        2762,
+        1151
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "f6f805da017b79537d9016e6e19f39459bcf501fb8441284c8c65d19f75da279",
+      "pdf_sha256": "f55efd9cb8acb48470d7f165bc291f7bb6e804cad17824e1b38330c75e9ba323",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/B_method_comparison/2024_CVPR_StarNet_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/B_method_comparison/2024_CVPR_StarNet_fig1.pdf",
+      "png_pixels": [
+        1368,
+        823
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "7f38a1b7d4bf7fe08be2823a0f27691b0c2efbb54f046dd82bae7e3c781c174e",
+      "pdf_sha256": "f3161de34b36a4300cd6c371b18db9cb19adc3c5a995d9e0367444119e41649e",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/B_method_comparison/2025_CVPR_SketchyNet_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/B_method_comparison/2025_CVPR_SketchyNet_fig1.pdf",
+      "png_pixels": [
+        1329,
+        590
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "86c9f77c15563a98702268c3e7e1242b76a7304063f34f079337f715bbf430a2",
+      "pdf_sha256": "c81f126e0d4cf32cf1986a24469d7d63a9f7838db40c16bcf840c7a91295f9d1",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/C_problem_solution/2026_CVPR_LiveInteractive_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/C_problem_solution/2026_CVPR_LiveInteractive_fig1.pdf",
+      "png_pixels": [
+        1317,
+        1529
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "04a69e4c2c0d703fad4726961c80588e7e3508b9fef43f46b78835fbb21e9b2c",
+      "pdf_sha256": "0c4a5cefcba263c5fcc54df49988f0a471f0c59958908d7cfdafb2a280a21f20",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/C_problem_solution/2025_ICCV_TwigVLM_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/C_problem_solution/2025_ICCV_TwigVLM_fig1.pdf",
+      "png_pixels": [
+        1323,
+        823
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "5a99278d81375f01419a5a5a2705dda284b51e948650c2b2e763adffafc2bbca",
+      "pdf_sha256": "4531189b44110257884e29734ea34824aecf9440f1da77ac682d98789b480797",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/C_problem_solution/2025_ICCV_SpatialSplat_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/C_problem_solution/2025_ICCV_SpatialSplat_fig1.pdf",
+      "png_pixels": [
+        2646,
+        740
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "19ff62fddb1451c9e22a9624b736ea91144fcfb3d94b54c6caf16653b77c5034",
+      "pdf_sha256": "c58223b1d07c1515624f89e67217de24e7de899eefb78542316abb5b98838bc5",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/C_problem_solution/2024_CVPR_MLPLearner_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/C_problem_solution/2024_CVPR_MLPLearner_fig1.pdf",
+      "png_pixels": [
+        2756,
+        806
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "dbfcabfa9c6e8e1dfb98f6bd5768e1aa8bc799f754faa09e8f69a470c333d368",
+      "pdf_sha256": "ca80e788df1bfe8031ec5d9f48e820fca16aa5461d4a44bea78cd25542106ecb",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/C_problem_solution/2025_ICCV_CD2VAE_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/C_problem_solution/2025_ICCV_CD2VAE_fig1.pdf",
+      "png_pixels": [
+        1279,
+        1017
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "0befa560f15dae84ccd06391e8c1598c8a8cb30cded3ef9a380c0d37bf9b547d",
+      "pdf_sha256": "424f202bb5d6038a9355df5987d6d23221d026631962bf7be6427ee6af39deaf",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/D_capability_expansion/2025_CVPR_UniDD_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/D_capability_expansion/2025_CVPR_UniDD_fig1.pdf",
+      "png_pixels": [
+        2651,
+        924
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "df6e5abb75d4a2117f0c9f74c5122434131db92c60abb5486f4f5aaf0c153695",
+      "pdf_sha256": "c61b970a384713afac037573701fbb753fccfed14362c685706594e9d3770f75",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/D_capability_expansion/2025_CVPR_LamRA_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/D_capability_expansion/2025_CVPR_LamRA_fig1.pdf",
+      "png_pixels": [
+        2751,
+        1118
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "b7bb79add5a234dc0b33644ff59be86ee736dbaaf7ff4aa46f68f2d4d58993ac",
+      "pdf_sha256": "3c2a47aa47eba479c8b4b06369e775fef84a43c4b0257bcdfa6907b381c37806",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    },
+    {
+      "image_path": "raw-teaser-figure/D_capability_expansion/2025_CVPR_CUE_fig1.png",
+      "cropped_pdf_path": "raw-teaser-figure/D_capability_expansion/2025_CVPR_CUE_fig1.pdf",
+      "png_pixels": [
+        1262,
+        1228
+      ],
+      "dpi": [
+        399.9992,
+        399.9992
+      ],
+      "png_decodes": true,
+      "cropped_pdf_renders": true,
+      "png_sha256": "c1a55e9ca8aff6f31f62d040b733cf6698ce4a10be4078f38d55e996fcb4c199",
+      "pdf_sha256": "633fc9104c50e7ad499aca2c60f73450ab2931aa8c91bb3951900396b0553821",
+      "first_page_visual_review": "passed",
+      "final_png_visual_review": "passed"
+    }
+  ]
+}

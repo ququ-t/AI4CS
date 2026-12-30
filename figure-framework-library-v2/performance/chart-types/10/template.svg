@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="win_tie_loss" data-purpose="editable-template" data-palette="X01" data-content="DEMO-ONLY" data-paper-width-pt="207"><title>Win–tie–loss bars</title><desc>可编辑的 X01 试排模板。演示数据须替换并同步重算几何。Example 10. Illustrative data only. Original physical size 207 × 92 pt. 胜／平／负占比图。先明确优劣方向、平局容差和有效任务总数，再按每个对手统计胜、平、负。每行归一到 100%。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#2E4352" font-size="8.4666667" font-weight="550" id="fig-10-003">New vs. baseline</text>
+<text x="270" y="10" text-anchor="end" fill="#2E4352" font-size="8.4666667" font-weight="500" id="fig-10-004">20 tasks per row</text>
+<rect x="62.666667" y="21.333333" width="7.333333" height="7.333333" fill="#713E50" rx="0" opacity="1" id="fig-10-005"/>
+<text x="74.666667" y="28" text-anchor="start" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-10-006">Win</text>
+<rect x="131.333333" y="21.333333" width="7.333333" height="7.333333" fill="#C4CFD6" rx="0" opacity="1" id="fig-10-007"/>
+<text x="143.333333" y="28" text-anchor="start" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-10-008">Tie</text>
+<rect x="200" y="21.333333" width="7.333333" height="7.333333" fill="#2E4352" rx="0" opacity="1" id="fig-10-009"/>
+<text x="212" y="28" text-anchor="start" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-10-010">Loss</text>
+<text x="44" y="47.333333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-10-011">Ref. 1</text>
+<rect x="51.333333" y="38" width="138.666667" height="14" fill="#713E50" rx="0" opacity="1" id="fig-10-012"/>
+<text x="120.666667" y="48" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-013">13</text>
+<rect x="190" y="38" width="21.333333" height="14" fill="#C4CFD6" rx="0" opacity="1" id="fig-10-014"/>
+<text x="200.666667" y="48" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="600" id="fig-10-015">2</text>
+<rect x="211.333333" y="38" width="53.333333" height="14" fill="#2E4352" rx="0" opacity="1" id="fig-10-016"/>
+<text x="238" y="48" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-017">5</text>
+<text x="44" y="67.333333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-10-018">Ref. 2</text>
+<rect x="51.333333" y="58" width="117.333333" height="14" fill="#713E50" rx="0" opacity="1" id="fig-10-019"/>
+<text x="110" y="68" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-020">11</text>
+<rect x="168.666667" y="58" width="32" height="14" fill="#C4CFD6" rx="0" opacity="1" id="fig-10-021"/>
+<text x="184.666667" y="68" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="600" id="fig-10-022">3</text>
+<rect x="200.666667" y="58" width="64" height="14" fill="#2E4352" rx="0" opacity="1" id="fig-10-023"/>
+<text x="232.666667" y="68" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-024">6</text>
+<text x="44" y="87.333333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-10-025">Ref. 3</text>
+<rect x="51.333333" y="78" width="96" height="14" fill="#713E50" rx="0" opacity="1" id="fig-10-026"/>
+<text x="99.333333" y="88" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-027">9</text>
+<rect x="147.333333" y="78" width="32" height="14" fill="#C4CFD6" rx="0" opacity="1" id="fig-10-028"/>
+<text x="163.333333" y="88" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="600" id="fig-10-029">3</text>
+<rect x="179.333333" y="78" width="85.333333" height="14" fill="#2E4352" rx="0" opacity="1" id="fig-10-030"/>
+<text x="222" y="88" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-031">8</text>
+<text x="44" y="107.333333" text-anchor="end" fill="#2E4352" font-size="8.6666667" font-weight="450" id="fig-10-032">Ref. 4</text>
+<rect x="51.333333" y="98" width="64" height="14" fill="#713E50" rx="0" opacity="1" id="fig-10-033"/>
+<text x="83.333333" y="108" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-034">6</text>
+<rect x="115.333333" y="98" width="42.666667" height="14" fill="#C4CFD6" rx="0" opacity="1" id="fig-10-035"/>
+<text x="136.666667" y="108" text-anchor="middle" fill="#3B1022" font-size="8.6666667" font-weight="600" id="fig-10-036">4</text>
+<rect x="158" y="98" width="106.666667" height="14" fill="#2E4352" rx="0" opacity="1" id="fig-10-037"/>
+<text x="211.333333" y="108" text-anchor="middle" fill="#EFE2CE" font-size="8.6666667" font-weight="600" id="fig-10-038">10</text>
+</svg>

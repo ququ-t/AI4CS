@@ -1,0 +1,36 @@
+{
+  "teaser": {
+    "queries": [
+      "\"Figure 1\" \"CCDF\" latency 2025 filetype:pdf",
+      "site:usenix.org \"CCDF\" \"2025\" flow completion time after:2024-01-01",
+      "site:usenix.org/system/files \"CCDF\" after:2024-01-01"
+    ],
+    "notes": "检索首页 CCDF 与超标概率，早期文献超出时间范围。LDB 的 Figure 10 位于 PDF 第 10 页，且横轴为分位改善而非坏结果阈值。",
+    "items": []
+  },
+  "experiments": {
+    "queries": [
+      "site:usenix.org/system/files \"CCDF\" 2024 OR 2025 latency",
+      "site:usenix.org \"CCDF\" \"2025\" flow completion time after:2024-01-01",
+      "site:usenix.org/system/files \"CCDF\" after:2024-01-01"
+    ],
+    "notes": "NDD 按更新耗时绘制超越概率，保留实图。LDB 改善量曲线非单调，不计入。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "NDD: A Decision Diagram for Network Verification",
+        "venue": "NSDI",
+        "year": 2025,
+        "url": "https://www.usenix.org/conference/nsdi25/presentation/li-zechun",
+        "pdf": "https://www.usenix.org/system/files/nsdi25-li-zechun.pdf",
+        "page": 12,
+        "figure": "Figure 10",
+        "image": "experiments/2025_NSDI_NDD_F10.png",
+        "analysis": "experiments/2025_NSDI_NDD_F10.md",
+        "recommended": true,
+        "recommendation_reason": "横向读更新时间，纵向用对数刻度读超阈比例。辅助线从同一尾部概率落到两条曲线和时间轴，适合比较罕见慢事件。",
+        "recommended_view": "experiments/2025_NSDI_NDD_F10.png"
+      }
+    ]
+  }
+}

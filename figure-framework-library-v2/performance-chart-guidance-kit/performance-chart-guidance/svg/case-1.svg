@@ -1,0 +1,46 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 456 128.693333" width="342pt" height="96.52pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="matrix_delta" data-purpose="user-screenshot-rounded" data-paper-width-pt="342"><title>Matched-budget scores (%) ↑</title><desc>Transcribed from the supplied BitComm panel. Differences are calculated from the displayed rounded scores, in percentage points.</desc>
+<rect x="0" y="0" width="456" height="128.693333" fill="#FFFFFF" rx="0" opacity="1" id="fig-case-1-002"/>
+<text x="4.053333" y="11.146667" text-anchor="start" fill="#162E43" font-size="7.79pt" font-weight="690" id="fig-case-1-003">Matched-budget scores (%) ↑</text>
+<text x="451.946667" y="11.146667" text-anchor="end" fill="#476076" font-size="6.08pt" font-weight="520" id="fig-case-1-004">Δ = BitComm − baseline  (pp)</text>
+<line x1="4.053333" x2="451.946667" y1="17.226667" y2="17.226667" stroke="#94A5BC" stroke-width="0.608" id="fig-case-1-005"/>
+<text x="4.56" y="29.386667" text-anchor="start" fill="#162E43" font-size="6.65pt" font-weight="700" id="fig-case-1-006">ID macro</text>
+<text x="119.066667" y="29.386667" text-anchor="middle" fill="#4459A0" font-size="6.08pt" font-weight="610" id="fig-case-1-007">PromptNote</text>
+<text x="199.626667" y="29.386667" text-anchor="middle" fill="#007B72" font-size="6.08pt" font-weight="620" id="fig-case-1-008">BitComm-LoRA</text>
+<text x="337.44" y="29.386667" text-anchor="middle" fill="#6D8193" font-size="5.32pt" font-weight="450" id="fig-case-1-009">0</text>
+<text x="269.04" y="29.386667" text-anchor="middle" fill="#6D8193" font-size="5.32pt" font-weight="450" id="fig-case-1-010">−15</text>
+<text x="405.84" y="29.386667" text-anchor="middle" fill="#6D8193" font-size="5.32pt" font-weight="450" id="fig-case-1-011">+15</text>
+<text x="5.573333" y="43.066667" text-anchor="start" fill="#162E43" font-size="6.65pt" font-weight="480" id="fig-case-1-012">16 tokens</text>
+<text x="119.066667" y="43.066667" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="450" id="fig-case-1-013">48.79</text>
+<text x="199.626667" y="43.066667" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="660" id="fig-case-1-014">64.34</text>
+<rect x="337.44" y="36.48" width="70.908" height="6.586667" fill="#007B72" rx="0.405333" opacity="1" id="fig-case-1-015"/>
+<text x="412.908" y="43.066667" text-anchor="start" fill="#007B72" font-size="6.46pt" font-weight="680" id="fig-case-1-016">+15.55</text>
+<text x="5.573333" y="57.76" text-anchor="start" fill="#162E43" font-size="6.65pt" font-weight="480" id="fig-case-1-017">32 tokens</text>
+<text x="119.066667" y="57.76" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="450" id="fig-case-1-018">52.92</text>
+<text x="199.626667" y="57.76" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="660" id="fig-case-1-019">68.56</text>
+<rect x="337.44" y="51.173333" width="71.3184" height="6.586667" fill="#007B72" rx="0.405333" opacity="1" id="fig-case-1-020"/>
+<text x="413.3184" y="57.76" text-anchor="start" fill="#007B72" font-size="6.46pt" font-weight="680" id="fig-case-1-021">+15.64</text>
+<text x="4.56" y="76.506667" text-anchor="start" fill="#162E43" font-size="6.65pt" font-weight="700" id="fig-case-1-022">37.75 Mbit</text>
+<text x="119.066667" y="76.506667" text-anchor="middle" fill="#4459A0" font-size="6.08pt" font-weight="610" id="fig-case-1-023">C2C-32</text>
+<text x="199.626667" y="76.506667" text-anchor="middle" fill="#007B72" font-size="6.08pt" font-weight="620" id="fig-case-1-024">BitComm-KV</text>
+<line x1="4.053333" x2="243.2" y1="64.346667" y2="64.346667" stroke="#D9E3E8" stroke-width="0.506667" id="fig-case-1-025"/>
+<line x1="250.293333" x2="452.453333" y1="64.346667" y2="64.346667" stroke="#D9E3E8" stroke-width="0.506667" id="fig-case-1-026"/>
+<text x="5.573333" y="90.186667" text-anchor="start" fill="#162E43" font-size="6.65pt" font-weight="480" id="fig-case-1-027">QA F1</text>
+<text x="119.066667" y="90.186667" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="450" id="fig-case-1-028">47.65</text>
+<text x="199.626667" y="90.186667" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="660" id="fig-case-1-029">44.96</text>
+<rect x="325.1736" y="83.6" width="12.2664" height="6.586667" fill="#BB4B29" rx="0.405333" opacity="1" id="fig-case-1-030"/>
+<text x="320.6136" y="90.186667" text-anchor="end" fill="#BB4B29" font-size="6.46pt" font-weight="680" id="fig-case-1-031">−2.69</text>
+<text x="5.573333" y="104.88" text-anchor="start" fill="#162E43" font-size="6.65pt" font-weight="480" id="fig-case-1-032">Tool F1</text>
+<text x="119.066667" y="104.88" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="450" id="fig-case-1-033">62.47</text>
+<text x="199.626667" y="104.88" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="660" id="fig-case-1-034">64.44</text>
+<rect x="337.44" y="98.293333" width="8.9832" height="6.586667" fill="#007B72" rx="0.405333" opacity="1" id="fig-case-1-035"/>
+<text x="350.9832" y="104.88" text-anchor="start" fill="#007B72" font-size="6.46pt" font-weight="680" id="fig-case-1-036">+1.97</text>
+<text x="5.573333" y="119.573333" text-anchor="start" fill="#162E43" font-size="6.65pt" font-weight="480" id="fig-case-1-037">Plan EM</text>
+<text x="119.066667" y="119.573333" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="450" id="fig-case-1-038">17.33</text>
+<text x="199.626667" y="119.573333" text-anchor="middle" fill="#162E43" font-size="6.84pt" font-weight="660" id="fig-case-1-039">11.33</text>
+<rect x="310.08" y="112.986667" width="27.36" height="6.586667" fill="#BB4B29" rx="0.405333" opacity="1" id="fig-case-1-040"/>
+<text x="305.52" y="119.573333" text-anchor="end" fill="#BB4B29" font-size="6.46pt" font-weight="680" id="fig-case-1-041">−6.00</text>
+<line x1="269.04" x2="269.04" y1="32.426667" y2="123.626667" stroke="#D9E3E8" stroke-width="0.456" stroke-dasharray="1.52 2.026667" id="fig-case-1-042"/>
+<line x1="337.44" x2="337.44" y1="32.426667" y2="123.626667" stroke="#6D8193" stroke-width="0.658667" id="fig-case-1-043"/>
+<line x1="405.84" x2="405.84" y1="32.426667" y2="123.626667" stroke="#D9E3E8" stroke-width="0.456" stroke-dasharray="1.52 2.026667" id="fig-case-1-044"/>
+</svg>

@@ -1,0 +1,1 @@
+Figure 1: Win-rates between our preference-trained model with the other state-of-the-art open weight models: Our preference-trained model based on Aya- 23-8B significantly outperforms the original Aya-23- 8B, Gemma-1.1-7B-it, Meta-Llama3-8B-Instruct, and Mistral-7B-Instruct-v0.3. Win-rates are computed with GPT-4-Turbo as a judge.

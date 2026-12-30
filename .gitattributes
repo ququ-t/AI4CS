@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Some reference and template files are verified against source byte hashes.
+figure-framework-library-v2/** -text
+*.pdf binary
+*.png binary
+*.pptx binary

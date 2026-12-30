@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 276 122.666667" width="207pt" height="92pt" role="img" font-family="Inter, Arial, DejaVu Sans, sans-serif" style="font-variant-numeric:tabular-nums" data-pattern="sankey" data-purpose="illustrative-only" data-paper-width-pt="207"><title>Sankey diagram</title><desc>Example 45. Illustrative data only. Original physical size 207 × 92 pt. 桑基图。每条边表示可核验流量，边宽同尺度映射流量。区分转发、复制和丢弃，标明边的单位与统计窗口。</desc>
+<text x="5.333333" y="10" text-anchor="start" fill="#476076" font-size="6.35pt" font-weight="550" id="fig-45-003">Request routing</text>
+<text x="270" y="10" text-anchor="end" fill="#476076" font-size="6.35pt" font-weight="500" id="fig-45-004">100 requests</text>
+<path d="M60 29.333333 C126.666667 29.333333 145.333333 23.333333 214.666667 23.333333 L214.666667 63.333333 C145.333333 63.333333 126.666667 69.333333 60 69.333333 Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#007B72" opacity="0.28" id="fig-45-005"/>
+<path d="M60 69.333333 C126.666667 69.333333 145.333333 80 214.666667 80 L214.666667 94.666667 C145.333333 94.666667 126.666667 84 60 84 Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#4459A0" opacity="0.28" id="fig-45-006"/>
+<path d="M60 99.333333 C126.666667 99.333333 145.333333 94.666667 214.666667 94.666667 L214.666667 106.666667 C145.333333 106.666667 126.666667 111.333333 60 111.333333 Z" stroke="none" stroke-width="0" stroke-linecap="round" stroke-linejoin="round" fill="#4459A0" opacity="0.28" id="fig-45-007"/>
+<rect x="53.333333" y="29.333333" width="6.666667" height="54.666667" fill="#007B72" rx="0" opacity="1" id="fig-45-008"/>
+<text x="47.333333" y="59.333333" text-anchor="end" fill="#162E43" font-size="6.25pt" font-weight="450" id="fig-45-009">A   82</text>
+<rect x="53.333333" y="99.333333" width="6.666667" height="12" fill="#4459A0" rx="0" opacity="1" id="fig-45-010"/>
+<text x="47.333333" y="108" text-anchor="end" fill="#162E43" font-size="6.25pt" font-weight="450" id="fig-45-011">B   18</text>
+<rect x="214.666667" y="23.333333" width="6.666667" height="40" fill="#007B72" rx="0" opacity="1" id="fig-45-012"/>
+<text x="226.666667" y="46" text-anchor="start" fill="#162E43" font-size="6.25pt" font-weight="450" id="fig-45-013">Hit   60</text>
+<rect x="214.666667" y="80" width="6.666667" height="26.666667" fill="#4459A0" rx="0" opacity="1" id="fig-45-014"/>
+<text x="226.666667" y="96" text-anchor="start" fill="#162E43" font-size="6.25pt" font-weight="450" id="fig-45-015">Miss 40</text>
+</svg>

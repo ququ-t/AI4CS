@@ -1,0 +1,1 @@
+Figure 6: Dumbbell plot showing Object Category bias, indicating metric sensitivity to semantic content.

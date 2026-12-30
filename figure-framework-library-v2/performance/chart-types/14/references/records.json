@@ -1,0 +1,58 @@
+{
+  "teaser": {
+    "queries": [
+      "site:openaccess.thecvf.com \"Figure 1\" radar chart performance benchmarks score CVPR",
+      "\"Figure 1\" \"normalized\" \"radar chart\" \"performance\" highest scores benchmark evaluation site:aclanthology.org 2025 performance compared tasks"
+    ],
+    "notes": "检查 CVPR 的 ChAda-ViT、SpiritSight、Video-XL。优先逐轴标数且图注明确尺度的案例。后两者未充分给出径向变换，未计。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "ChAda-ViT: Channel Adaptive Attention for Joint Representation Learning of Heterogeneous Microscopy Images",
+        "venue": "CVPR",
+        "year": 2024,
+        "url": "https://openaccess.thecvf.com/content/CVPR2024/html/Bourriez_ChAda-ViT__Channel_Adaptive_Attention_for_Joint_Representation_Learning_of_CVPR_2024_paper.html",
+        "pdf": "https://openaccess.thecvf.com/content/CVPR2024/papers/Bourriez_ChAda-ViT__Channel_Adaptive_Attention_for_Joint_Representation_Learning_of_CVPR_2024_paper.pdf",
+        "page": 1,
+        "figure": "Figure 1 · 完整八轴图",
+        "image": "teaser/14_2024_ChAdaViT_F1.png",
+        "analysis": "teaser/14_2024_ChAdaViT_F1.md",
+        "bbox_pt": [
+          304,
+          280,
+          551,
+          499
+        ],
+        "original_pdf_crop": "teaser/14_2024_ChAdaViT_F1.pdf"
+      }
+    ]
+  },
+  "experiments": {
+    "queries": [
+      "site:aclanthology.org radar chart normalized scores multi-task benchmarks Figure 2025 performance evaluation",
+      "site:openaccess.thecvf.com \"Figure 1\" \"radar chart\" \"normalized\" score benchmarks highest result each method normalized figure 1 values performance"
+    ],
+    "notes": "核实 ACL LongBench v2 元数据、图注和评测设定。已有 UniMedVL 的径向转换缺少说明，未把它作为严格案例。",
+    "items": [
+      {
+        "match": "strict",
+        "title": "LongBench v2: Towards Deeper Understanding and Reasoning on Realistic Long-context Multitasks",
+        "venue": "ACL",
+        "year": 2025,
+        "url": "https://aclanthology.org/2025.acl-long.183/",
+        "pdf": "https://aclanthology.org/2025.acl-long.183.pdf",
+        "page": 8,
+        "figure": "Figure 3 · 完整六轴图",
+        "image": "experiments/14_2025_LongBenchV2_F3.png",
+        "analysis": "experiments/14_2025_LongBenchV2_F3.md",
+        "bbox_pt": [
+          68,
+          62,
+          293,
+          241
+        ],
+        "original_pdf_crop": "experiments/14_2025_LongBenchV2_F3.pdf"
+      }
+    ]
+  }
+}
